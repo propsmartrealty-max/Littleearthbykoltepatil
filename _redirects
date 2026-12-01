@@ -1,0 +1,5 @@
+# Consolidate www and Cloudflare Pages subdomain onto canonical apex domain for maximum Google link equity
+https://www.littleearthbykoltepatil.com/* https://littleearthbykoltepatil.com/:splat 301!
+https://littleearthbykoltepatil.pages.dev/* https://littleearthbykoltepatil.com/:splat 301!
+http://littleearthbykoltepatil.com/* https://littleearthbykoltepatil.com/:splat 301!
+http://www.littleearthbykoltepatil.com/* https://littleearthbykoltepatil.com/:splat 301!

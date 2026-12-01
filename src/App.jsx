@@ -1,0 +1,1057 @@
+import React, { useState, useEffect, useMemo } from 'react';
+import {
+  MapPin,
+  ArrowRight,
+  CheckCircle2,
+  ShieldCheck,
+  Copy,
+  Check,
+  X,
+  Calendar,
+  Download,
+  Compass,
+  ZoomIn,
+  ChevronLeft,
+  ChevronRight,
+  ChevronDown,
+  Phone,
+  FileText,
+  ArrowDown,
+} from 'lucide-react';
+import {
+  ASSETS,
+  CONFIGURATIONS,
+  CONNECTIVITY,
+  RERA_RECORDS,
+  FAQS,
+} from './data/projectData';
+import { Reveal, AnimatedCounter, useScrollProgress } from './hooks/useMotion';
+
+const WHATSAPP_URL =
+  'https://wa.me/917744009295?text=Hi%2C%20I%20would%20like%20to%20enquire%20about%20Little%20Earth%20by%20Kolte-Patil%2C%20Kiwale.';
+
+function WhatsAppIcon({ size = 16 }) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      aria-hidden="true"
+    >
+      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.37a9.85 9.85 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.82 9.82 0 0 1 2.9 7c0 5.46-4.44 9.89-9.89 9.89Zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z" />
+    </svg>
+  );
+}
+
+const SECTIONS = [
+  { id: 'top', label: 'Home' },
+  { id: 'overview', label: 'Overview' },
+  { id: 'amenities', label: 'Amenities' },
+  { id: 'gallery', label: 'Gallery' },
+  { id: 'plans', label: 'Plans' },
+  { id: 'connectivity', label: 'Location' },
+  { id: 'faqs', label: 'FAQs' },
+];
+
+export default function App() {
+  const scrollProgress = useScrollProgress();
+  const [scrolled, setScrolled] = useState(false);
+  const [activeSection, setActiveSection] = useState('top');
+  const [planFilter, setPlanFilter] = useState('All');
+  const [galleryFilter, setGalleryFilter] = useState('All');
+  const [selectedConfigId, setSelectedConfigId] = useState('2bhk');
+  const [downPaymentPct, setDownPaymentPct] = useState(20);
+  const [tenureYears, setTenureYears] = useState(20);
+  const [copiedRera, setCopiedRera] = useState(null);
+  const [openFaq, setOpenFaq] = useState(0);
+
+  const [lightbox, setLightbox] = useState(null);
+  const [modalOpen, setModalOpen] = useState(false);
+  const [modalMode, setModalMode] = useState('visit');
+  const [submitted, setSubmitted] = useState(false);
+  const [formData, setFormData] = useState({
+    name: '',
+    phone: '',
+    config: '2 BHK',
+    date: '',
+    time: '11:00',
+    consent: true,
+  });
+
+  // Scroll & Active Section tracking
+  useEffect(() => {
+    const onScroll = () => {
+      setScrolled(window.scrollY > 45);
+      const offset = window.scrollY + window.innerHeight * 0.35;
+      for (let i = SECTIONS.length - 1; i >= 0; i--) {
+        const el = document.getElementById(SECTIONS[i].id);
+        if (el && el.offsetTop <= offset) {
+          setActiveSection(SECTIONS[i].id);
+          break;
+        }
+      }
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
+  // Keyboard navigation for Lightbox & Modal
+  useEffect(() => {
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape') {
+        setLightbox(null);
+        setModalOpen(false);
+      } else if (lightbox && e.key === 'ArrowRight') {
+        setLightbox((prev) =>
+          prev ? { ...prev, index: (prev.index + 1) % prev.items.length } : null
+        );
+      } else if (lightbox && e.key === 'ArrowLeft') {
+        setLightbox((prev) =>
+          prev
+            ? {
+                ...prev,
+                index: (prev.index - 1 + prev.items.length) % prev.items.length,
+              }
+            : null
+        );
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [lightbox]);
+
+  const activeConfig = useMemo(
+    () => CONFIGURATIONS.find((c) => c.id === selectedConfigId) || CONFIGURATIONS[0],
+    [selectedConfigId]
+  );
+
+  const estimatedEmi = useMemo(() => {
+    const principal = activeConfig.basePriceLakhs * 100000 * (1 - downPaymentPct / 100);
+    const monthlyRate = 8.5 / 12 / 100;
+    const months = tenureYears * 12;
+    const factor = Math.pow(1 + monthlyRate, months);
+    const emi = (principal * monthlyRate * factor) / (factor - 1);
+    return Math.round(emi).toLocaleString('en-IN');
+  }, [activeConfig, downPaymentPct, tenureYears]);
+
+  const filteredFloorPlans = useMemo(() => {
+    if (planFilter === 'All') return ASSETS.floorplans;
+    const key = planFilter.toLowerCase();
+    return ASSETS.floorplans.filter((fp) => fp.title.toLowerCase().includes(key));
+  }, [planFilter]);
+
+  const filteredGallery = useMemo(() => {
+    if (galleryFilter === 'All') return ASSETS.gallery;
+    return ASSETS.gallery.filter((g) => g.category === galleryFilter);
+  }, [galleryFilter]);
+
+  const elevationPhoto = useMemo(
+    () =>
+      ASSETS.gallery.find((g) => g.title.toLowerCase().includes('elevation')) ||
+      ASSETS.gallery[0],
+    []
+  );
+
+  const handleCopyRera = (rera) => {
+    navigator.clipboard?.writeText(rera);
+    setCopiedRera(rera);
+    setTimeout(() => setCopiedRera(null), 1800);
+  };
+
+  const openModal = (mode) => {
+    setModalMode(mode);
+    setSubmitted(false);
+    setModalOpen(true);
+  };
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    setSubmitted(true);
+  };
+
+  const openLightbox = (items, index) => {
+    setLightbox({ items, index });
+  };
+
+  const stepLightbox = (dir) => {
+    if (!lightbox) return;
+    const total = lightbox.items.length;
+    setLightbox({
+      ...lightbox,
+      index: (lightbox.index + dir + total) % total,
+    });
+  };
+
+  const getProximityWidth = (timeStr) => {
+    const mins = parseInt(timeStr, 10) || 10;
+    // Closer = fuller bar
+    return `${Math.max(22, 100 - mins * 3.4)}%`;
+  };
+
+  return (
+    <div>
+      {/* Top Scroll Progress Bar */}
+      <div
+        className="scroll-progress-bar"
+        style={{ transform: `scaleX(${scrollProgress})` }}
+      />
+
+      {/* Right-Edge Section Dot Navigator */}
+      <aside className="section-dots" aria-label="Section navigation">
+        {SECTIONS.map((s) => (
+          <a
+            key={s.id}
+            href={`#${s.id}`}
+            className={`section-dot ${activeSection === s.id ? 'active' : ''}`}
+            title={s.label}
+            aria-label={`Jump to ${s.label}`}
+          />
+        ))}
+      </aside>
+
+      {/* Navigation with Original Logos & Uppercase Pill Menu */}
+      <header className={`navbar ${scrolled ? 'scrolled' : ''}`}>
+        <div className="container navbar-inner">
+          <a href="#top" className="brand-logos" aria-label="Little Earth by Kolte-Patil">
+            <div className="logo-pill">
+              <img src={ASSETS.logos.koltePatil} alt="Kolte-Patil" />
+            </div>
+            <img
+              src={ASSETS.logos.littleEarth}
+              alt="Little Earth by Kolte-Patil"
+              className="le-logo-img"
+            />
+          </a>
+
+          <nav className="nav-links" aria-label="Primary navigation">
+            {SECTIONS.slice(1).map((s) => (
+              <a
+                key={s.id}
+                href={`#${s.id}`}
+                className={`nav-link ${activeSection === s.id ? 'active' : ''}`}
+              >
+                {s.label.toUpperCase()}
+              </a>
+            ))}
+          </nav>
+
+          <button
+            className="btn-primary"
+            style={{ textTransform: 'uppercase', letterSpacing: '0.08em', fontSize: '0.76rem' }}
+            onClick={() => openModal('visit')}
+          >
+            ENQUIRE NOW <ArrowRight size={15} />
+          </button>
+        </div>
+      </header>
+
+      {/* Hero Section with Ken Burns Motion & Animated Counters */}
+      <section id="top" className="hero">
+        <picture>
+          <source media="(max-width: 767px)" srcSet={ASSETS.hero.mobile} />
+          <img
+            src={ASSETS.hero.desktop}
+            alt="Little Earth by Kolte-Patil, Kiwale-Mamurdi Road, Pune"
+            className="hero-bg-img"
+          />
+        </picture>
+        <div className="hero-gradient-overlay" />
+
+        <div className="container">
+          <div className="hero-content">
+            <div className="hero-anim-1">
+              <span className="live-badge">
+                <span className="live-dot" />
+                800+ Families Residing • Kiwale–Mamurdi Road, Pune
+              </span>
+            </div>
+
+            <h1 className="hero-title hero-anim-2">
+              Build Your Desired Life, <em>Create Your Own Small World</em>
+            </h1>
+
+            <p className="hero-subtitle hero-anim-3">
+              Little Earth: 2 BHK, 2.5 BHK &amp; 3 BHK flats in Kiwale residential project.
+              Experience an integrated 25-acre township just 1 minute from the Mumbai–Pune
+              Expressway.
+            </p>
+
+            <div className="hero-actions hero-anim-4">
+              <a href="#plans" className="btn-primary">
+                Explore Master &amp; Floor Plans <ArrowRight size={16} />
+              </a>
+              <button className="btn-outline-light" onClick={() => openModal('brochure')}>
+                <Download size={16} /> Download Brochure
+              </button>
+              <a
+                href="https://www.koltepatil.com/assets/uploads/sixmonthly.pdf"
+                target="_blank"
+                rel="noreferrer"
+                className="btn-outline-light"
+              >
+                <FileText size={16} /> Compliance Report
+              </a>
+            </div>
+
+            <a href="#overview" className="scroll-cue" style={{ textDecoration: 'none' }}>
+              <ArrowDown size={14} /> Scroll to explore township
+            </a>
+          </div>
+
+          <div className="metrics-strip hero-anim-4">
+            <div className="metric-cell">
+              <div className="metric-value">
+                <AnimatedCounter target={800} suffix="+" />
+              </div>
+              <div className="metric-label">Happy Families Residing</div>
+            </div>
+            <div className="metric-cell">
+              <div className="metric-value">
+                <AnimatedCounter target={25} suffix=" Acres" />
+              </div>
+              <div className="metric-label">Integrated Township</div>
+            </div>
+            <div className="metric-cell">
+              <div className="metric-value">2, 2.5 &amp; 3 BHK</div>
+              <div className="metric-label">Smart Residences</div>
+            </div>
+            <div className="metric-cell">
+              <div className="metric-value">
+                <AnimatedCounter target={21} suffix="+" />
+              </div>
+              <div className="metric-label">Curated Lifestyle Amenities</div>
+            </div>
+            <div className="metric-cell">
+              <div className="metric-value">
+                <AnimatedCounter target={1} suffix=" Min" />
+              </div>
+              <div className="metric-label">Mumbai–Pune Expressway</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Infinite Amenity Marquee Strip */}
+      <div className="marquee-band" aria-hidden="true">
+        <div className="marquee-track">
+          {[...ASSETS.amenities, ...ASSETS.amenities].map((item, i) => (
+            <span key={`${item.label}-${i}`} className="marquee-item">
+              <span className="marquee-dot" />
+              {item.label}
+            </span>
+          ))}
+        </div>
+      </div>
+
+      {/* Project Overview */}
+      <section id="overview" className="section">
+        <div className="container overview-grid">
+          <Reveal variant="left">
+            <div className="photo-frame">
+              <img src={elevationPhoto.src} alt={elevationPhoto.caption} />
+              <div className="visual-caption">
+                <span style={{ textTransform: 'capitalize' }}>{elevationPhoto.title}</span>
+                <span style={{ color: '#DFAF7E', fontWeight: 600 }}>800+ Families</span>
+              </div>
+            </div>
+          </Reveal>
+
+          <Reveal variant="right" delay={120}>
+            <span className="eyebrow">Project Overview • Kiwale-Mamurdi Road</span>
+            <h2 className="section-heading">
+              Ultimate Luxurious Living &amp; Lifelong Memories
+            </h2>
+            <p className="section-lead" style={{ marginBottom: '1.25rem' }}>
+              No wonder 800+ families have already chosen this one-of-its-kind residential
+              project near the Mumbai–Pune Expressway as their home. And now for the upcoming
+              phases, life is going to be even more exciting.
+            </p>
+            <p style={{ color: '#4E5652', fontSize: '0.96rem', marginBottom: '1.75rem' }}>
+              Designed around sustainable living principles, Little Earth blends expansive green
+              open spaces, a lush green-way boulevard, rainwater harvesting, and solar energy
+              with modern 2, 2.5 &amp; 3 BHK residences.
+            </p>
+
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.85rem' }}>
+              <button className="btn-forest" onClick={() => openModal('visit')}>
+                Request Virtual Presentation <ArrowRight size={15} />
+              </button>
+              <a
+                href={WHATSAPP_URL}
+                target="_blank"
+                rel="noreferrer"
+                className="btn-whatsapp"
+              >
+                <WhatsAppIcon size={16} /> WhatsApp Enquiry
+              </a>
+              <a
+                href="tel:7744009295"
+                className="tab-btn"
+                style={{ textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: '0.45rem' }}
+              >
+                <Phone size={15} /> 7744009295
+              </a>
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
+      {/* 21 Official Amenities with Staggered Animations */}
+      <section id="amenities" className="section section-forest">
+        <div className="container">
+          <Reveal variant="up">
+            <span className="eyebrow">Project Amenities</span>
+            <h2 className="section-heading">21+ Curated Lifestyle &amp; Wellness Spaces</h2>
+            <p className="section-lead">
+              From a 27×9 mt swimming pool + kid’s pool, glasshouse café, spa, and amphitheatre
+              to two tennis courts, cricket practice area, and central park—every generation
+              has its own sanctuary.
+            </p>
+          </Reveal>
+
+          <div className="amenities-icon-grid">
+            {ASSETS.amenities.map((item, idx) => (
+              <Reveal key={item.label} variant="scale" delay={(idx % 7) * 55}>
+                <div className="amenity-icon-card">
+                  <div className="amenity-icon-wrap">
+                    <img src={item.icon} alt={item.label} loading="lazy" />
+                  </div>
+                  <span className="amenity-icon-label">{item.label}</span>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Project Gallery (21 Real Photos) */}
+      <section id="gallery" className="section">
+        <div className="container">
+          <Reveal variant="up">
+            <span className="eyebrow">Project Gallery</span>
+            <h2 className="section-heading">Inside &amp; Around Little Earth</h2>
+            <p className="section-lead">
+              Explore real photographs of our completed interiors, green-way boulevard,
+              glasshouse café, swimming pool deck, bonfire area, and amphitheatre.
+            </p>
+          </Reveal>
+
+          <div className="tabs-bar">
+            {['All', 'Interior', 'Exterior'].map((cat) => (
+              <button
+                key={cat}
+                className={`tab-btn ${galleryFilter === cat ? 'active' : ''}`}
+                onClick={() => setGalleryFilter(cat)}
+              >
+                {cat}{' '}
+                {cat === 'All'
+                  ? `(${ASSETS.gallery.length})`
+                  : `(${ASSETS.gallery.filter((g) => g.category === cat).length})`}
+              </button>
+            ))}
+          </div>
+
+          <div className="gallery-grid">
+            {filteredGallery.map((g, idx) => (
+              <Reveal key={g.id} variant="up" delay={(idx % 4) * 70}>
+                <div
+                  className="gallery-card"
+                  onClick={() => openLightbox(filteredGallery, idx)}
+                  role="button"
+                  tabIndex={0}
+                  onKeyDown={(e) => e.key === 'Enter' && openLightbox(filteredGallery, idx)}
+                >
+                  <img src={g.src} alt={g.caption} loading="lazy" />
+                  <div className="gallery-overlay">
+                    <div>
+                      <div className="gallery-cat">{g.category}</div>
+                      <div className="gallery-title">{g.title}</div>
+                    </div>
+                    <ZoomIn size={18} color="#DFAF7E" />
+                  </div>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Master Plan, Floor Plans & EMI Calculator */}
+      <section id="plans" className="section section-alt">
+        <div className="container">
+          <Reveal variant="up">
+            <span className="eyebrow">Master Layout &amp; Unit Plans</span>
+            <h2 className="section-heading">Masterplan &amp; 24 Architectural Floor Plans</h2>
+            <p className="section-lead">
+              Click the Masterplan or any unit plan below to inspect it in full-screen high
+              resolution.
+            </p>
+          </Reveal>
+
+          {ASSETS.masterplan && (
+            <Reveal variant="scale" delay={80}>
+              <div className="masterplan-card" style={{ marginTop: '2rem' }}>
+                <img
+                  src={ASSETS.masterplan.src}
+                  alt={ASSETS.masterplan.caption}
+                  className="masterplan-img"
+                  onClick={() => openLightbox([ASSETS.masterplan], 0)}
+                />
+                <div>
+                  <span className="eyebrow">Township Master Layout</span>
+                  <h3 className="font-serif" style={{ fontSize: '2rem', color: '#142820', margin: '0.5rem 0' }}>
+                    Little Earth Masterplan
+                  </h3>
+                  <p style={{ color: '#4E5652', fontSize: '0.94rem', marginBottom: '1.25rem' }}>
+                    {ASSETS.masterplan.caption} Explore tower placements, central park, sports
+                    courts, swimming pool deck, and the internal boulevard.
+                  </p>
+                  <button
+                    className="btn-forest"
+                    onClick={() => openLightbox([ASSETS.masterplan], 0)}
+                  >
+                    <ZoomIn size={16} /> View Full Masterplan
+                  </button>
+                </div>
+              </div>
+            </Reveal>
+          )}
+
+          <div className="tabs-bar">
+            {['All', '2 BHK', '2.5 BHK', '3 BHK', 'Tower D1', 'Tower D2'].map((tab) => (
+              <button
+                key={tab}
+                className={`tab-btn ${planFilter === tab ? 'active' : ''}`}
+                onClick={() => setPlanFilter(tab)}
+              >
+                {tab}
+              </button>
+            ))}
+          </div>
+
+          <div className="floorplans-grid">
+            {filteredFloorPlans.map((fp, idx) => (
+              <Reveal key={fp.id} variant="up" delay={(idx % 4) * 60}>
+                <div
+                  className="floorplan-card"
+                  onClick={() => openLightbox(filteredFloorPlans, idx)}
+                  role="button"
+                  tabIndex={0}
+                  onKeyDown={(e) => e.key === 'Enter' && openLightbox(filteredFloorPlans, idx)}
+                >
+                  <img src={fp.src} alt={fp.caption} loading="lazy" />
+                  <div className="floorplan-card-body">
+                    <span className="floorplan-title">{fp.title}</span>
+                    <ZoomIn size={16} color="#C28E5C" />
+                  </div>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+
+          <Reveal variant="up" delay={100}>
+            <div className="emi-box">
+              <div className="emi-header">
+                <div>
+                  <span className="eyebrow">Home Loan &amp; EMI Estimator</span>
+                  <div className="emi-amount">
+                    ₹{estimatedEmi} <span style={{ fontSize: '1rem', fontWeight: 400 }}>/ month</span>
+                  </div>
+                  <p style={{ fontSize: '0.82rem', color: '#4E5652' }}>
+                    Indicative @ 8.5% p.a. • {activeConfig.name} ({activeConfig.carpetRange} •{' '}
+                    {activeConfig.priceRange})
+                  </p>
+                </div>
+                <div className="tabs-bar" style={{ margin: 0 }}>
+                  {CONFIGURATIONS.map((cfg) => (
+                    <button
+                      key={cfg.id}
+                      className={`tab-btn ${selectedConfigId === cfg.id ? 'active' : ''}`}
+                      onClick={() => setSelectedConfigId(cfg.id)}
+                    >
+                      {cfg.name}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '1.25rem' }}>
+                <div>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.8rem', marginBottom: '0.25rem' }}>
+                    <span>Down Payment</span>
+                    <strong>{downPaymentPct}%</strong>
+                  </div>
+                  <input
+                    type="range"
+                    min="10"
+                    max="50"
+                    step="5"
+                    value={downPaymentPct}
+                    onChange={(e) => setDownPaymentPct(Number(e.target.value))}
+                    className="range-slider"
+                  />
+                </div>
+                <div>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.8rem', marginBottom: '0.25rem' }}>
+                    <span>Loan Tenure</span>
+                    <strong>{tenureYears} Years</strong>
+                  </div>
+                  <input
+                    type="range"
+                    min="10"
+                    max="30"
+                    step="5"
+                    value={tenureYears}
+                    onChange={(e) => setTenureYears(Number(e.target.value))}
+                    className="range-slider"
+                  />
+                </div>
+              </div>
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
+      {/* Project Location & Landmarks */}
+      <section id="connectivity" className="section">
+        <div className="container">
+          <Reveal variant="up">
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', flexWrap: 'wrap', gap: '1.5rem' }}>
+              <div>
+                <span className="eyebrow">Project Location</span>
+                <h2 className="section-heading">Kiwale–Mamurdi Road, Pune</h2>
+                <p className="section-lead">
+                  Sr. No. 19, Kiwale–Mamurdi Road, Kiwale, near MCA International Cricket Stadium,
+                  Pune, Maharashtra 412101.
+                </p>
+              </div>
+              <a
+                href="https://maps.google.com/?q=Kolte+Patil+Little+Earth+Kiwale+Pune+412101"
+                target="_blank"
+                rel="noreferrer"
+                className="btn-forest"
+              >
+                <Compass size={16} /> View on Google Maps
+              </a>
+            </div>
+          </Reveal>
+
+          <div className="connectivity-grid">
+            {CONNECTIVITY.map((c, idx) => (
+              <Reveal key={c.place} variant="up" delay={idx * 70}>
+                <div className="conn-card">
+                  <div className="conn-time">{c.time}</div>
+                  <div style={{ flex: 1 }}>
+                    <span style={{ fontSize: '0.7rem', textTransform: 'uppercase', letterSpacing: '0.12em', color: '#C28E5C', fontWeight: 700 }}>
+                      {c.type}
+                    </span>
+                    <h3 style={{ fontSize: '1.05rem', fontWeight: 600, color: '#142820', margin: '0.15rem 0 0.25rem' }}>
+                      {c.place}
+                    </h3>
+                    <p style={{ fontSize: '0.85rem', color: '#4E5652' }}>{c.detail}</p>
+                    <div className="conn-bar-track">
+                      <div
+                        className="conn-bar-fill"
+                        style={{ width: getProximityWidth(c.time) }}
+                      />
+                    </div>
+                  </div>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* MahaRERA & FAQs */}
+      <section id="faqs" className="section section-alt">
+        <div className="container">
+          <Reveal variant="up">
+            <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem' }}>
+              <ShieldCheck size={22} color="#C28E5C" />
+              <span className="eyebrow">MahaRERA Registration &amp; FAQs</span>
+            </div>
+            <h2 className="section-heading">Verified RERA Records &amp; Common Questions</h2>
+            <p className="section-lead">
+              Registered on{' '}
+              <a
+                href="https://maharera.mahaonline.gov.in"
+                target="_blank"
+                rel="noreferrer"
+                style={{ color: '#142820', fontWeight: 600 }}
+              >
+                maharera.mahaonline.gov.in
+              </a>{' '}
+              under Kolte-Patil Developers Ltd.
+            </p>
+          </Reveal>
+
+          <div className="rera-grid">
+            {RERA_RECORDS.map((r, idx) => (
+              <Reveal key={r.rera} variant="up" delay={idx * 50}>
+                <div className="rera-card">
+                  <div>
+                    <div style={{ fontSize: '0.75rem', color: '#4E5652', fontWeight: 600 }}>
+                      {r.building}
+                    </div>
+                    <div style={{ fontSize: '0.94rem', fontWeight: 700, color: '#142820', marginTop: '0.15rem' }}>
+                      {r.rera}
+                    </div>
+                  </div>
+                  <button className="copy-btn" onClick={() => handleCopyRera(r.rera)}>
+                    {copiedRera === r.rera ? <Check size={14} /> : <Copy size={14} />}
+                    {copiedRera === r.rera ? 'Copied' : 'Copy'}
+                  </button>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+
+          <div className="faq-list">
+            {FAQS.map((item, idx) => (
+              <Reveal key={item.q} variant="up" delay={idx * 45}>
+                <div className="faq-item">
+                  <button
+                    className="faq-trigger"
+                    onClick={() => setOpenFaq(openFaq === idx ? -1 : idx)}
+                    aria-expanded={openFaq === idx}
+                  >
+                    <span>{item.q}</span>
+                    <ChevronDown
+                      size={18}
+                      style={{
+                        transform: openFaq === idx ? 'rotate(180deg)' : 'none',
+                        transition: 'transform 0.25s ease',
+                        flexShrink: 0,
+                      }}
+                    />
+                  </button>
+                  {openFaq === idx && <div className="faq-body">{item.a}</div>}
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="footer">
+        <div className="container">
+          <div className="footer-grid">
+            <div>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '0.85rem', marginBottom: '1rem' }}>
+                <div className="logo-pill">
+                  <img src={ASSETS.logos.koltePatil} alt="Kolte-Patil" />
+                </div>
+                <img
+                  src={ASSETS.logos.littleEarth}
+                  alt="Little Earth"
+                  className="le-logo-img"
+                />
+              </div>
+              <p style={{ fontSize: '0.88rem', maxWidth: '380px' }}>
+                Little Earth by Kolte-Patil — 2, 2.5 &amp; 3 BHK residences on Kiwale–Mamurdi
+                Road, Pune. Over 800+ families already part of the community.
+              </p>
+            </div>
+
+            <div>
+              <h4 style={{ color: '#FFFFFF', fontSize: '0.88rem', marginBottom: '0.85rem', letterSpacing: '0.08em', textTransform: 'uppercase' }}>
+                Site Address &amp; Contact
+              </h4>
+              <p style={{ fontSize: '0.86rem', display: 'flex', gap: '0.5rem', marginBottom: '0.75rem' }}>
+                <MapPin size={16} color="#DFAF7E" style={{ flexShrink: 0, marginTop: '3px' }} />
+                <span>
+                  Sr. No. 19, Kiwale–Mamurdi Road, Kiwale, near MCA International Cricket Stadium,
+                  Pune, Maharashtra 412101.
+                </span>
+              </p>
+              <p style={{ fontSize: '0.86rem' }}>
+                Call: <strong style={{ color: '#FFFFFF' }}>7744009295</strong> •{' '}
+                <span>sales@koltepatil.com</span>
+              </p>
+            </div>
+
+            <div>
+              <h4 style={{ color: '#FFFFFF', fontSize: '0.88rem', marginBottom: '0.85rem', letterSpacing: '0.08em', textTransform: 'uppercase' }}>
+                Virtual Presentation &amp; Visit
+              </h4>
+              <p style={{ fontSize: '0.86rem', marginBottom: '1rem' }}>
+                Official hours: 9:30 to 20:00. Schedule a private tour or request the official
+                brochure.
+              </p>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.65rem' }}>
+                <button className="btn-primary" onClick={() => openModal('visit')}>
+                  Enquire Now <ArrowRight size={15} />
+                </button>
+                <a
+                  href={WHATSAPP_URL}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="btn-whatsapp"
+                >
+                  <WhatsAppIcon size={15} /> WhatsApp
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div
+            style={{
+              borderTop: '1px solid rgba(255,255,255,0.1)',
+              paddingTop: '1.5rem',
+              fontSize: '0.76rem',
+              color: 'rgba(255,255,255,0.55)',
+              display: 'flex',
+              flexWrap: 'wrap',
+              justifyContent: 'space-between',
+              gap: '1rem',
+            }}
+          >
+            <span>
+              MahaRERA: C16 (P52100047721), B11 (P52100047722), Masulkar City Phase 3 (P52100014875),
+              C10 &amp; C11 (P52100048103), C12 (P52100054068), C13 (P52100054592), C14 (P52100054389).
+            </span>
+            <span>Kolte-Patil Developers Ltd.</span>
+          </div>
+        </div>
+      </footer>
+
+      {/* Floating Concierge Quick-Dock */}
+      <div className={`floating-dock ${scrolled ? '' : 'hidden'}`}>
+        <a
+          href={WHATSAPP_URL}
+          target="_blank"
+          rel="noreferrer"
+          className="btn-whatsapp"
+          style={{ padding: '0.6rem 1.05rem', fontSize: '0.78rem' }}
+          aria-label="Enquire on WhatsApp 7744009295"
+        >
+          <WhatsAppIcon size={15} /> WhatsApp
+        </a>
+        <a
+          href="tel:7744009295"
+          className="btn-outline-light"
+          style={{ padding: '0.6rem 1rem', fontSize: '0.78rem' }}
+        >
+          <Phone size={14} /> 7744009295
+        </a>
+        <button
+          className="btn-primary"
+          style={{ padding: '0.6rem 1.15rem', fontSize: '0.78rem' }}
+          onClick={() => openModal('visit')}
+        >
+          <Calendar size={14} /> Book Visit
+        </button>
+      </div>
+
+      {/* Lightbox Viewer */}
+      {lightbox && (
+        <div className="modal-backdrop" onClick={() => setLightbox(null)}>
+          <div className="lightbox-content" onClick={(e) => e.stopPropagation()}>
+            <button
+              onClick={() => setLightbox(null)}
+              aria-label="Close viewer"
+              style={{
+                position: 'absolute',
+                top: '-0.5rem',
+                right: 0,
+                background: '#FFFFFF',
+                border: 'none',
+                width: '38px',
+                height: '38px',
+                borderRadius: '50%',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                cursor: 'pointer',
+              }}
+            >
+              <X size={20} color="#142820" />
+            </button>
+
+            <img
+              src={lightbox.items[lightbox.index].src}
+              alt={lightbox.items[lightbox.index].caption}
+              className="lightbox-img"
+            />
+
+            <div style={{ display: 'flex', alignItems: 'center', gap: '1.25rem', color: '#FFFFFF' }}>
+              {lightbox.items.length > 1 && (
+                <button className="copy-btn" onClick={() => stepLightbox(-1)}>
+                  <ChevronLeft size={18} /> Prev
+                </button>
+              )}
+              <div style={{ textAlign: 'center' }}>
+                <div style={{ fontWeight: 600, textTransform: 'capitalize' }}>
+                  {lightbox.items[lightbox.index].title}
+                </div>
+                <div style={{ fontSize: '0.78rem', color: 'rgba(255,255,255,0.72)' }}>
+                  {lightbox.index + 1} / {lightbox.items.length}
+                </div>
+              </div>
+              {lightbox.items.length > 1 && (
+                <button className="copy-btn" onClick={() => stepLightbox(1)}>
+                  Next <ChevronRight size={18} />
+                </button>
+              )}
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* Enquiry / Brochure / Virtual Presentation Modal */}
+      {modalOpen && (
+        <div className="modal-backdrop" onClick={() => setModalOpen(false)}>
+          <div
+            className="modal-card"
+            role="dialog"
+            aria-modal="true"
+            aria-label="Enquire or Download Brochure"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button
+              onClick={() => setModalOpen(false)}
+              aria-label="Close modal"
+              style={{
+                position: 'absolute',
+                top: '1.25rem',
+                right: '1.25rem',
+                background: '#E6ECE8',
+                border: 'none',
+                width: '34px',
+                height: '34px',
+                borderRadius: '50%',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                cursor: 'pointer',
+              }}
+            >
+              <X size={18} color="#142820" />
+            </button>
+
+            {submitted ? (
+              <div style={{ textAlign: 'center', padding: '1.5rem 0' }}>
+                <CheckCircle2 size={48} color="#1F3A2E" style={{ margin: '0 auto 1rem' }} />
+                <h3 className="font-serif" style={{ fontSize: '2rem', color: '#142820' }}>
+                  Enquiry Received
+                </h3>
+                <p style={{ color: '#4E5652', marginTop: '0.5rem', fontSize: '0.92rem' }}>
+                  Thank you, <strong>{formData.name || 'Guest'}</strong>. Our Kolte-Patil
+                  relationship team will contact you between 9:30 AM and 8:00 PM regarding{' '}
+                  <strong>{formData.config}</strong> at Little Earth, Kiwale.
+                </p>
+                <button
+                  className="btn-forest"
+                  style={{ marginTop: '1.5rem' }}
+                  onClick={() => setModalOpen(false)}
+                >
+                  Done
+                </button>
+              </div>
+            ) : (
+              <form onSubmit={handleSubmit}>
+                <span className="eyebrow">
+                  {modalMode === 'brochure' ? 'Download Brochure' : 'Enquire / Site Visit'}
+                </span>
+                <h3 className="font-serif" style={{ fontSize: '1.9rem', color: '#142820', margin: '0.35rem 0 1rem' }}>
+                  {modalMode === 'brochure'
+                    ? 'Download Official Brochure'
+                    : 'Book Site Visit / Virtual Presentation'}
+                </h3>
+
+                <div className="form-group">
+                  <label className="form-label">Full Name</label>
+                  <input
+                    required
+                    type="text"
+                    className="form-input"
+                    placeholder="Enter your name"
+                    value={formData.name}
+                    onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+                  />
+                </div>
+
+                <div className="form-group">
+                  <label className="form-label">Mobile Number</label>
+                  <input
+                    required
+                    type="tel"
+                    className="form-input"
+                    placeholder="+91 98XXX XXXXX"
+                    value={formData.phone}
+                    onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
+                  />
+                </div>
+
+                <div className="form-group">
+                  <label className="form-label">Configuration</label>
+                  <select
+                    className="form-input"
+                    value={formData.config}
+                    onChange={(e) => setFormData({ ...formData, config: e.target.value })}
+                  >
+                    {CONFIGURATIONS.map((c) => (
+                      <option key={c.id} value={c.name}>
+                        {c.name} ({c.carpetRange})
+                      </option>
+                    ))}
+                  </select>
+                </div>
+
+                {modalMode === 'visit' && (
+                  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.75rem' }}>
+                    <div className="form-group">
+                      <label className="form-label">Preferred Date</label>
+                      <input
+                        type="date"
+                        className="form-input"
+                        value={formData.date}
+                        onChange={(e) => setFormData({ ...formData, date: e.target.value })}
+                      />
+                    </div>
+                    <div className="form-group">
+                      <label className="form-label">Time (9:30–20:00)</label>
+                      <input
+                        type="time"
+                        className="form-input"
+                        value={formData.time}
+                        onChange={(e) => setFormData({ ...formData, time: e.target.value })}
+                      />
+                    </div>
+                  </div>
+                )}
+
+                <label style={{ display: 'flex', gap: '0.5rem', alignItems: 'flex-start', fontSize: '0.75rem', color: '#4E5652', marginBottom: '1rem' }}>
+                  <input
+                    type="checkbox"
+                    checked={formData.consent}
+                    onChange={(e) => setFormData({ ...formData, consent: e.target.checked })}
+                    required
+                  />
+                  <span>
+                    I agree to be contacted by Kolte-Patil via email, SMS, WhatsApp &amp; calls.
+                  </span>
+                </label>
+
+                <button type="submit" className="btn-primary" style={{ width: '100%' }}>
+                  {modalMode === 'brochure' ? (
+                    <>
+                      <Download size={16} /> Submit &amp; Download Brochure
+                    </>
+                  ) : (
+                    <>
+                      <Calendar size={16} /> Submit Now
+                    </>
+                  )}
+                </button>
+              </form>
+            )}
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}

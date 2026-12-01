@@ -1,0 +1,397 @@
+{
+  "logos": {
+    "koltePatil": "/assets/logos/kolte-patil-logo.jpg",
+    "littleEarth": "/assets/logos/little-earth-logo.png"
+  },
+  "hero": {
+    "desktop": "/assets/hero/hero-desktop.jpg",
+    "mobile": "/assets/hero/hero-mobile.jpg"
+  },
+  "amenities": [
+    {
+      "label": "Library",
+      "icon": "/assets/amenities/amenity-1.png"
+    },
+    {
+      "label": "Jogging Track",
+      "icon": "/assets/amenities/amenity-2.png"
+    },
+    {
+      "label": "Cricket Practice Area",
+      "icon": "/assets/amenities/amenity-3.png"
+    },
+    {
+      "label": "Basket Ball Court",
+      "icon": "/assets/amenities/amenity-4.png"
+    },
+    {
+      "label": "Badminton Court",
+      "icon": "/assets/amenities/amenity-5.png"
+    },
+    {
+      "label": "Two tennis court",
+      "icon": "/assets/amenities/amenity-6.png"
+    },
+    {
+      "label": "Skating Rink",
+      "icon": "/assets/amenities/amenity-7.png"
+    },
+    {
+      "label": "Pergola",
+      "icon": "/assets/amenities/amenity-8.png"
+    },
+    {
+      "label": "Landscape garden",
+      "icon": "/assets/amenities/amenity-9.png"
+    },
+    {
+      "label": "Gymnasium",
+      "icon": "/assets/amenities/amenity-10.png"
+    },
+    {
+      "label": "Gazebo",
+      "icon": "/assets/amenities/amenity-11.png"
+    },
+    {
+      "label": "Card Room",
+      "icon": "/assets/amenities/amenity-12.png"
+    },
+    {
+      "label": "Amphitheatre",
+      "icon": "/assets/amenities/amenity-13.png"
+    },
+    {
+      "label": "Spa",
+      "icon": "/assets/amenities/amenity-14.jpg"
+    },
+    {
+      "label": "Shopping Plaza",
+      "icon": "/assets/amenities/amenity-15.jpg"
+    },
+    {
+      "label": "Glasshouse Café",
+      "icon": "/assets/amenities/amenity-16.jpg"
+    },
+    {
+      "label": "Yoga Room",
+      "icon": "/assets/amenities/amenity-17.png"
+    },
+    {
+      "label": "Kids Play Area",
+      "icon": "/assets/amenities/amenity-18.png"
+    },
+    {
+      "label": "Central Park",
+      "icon": "/assets/amenities/amenity-19.png"
+    },
+    {
+      "label": "Community Hall",
+      "icon": "/assets/amenities/amenity-20.png"
+    },
+    {
+      "label": "27X9 mt Swimming Pool + Kid's Pool",
+      "icon": "/assets/amenities/amenity-21.png"
+    }
+  ],
+  "gallery": [
+    {
+      "id": 1,
+      "title": "bedroom",
+      "caption": "Stylish bedrooms designed for families seeking homes near Symbiosis Skills & Open University.",
+      "category": "Interior",
+      "src": "/assets/gallery/gallery-1.jpg"
+    },
+    {
+      "id": 2,
+      "title": "bedroom",
+      "caption": "Discover well-planned bedrooms crafted in one of the finest new residential projects in Pune.",
+      "category": "Interior",
+      "src": "/assets/gallery/gallery-2.jpg"
+    },
+    {
+      "id": 3,
+      "title": "bedroom",
+      "caption": "A glimpse into modern bedroom designs in ongoing residential projects across Pune.",
+      "category": "Interior",
+      "src": "/assets/gallery/gallery-3.jpg"
+    },
+    {
+      "id": 4,
+      "title": "living room",
+      "caption": "Elevate your Pune real estate journey with elegant living room spaces designed for comfort.",
+      "category": "Interior",
+      "src": "/assets/gallery/gallery-4.jpg"
+    },
+    {
+      "id": 5,
+      "title": "dining area",
+      "caption": "Explore functional dining spaces built into well-ventilated flats in Pune.",
+      "category": "Interior",
+      "src": "/assets/gallery/gallery-5.jpg"
+    },
+    {
+      "id": 6,
+      "title": "dining area",
+      "caption": "Thoughtfully designed dining areas that enrich daily life in modern apartments in Pune.",
+      "category": "Interior",
+      "src": "/assets/gallery/gallery-6.jpg"
+    },
+    {
+      "id": 7,
+      "title": "living room",
+      "caption": "Invest in premium living rooms that reflect the value of smart property investment in Pune.",
+      "category": "Interior",
+      "src": "/assets/gallery/gallery-7.jpg"
+    },
+    {
+      "id": 8,
+      "title": "seating nook",
+      "caption": "Unwind in cozy seating nooks outside your dream home for sale in Pune.",
+      "category": "Exterior",
+      "src": "/assets/gallery/gallery-8.jpg"
+    },
+    {
+      "id": 9,
+      "title": "seating nook",
+      "caption": "Relax in serene outdoor seating spaces offered by premium residential properties in Pune.",
+      "category": "Exterior",
+      "src": "/assets/gallery/gallery-9.jpg"
+    },
+    {
+      "id": 10,
+      "title": "elevation",
+      "caption": "A striking elevation view showcasing the architectural beauty of your future property in Pune.",
+      "category": "Exterior",
+      "src": "/assets/gallery/gallery-10.jpg"
+    },
+    {
+      "id": 11,
+      "title": "swimming pool top view",
+      "caption": "Take in the top-view of a refreshing swimming pool at new residential projects in Pune.",
+      "category": "Exterior",
+      "src": "/assets/gallery/gallery-11.jpg"
+    },
+    {
+      "id": 12,
+      "title": "pocket park",
+      "caption": "Embrace community life with tranquil pocket parks in flats in Kiwale, Pune.",
+      "category": "Exterior",
+      "src": "/assets/gallery/gallery-12.jpg"
+    },
+    {
+      "id": 13,
+      "title": "bonfire area",
+      "caption": "Enjoy winter evenings at the bonfire area in lifestyle-driven apartments on Kiwale-Mamurdi Road.",
+      "category": "Exterior",
+      "src": "/assets/gallery/gallery-13.jpg"
+    },
+    {
+      "id": 14,
+      "title": "seating nook",
+      "caption": "Cozy up in outdoor seating areas in thoughtfully crafted property for sale in Mamurdi.",
+      "category": "Exterior",
+      "src": "/assets/gallery/gallery-14.jpg"
+    },
+    {
+      "id": 15,
+      "title": "kids play area",
+      "caption": "Let your children thrive in vibrant play areas at residential projects in Kiwale, Pune.",
+      "category": "Exterior",
+      "src": "/assets/gallery/gallery-15.jpg"
+    },
+    {
+      "id": 16,
+      "title": "multipurose court",
+      "caption": "Indulge in sports and recreation at the multipurpose court in 2 BHK residences in Kiwale.",
+      "category": "Exterior",
+      "src": "/assets/gallery/gallery-16.jpg"
+    },
+    {
+      "id": 17,
+      "title": "swimming pool",
+      "caption": "Dive into leisure with luxurious pools available in 3 BHK flats at Mamurdi.",
+      "category": "Exterior",
+      "src": "/assets/gallery/gallery-17.jpg"
+    },
+    {
+      "id": 18,
+      "title": "swimming pool with deck",
+      "caption": "Lounge by the pool deck in our gated community apartments in Pune.",
+      "category": "Exterior",
+      "src": "/assets/gallery/gallery-18.jpg"
+    },
+    {
+      "id": 19,
+      "title": "glasshouse cafe",
+      "caption": "Socialize or relax at the elegant glasshouse café in flats with swimming pool amenities in Pune.",
+      "category": "Exterior",
+      "src": "/assets/gallery/gallery-19.jpg"
+    },
+    {
+      "id": 20,
+      "title": "green way boulevard",
+      "caption": "Walk the lush green-way boulevard that defines luxury apartment living in Pune.",
+      "category": "Exterior",
+      "src": "/assets/gallery/gallery-20.jpg"
+    },
+    {
+      "id": 21,
+      "title": "amphitheatre",
+      "caption": "Experience open-air entertainment at the amphitheatre in our affordable flats in Pune.",
+      "category": "Exterior",
+      "src": "/assets/gallery/gallery-21.jpg"
+    }
+  ],
+  "masterplan": {
+    "id": 1,
+    "title": "Masterplan",
+    "caption": "The master plan includes well-designed residential spaces with a dedicated basketball court in Pune.",
+    "src": "/assets/floorplans/plan-1.jpg"
+  },
+  "floorplans": [
+    {
+      "id": 2,
+      "title": "2.5 bhk type 5 - tower d2",
+      "caption": "Discover thoughtfully designed unit plans in ready to move apartments Pune.",
+      "src": "/assets/floorplans/plan-2.jpg"
+    },
+    {
+      "id": 3,
+      "title": "3 bhk type 4 - tower d2",
+      "caption": "Explore future-ready unit layouts in under construction projects in Pune.",
+      "src": "/assets/floorplans/plan-3.jpg"
+    },
+    {
+      "id": 4,
+      "title": "2 bhk type 3 - tower d2",
+      "caption": "Smartly planned flats with seamless access to the Mumbai-Pune Expressway.",
+      "src": "/assets/floorplans/plan-4.jpg"
+    },
+    {
+      "id": 5,
+      "title": "3 bhk type 2 - tower d2",
+      "caption": "Strategically located apartments offering modern layouts near Symbiosis Skills University, Pune.",
+      "src": "/assets/floorplans/plan-5.jpg"
+    },
+    {
+      "id": 6,
+      "title": "2 bhk type 1 - tower d2",
+      "caption": "Check out spacious units in properties near MCA Stadium, Pune.",
+      "src": "/assets/floorplans/plan-6.jpg"
+    },
+    {
+      "id": 7,
+      "title": "2.5 bhk type 5 - Tower d1",
+      "caption": "Thoughtfully planned homes near Aditya Birla Hospital in Pune.",
+      "src": "/assets/floorplans/plan-7.jpg"
+    },
+    {
+      "id": 8,
+      "title": "3 bhk type 4 - Tower d1",
+      "caption": "Discover unit plans in some of the best residential areas Pune has to offer.",
+      "src": "/assets/floorplans/plan-8.jpg"
+    },
+    {
+      "id": 9,
+      "title": "2 bhk type 3 - Tower d1",
+      "caption": "Planning to buy a flat in Pune? Start with our well-laid-out unit plans.",
+      "src": "/assets/floorplans/plan-9.jpg"
+    },
+    {
+      "id": 10,
+      "title": "3 bhk type 2 - Tower d1",
+      "caption": "Explore budget-friendly unit plans designed for affordable homes in Pune.",
+      "src": "/assets/floorplans/plan-10.jpg"
+    },
+    {
+      "id": 11,
+      "title": "2 bhk type 1 - Tower d1",
+      "caption": "Sneak peek into future-ready unit layouts from upcoming residential projects in Pune.",
+      "src": "/assets/floorplans/plan-11.jpg"
+    },
+    {
+      "id": 12,
+      "title": "3 bhk unit plan - type 3 odd",
+      "caption": "Smartly designed units ideal for investment properties in Pune.",
+      "src": "/assets/floorplans/plan-12.jpg"
+    },
+    {
+      "id": 13,
+      "title": "3 bhk unit plan - type 1",
+      "caption": "Explore functional and spacious unit plans for 2 BHK flats in Pune.",
+      "src": "/assets/floorplans/plan-13.jpg"
+    },
+    {
+      "id": 14,
+      "title": "2 bhk unit plan - type 2 ODD",
+      "caption": "Elegant and expansive unit layouts for modern 3 BHK flats in Pune.",
+      "src": "/assets/floorplans/plan-14.jpg"
+    },
+    {
+      "id": 15,
+      "title": "2 BHK unit plan - type 2",
+      "caption": "A curated look at unit plans from Kolte Patil’s Little Earth township.",
+      "src": "/assets/floorplans/plan-15.jpg"
+    },
+    {
+      "id": 16,
+      "title": "2 BHK ODD TYPE1",
+      "caption": "Explore home layouts designed for balanced living at Little Earth, Pune.",
+      "src": "/assets/floorplans/plan-16.jpg"
+    },
+    {
+      "id": 17,
+      "title": "2 BHK ODD TYPE2",
+      "caption": "View unit plans from top-tier residential properties on Kiwale-Mamurdi Road.",
+      "src": "/assets/floorplans/plan-17.jpg"
+    },
+    {
+      "id": 18,
+      "title": "2 BHK ODD TYPE3",
+      "caption": "Discover an efficient flat in Kiwale-Mamurdi Road corridor.",
+      "src": "/assets/floorplans/plan-18.jpg"
+    },
+    {
+      "id": 19,
+      "title": "2 BHK EVEN TYPE1",
+      "caption": "Modern unit plans crafted for secure living in Pune’s gated communities.",
+      "src": "/assets/floorplans/plan-19.jpg"
+    },
+    {
+      "id": 20,
+      "title": "2 BHK EVEN TYPE2",
+      "caption": "Home layouts that complement lifestyle amenities in Pune’s vibrant residential spaces.",
+      "src": "/assets/floorplans/plan-20.jpg"
+    },
+    {
+      "id": 21,
+      "title": "2 BHK EVEN TYPE3",
+      "caption": "Unit plans designed to align with clubhouse-centric residential living in Pune.",
+      "src": "/assets/floorplans/plan-21.jpg"
+    },
+    {
+      "id": 22,
+      "title": "2 BHK 3RD FLOOR TYPE1",
+      "caption": "Choose from unit plans in residential projects featuring luxurious swimming pool amenities in Pune.",
+      "src": "/assets/floorplans/plan-22.jpg"
+    },
+    {
+      "id": 23,
+      "title": "2 BHK 3RD FLOOR TYPE2",
+      "caption": "Unit layouts planned for homes in residential complexes with gymnasiums.",
+      "src": "/assets/floorplans/plan-23.jpg"
+    },
+    {
+      "id": 24,
+      "title": "2 BHK 3RD FLOOR TYPE3",
+      "caption": "Explore residential units surrounded by top-tier sports amenities in Pune.",
+      "src": "/assets/floorplans/plan-24.jpg"
+    },
+    {
+      "id": 25,
+      "title": "2 BHK 3RD FLOOR TYPE4",
+      "caption": "Designed for sports enthusiasts – unit plans in homes featuring cricket practice areas in Pune.",
+      "src": "/assets/floorplans/plan-25.jpg"
+    }
+  ]
+}

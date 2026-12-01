@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://littleearthbykoltepatil.com/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://littleearthbykoltepatil.com/assets/hero/hero-desktop.jpg</image:loc>
+      <image:title>Little Earth by Kolte Patil, Kiwale, PCMC — 25-Acre Township</image:title>
+      <image:caption>Kolte Patil Little Earth Kiwale Pune 2, 2.5 and 3 BHK Flats</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://littleearthbykoltepatil.com/assets/floorplans/plan-1.jpg</image:loc>
+      <image:title>Kolte Patil Little Earth Kiwale Masterplan</image:title>
+      <image:caption>Master Layout of Little Earth by Kolte Patil, Kiwale-Mamurdi Road, PCMC</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://littleearthbykoltepatil.com/assets/gallery/gallery-10.jpg</image:loc>
+      <image:title>Little Earth by Kolte Patil Kiwale Elevation</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://littleearthbykoltepatil.com/assets/gallery/gallery-17.jpg</image:loc>
+      <image:title>Little Earth Kiwale Swimming Pool &amp; Clubhouse</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://littleearthbykoltepatil.com/assets/gallery/gallery-20.jpg</image:loc>
+      <image:title>Little Earth Kiwale Green-Way Boulevard</image:title>
+    </image:image>
+  </url>
+</urlset>

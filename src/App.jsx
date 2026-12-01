@@ -263,18 +263,17 @@ export default function App() {
             <div className="hero-anim-1">
               <span className="live-badge">
                 <span className="live-dot" />
-                800+ Families Residing • Kiwale–Mamurdi Road, Pune
+                800+ Families Residing • Kiwale–Mamurdi Road, PCMC, Pune
               </span>
             </div>
 
             <h1 className="hero-title hero-anim-2">
-              Build Your Desired Life, <em>Create Your Own Small World</em>
+              Kolte Patil Little Earth, Kiwale — <em>Create Your Own Small World</em>
             </h1>
 
             <p className="hero-subtitle hero-anim-3">
-              Little Earth: 2 BHK, 2.5 BHK &amp; 3 BHK flats in Kiwale residential project.
-              Experience an integrated 25-acre township just 1 minute from the Mumbai–Pune
-              Expressway.
+              Little Earth by Kolte Patil, Kiwale, PCMC: 2 BHK, 2.5 BHK &amp; 3 BHK flats in
+              an integrated 25-acre township just 1 minute from the Mumbai–Pune Expressway.
             </p>
 
             <div className="hero-actions hero-anim-4">

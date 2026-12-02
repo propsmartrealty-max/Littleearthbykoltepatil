@@ -230,12 +230,13 @@ export default function App() {
           SourceURL: window.location.href,
         }),
       });
-      if (!res.ok) {
-        throw new Error('Submission failed');
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || data.success === false || data.success === 'false') {
+        throw new Error(data.message || 'Submission failed');
       }
       setSubmitted(true);
-    } catch {
-      setSubmitError('Could not send right now. Please tap WhatsApp or Call Now.');
+    } catch (err) {
+      setSubmitError(err?.message || 'Could not send right now. Please tap WhatsApp or Call Now.');
     } finally {
       setSubmitting(false);
     }

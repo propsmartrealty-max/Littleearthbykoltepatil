@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "name": "Kolte Patil Little Earth, Kiwale, PCMC",
+  "description": "25-acre integrated residential township by Kolte-Patil on Kiwale-Mamurdi Road, PCMC, Pune offering 2, 2.5 & 3 BHK residences.",
+  "url": "https://littleearthbykoltepatil.com/",
+  "publisher": {
+    "name": "Little Earth by Kolte-Patil, Kiwale",
+    "url": "https://littleearthbykoltepatil.com/",
+    "telephone": "+91-7744009295"
+  },
+  "resources": [
+    {
+      "name": "Project Overview",
+      "url": "https://littleearthbykoltepatil.com/overview",
+      "type": "webpage"
+    },
+    {
+      "name": "2 BHK Residences",
+      "url": "https://littleearthbykoltepatil.com/kolte-patil-little-earth-2-bhk",
+      "type": "webpage"
+    },
+    {
+      "name": "2.5 BHK Residences",
+      "url": "https://littleearthbykoltepatil.com/kolte-patil-little-earth-2-5-bhk",
+      "type": "webpage"
+    },
+    {
+      "name": "3 BHK Residences",
+      "url": "https://littleearthbykoltepatil.com/kolte-patil-little-earth-3-bhk",
+      "type": "webpage"
+    },
+    {
+      "name": "Price List & EMI",
+      "url": "https://littleearthbykoltepatil.com/little-earth-kiwale-price-list",
+      "type": "webpage"
+    },
+    {
+      "name": "Masterplan & Floor Plans",
+      "url": "https://littleearthbykoltepatil.com/floor-plans",
+      "type": "webpage"
+    },
+    {
+      "name": "Amenities",
+      "url": "https://littleearthbykoltepatil.com/amenities",
+      "type": "webpage"
+    },
+    {
+      "name": "Location & Connectivity",
+      "url": "https://littleearthbykoltepatil.com/location",
+      "type": "webpage"
+    },
+    {
+      "name": "MahaRERA & FAQs",
+      "url": "https://littleearthbykoltepatil.com/maharera-faqs",
+      "type": "webpage"
+    },
+    {
+      "name": "Sitemap Index",
+      "url": "https://littleearthbykoltepatil.com/sitemap-index.xml",
+      "type": "sitemap"
+    },
+    {
+      "name": "LLMs Documentation",
+      "url": "https://littleearthbykoltepatil.com/llms.txt",
+      "type": "llms-txt"
+    }
+  ]
+}

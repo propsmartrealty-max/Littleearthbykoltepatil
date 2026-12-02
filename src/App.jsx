@@ -301,12 +301,14 @@ export default function App() {
             aria-label="Little Earth by Kolte-Patil"
           >
             <div className="logo-pill">
-              <img src={ASSETS.logos.koltePatil} alt="Kolte-Patil" />
+              <img src={ASSETS.logos.koltePatil} alt="Kolte-Patil" width="30" height="30" />
             </div>
             <img
               src={ASSETS.logos.littleEarth}
               alt="Little Earth by Kolte-Patil"
               className="le-logo-img"
+              width="63"
+              height="36"
             />
           </a>
 
@@ -350,6 +352,8 @@ export default function App() {
         </div>
       </header>
 
+      {/* Main Content Landmark */}
+      <main>
       {/* Hero Section with Ken Burns Motion & Animated Counters */}
       <section id="top" className="hero">
         <picture>
@@ -358,6 +362,8 @@ export default function App() {
             src={ASSETS.hero.desktop}
             alt="Kolte Patil Little Earth, Kiwale, PCMC — 25-Acre Integrated Residential Township"
             className="hero-bg-img"
+            width="1440"
+            height="810"
             fetchPriority="high"
             decoding="async"
           />
@@ -463,7 +469,13 @@ export default function App() {
         <div className="container overview-grid">
           <Reveal variant="left">
             <div className="photo-frame">
-              <img src={elevationPhoto.src} alt={elevationPhoto.caption} />
+              <img
+                src={elevationPhoto.src}
+                alt={elevationPhoto.caption}
+                width="640"
+                height="440"
+                decoding="async"
+              />
               <div className="visual-caption">
                 <span style={{ textTransform: 'capitalize' }}>{elevationPhoto.title}</span>
                 <span style={{ color: '#DFAF7E', fontWeight: 600 }}>800+ Families</span>
@@ -530,7 +542,14 @@ export default function App() {
               <Reveal key={item.label} variant="scale" delay={(idx % 7) * 55}>
                 <div className="amenity-icon-card">
                   <div className="amenity-icon-wrap">
-                    <img src={item.icon} alt={item.label} loading="lazy" />
+                    <img
+                      src={item.icon}
+                      alt={item.label}
+                      width="44"
+                      height="44"
+                      loading="lazy"
+                      decoding="async"
+                    />
                   </div>
                   <span className="amenity-icon-label">{item.label}</span>
                 </div>
@@ -577,7 +596,14 @@ export default function App() {
                   tabIndex={0}
                   onKeyDown={(e) => e.key === 'Enter' && openLightbox(filteredGallery, idx)}
                 >
-                  <img src={g.src} alt={g.caption} loading="lazy" />
+                  <img
+                    src={g.src}
+                    alt={g.caption}
+                    width="400"
+                    height="300"
+                    loading="lazy"
+                    decoding="async"
+                  />
                   <div className="gallery-overlay">
                     <div>
                       <div className="gallery-cat">{g.category}</div>
@@ -611,6 +637,10 @@ export default function App() {
                   src={ASSETS.masterplan.src}
                   alt={ASSETS.masterplan.caption}
                   className="masterplan-img"
+                  width="800"
+                  height="533"
+                  loading="lazy"
+                  decoding="async"
                   onClick={() => openLightbox([ASSETS.masterplan], 0)}
                 />
                 <div>
@@ -655,7 +685,14 @@ export default function App() {
                   tabIndex={0}
                   onKeyDown={(e) => e.key === 'Enter' && openLightbox(filteredFloorPlans, idx)}
                 >
-                  <img src={fp.src} alt={fp.caption} loading="lazy" />
+                  <img
+                    src={fp.src}
+                    alt={fp.caption}
+                    width="400"
+                    height="300"
+                    loading="lazy"
+                    decoding="async"
+                  />
                   <div className="floorplan-card-body">
                     <span className="floorplan-title">{fp.title}</span>
                     <ZoomIn size={16} color="#C28E5C" />
@@ -694,10 +731,11 @@ export default function App() {
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '1.25rem' }}>
                 <div>
                   <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.8rem', marginBottom: '0.25rem' }}>
-                    <span>Down Payment</span>
+                    <label htmlFor="emi-down-payment">Down Payment</label>
                     <strong>{downPaymentPct}%</strong>
                   </div>
                   <input
+                    id="emi-down-payment"
                     type="range"
                     min="10"
                     max="50"
@@ -709,10 +747,11 @@ export default function App() {
                 </div>
                 <div>
                   <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.8rem', marginBottom: '0.25rem' }}>
-                    <span>Loan Tenure</span>
+                    <label htmlFor="emi-tenure">Loan Tenure</label>
                     <strong>{tenureYears} Years</strong>
                   </div>
                   <input
+                    id="emi-tenure"
                     type="range"
                     min="10"
                     max="30"
@@ -890,6 +929,7 @@ export default function App() {
           </div>
         </div>
       </section>
+      </main>
 
       {/* Footer */}
       <footer className="footer">
@@ -898,12 +938,14 @@ export default function App() {
             <div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.85rem', marginBottom: '1rem' }}>
                 <div className="logo-pill">
-                  <img src={ASSETS.logos.koltePatil} alt="Kolte-Patil" />
+                  <img src={ASSETS.logos.koltePatil} alt="Kolte-Patil" width="30" height="30" />
                 </div>
                 <img
                   src={ASSETS.logos.littleEarth}
                   alt="Little Earth"
                   className="le-logo-img"
+                  width="63"
+                  height="36"
                 />
               </div>
               <p style={{ fontSize: '0.88rem', maxWidth: '380px' }}>
@@ -913,9 +955,9 @@ export default function App() {
             </div>
 
             <div>
-              <h4 style={{ color: '#FFFFFF', fontSize: '0.88rem', marginBottom: '0.85rem', letterSpacing: '0.08em', textTransform: 'uppercase' }}>
+              <h3 style={{ color: '#FFFFFF', fontSize: '0.88rem', marginBottom: '0.85rem', letterSpacing: '0.08em', textTransform: 'uppercase' }}>
                 Site Address &amp; Contact
-              </h4>
+              </h3>
               <p style={{ fontSize: '0.86rem', display: 'flex', gap: '0.5rem', marginBottom: '0.75rem' }}>
                 <MapPin size={16} color="#DFAF7E" style={{ flexShrink: 0, marginTop: '3px' }} />
                 <span>
@@ -935,9 +977,9 @@ export default function App() {
             </div>
 
             <div>
-              <h4 style={{ color: '#FFFFFF', fontSize: '0.88rem', marginBottom: '0.85rem', letterSpacing: '0.08em', textTransform: 'uppercase' }}>
+              <h3 style={{ color: '#FFFFFF', fontSize: '0.88rem', marginBottom: '0.85rem', letterSpacing: '0.08em', textTransform: 'uppercase' }}>
                 Virtual Presentation &amp; Visit
-              </h4>
+              </h3>
               <p style={{ fontSize: '0.86rem', marginBottom: '1rem' }}>
                 Official hours: 9:30 to 20:00. Schedule a private tour or request the official
                 brochure.
@@ -1164,8 +1206,9 @@ export default function App() {
                 </h3>
 
                 <div className="form-group">
-                  <label className="form-label">Full Name</label>
+                  <label htmlFor="lead-name" className="form-label">Full Name</label>
                   <input
+                    id="lead-name"
                     required
                     type="text"
                     className="form-input"
@@ -1176,8 +1219,9 @@ export default function App() {
                 </div>
 
                 <div className="form-group">
-                  <label className="form-label">Mobile Number</label>
+                  <label htmlFor="lead-phone" className="form-label">Mobile Number</label>
                   <input
+                    id="lead-phone"
                     required
                     type="tel"
                     className="form-input"
@@ -1188,8 +1232,9 @@ export default function App() {
                 </div>
 
                 <div className="form-group">
-                  <label className="form-label">Email (Optional)</label>
+                  <label htmlFor="lead-email" className="form-label">Email (Optional)</label>
                   <input
+                    id="lead-email"
                     type="email"
                     className="form-input"
                     placeholder="you@example.com"
@@ -1199,8 +1244,9 @@ export default function App() {
                 </div>
 
                 <div className="form-group">
-                  <label className="form-label">Configuration</label>
+                  <label htmlFor="lead-config" className="form-label">Configuration</label>
                   <select
+                    id="lead-config"
                     className="form-input"
                     value={formData.config}
                     onChange={(e) => setFormData({ ...formData, config: e.target.value })}
@@ -1216,8 +1262,9 @@ export default function App() {
                 {modalMode === 'visit' && (
                   <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.75rem' }}>
                     <div className="form-group">
-                      <label className="form-label">Preferred Date</label>
+                      <label htmlFor="lead-date" className="form-label">Preferred Date</label>
                       <input
+                        id="lead-date"
                         type="date"
                         className="form-input"
                         value={formData.date}
@@ -1225,8 +1272,9 @@ export default function App() {
                       />
                     </div>
                     <div className="form-group">
-                      <label className="form-label">Time (9:30–20:00)</label>
+                      <label htmlFor="lead-time" className="form-label">Time (9:30–20:00)</label>
                       <input
+                        id="lead-time"
                         type="time"
                         className="form-input"
                         value={formData.time}

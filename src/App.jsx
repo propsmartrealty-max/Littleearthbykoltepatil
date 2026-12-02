@@ -439,9 +439,10 @@ export default function App() {
               <a
                 href="tel:7744009295"
                 className="tab-btn"
+                aria-label="Call Sales Desk"
                 style={{ textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: '0.45rem' }}
               >
-                <Phone size={15} /> 7744009295
+                <Phone size={15} /> Call Now
               </a>
             </div>
           </Reveal>
@@ -819,8 +820,13 @@ export default function App() {
                 </span>
               </p>
               <p style={{ fontSize: '0.86rem' }}>
-                Call: <strong style={{ color: '#FFFFFF' }}>7744009295</strong> •{' '}
-                <span>sales@koltepatil.com</span>
+                <a
+                  href="tel:7744009295"
+                  style={{ color: '#FFFFFF', fontWeight: 600, textDecoration: 'none' }}
+                >
+                  Call Sales Desk
+                </a>{' '}
+                • <span>sales@koltepatil.com</span>
               </p>
             </div>
 
@@ -884,9 +890,10 @@ export default function App() {
         <a
           href="tel:7744009295"
           className="btn-outline-light"
+          aria-label="Call Now"
           style={{ padding: '0.6rem 1rem', fontSize: '0.78rem' }}
         >
-          <Phone size={14} /> 7744009295
+          <Phone size={14} /> Call Now
         </a>
         <button
           className="btn-primary"

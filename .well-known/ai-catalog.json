@@ -1,68 +1,33 @@
 {
-  "schema_version": "1.0",
-  "name": "Kolte Patil Little Earth, Kiwale, PCMC",
-  "description": "25-acre integrated residential township by Kolte-Patil on Kiwale-Mamurdi Road, PCMC, Pune offering 2, 2.5 & 3 BHK residences.",
-  "url": "https://littleearthbykoltepatil.com/",
-  "publisher": {
-    "name": "Little Earth by Kolte-Patil, Kiwale",
-    "url": "https://littleearthbykoltepatil.com/",
-    "telephone": "+91-7744009295"
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Kolte Patil Little Earth, Kiwale, PCMC",
+    "documentationUrl": "https://littleearthbykoltepatil.com/llms.txt",
+    "logoUrl": "https://littleearthbykoltepatil.com/favicon-512x512.png"
   },
-  "resources": [
+  "entries": [
     {
-      "name": "Project Overview",
-      "url": "https://littleearthbykoltepatil.com/overview",
-      "type": "webpage"
-    },
-    {
-      "name": "2 BHK Residences",
-      "url": "https://littleearthbykoltepatil.com/kolte-patil-little-earth-2-bhk",
-      "type": "webpage"
-    },
-    {
-      "name": "2.5 BHK Residences",
-      "url": "https://littleearthbykoltepatil.com/kolte-patil-little-earth-2-5-bhk",
-      "type": "webpage"
-    },
-    {
-      "name": "3 BHK Residences",
-      "url": "https://littleearthbykoltepatil.com/kolte-patil-little-earth-3-bhk",
-      "type": "webpage"
-    },
-    {
-      "name": "Price List & EMI",
-      "url": "https://littleearthbykoltepatil.com/little-earth-kiwale-price-list",
-      "type": "webpage"
-    },
-    {
-      "name": "Masterplan & Floor Plans",
-      "url": "https://littleearthbykoltepatil.com/floor-plans",
-      "type": "webpage"
-    },
-    {
-      "name": "Amenities",
-      "url": "https://littleearthbykoltepatil.com/amenities",
-      "type": "webpage"
-    },
-    {
-      "name": "Location & Connectivity",
-      "url": "https://littleearthbykoltepatil.com/location",
-      "type": "webpage"
-    },
-    {
-      "name": "MahaRERA & FAQs",
-      "url": "https://littleearthbykoltepatil.com/maharera-faqs",
-      "type": "webpage"
-    },
-    {
-      "name": "Sitemap Index",
-      "url": "https://littleearthbykoltepatil.com/sitemap-index.xml",
-      "type": "sitemap"
-    },
-    {
-      "name": "LLMs Documentation",
+      "identifier": "urn:air:littleearthbykoltepatil.com:docs:llms",
+      "displayName": "Little Earth Kiwale LLMs Guide",
+      "type": "text/markdown",
       "url": "https://littleearthbykoltepatil.com/llms.txt",
-      "type": "llms-txt"
+      "description": "Structured overview of Kolte Patil Little Earth, Kiwale, PCMC — 2, 2.5 & 3 BHK configurations, pricing, floor plans, amenities, MahaRERA & location.",
+      "representativeQueries": [
+        "Kolte Patil Little Earth Kiwale floor plans and price",
+        "Little Earth by Kolte Patil Kiwale PCMC amenities and MahaRERA",
+        "2 BHK and 3 BHK flats in Little Earth Kiwale Pune"
+      ]
+    },
+    {
+      "identifier": "urn:air:littleearthbykoltepatil.com:sitemap:index",
+      "displayName": "Little Earth Kiwale Sitemap Index",
+      "type": "application/xml",
+      "url": "https://littleearthbykoltepatil.com/sitemap-index.xml",
+      "description": "Complete XML sitemap index covering 15 clean URLs and 47 project images.",
+      "representativeQueries": [
+        "Little Earth Kiwale all pages sitemap",
+        "Kolte Patil Little Earth floor plan images"
+      ]
     }
   ]
 }

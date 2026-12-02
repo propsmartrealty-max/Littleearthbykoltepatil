@@ -45,13 +45,13 @@ function WhatsAppIcon({ size = 16 }) {
 }
 
 const SECTIONS = [
-  { id: 'top', label: 'Home' },
-  { id: 'overview', label: 'Overview' },
-  { id: 'amenities', label: 'Amenities' },
-  { id: 'gallery', label: 'Gallery' },
-  { id: 'plans', label: 'Plans' },
-  { id: 'connectivity', label: 'Location' },
-  { id: 'faqs', label: 'FAQs' },
+  { id: 'top', path: '/', label: 'Home', title: 'Kolte Patil Little Earth, Kiwale | Little Earth by Kolte Patil, Kiwale, PCMC — 2, 2.5 & 3 BHK Flats' },
+  { id: 'overview', path: '/overview', label: 'Overview', title: 'Project Overview | Kolte Patil Little Earth, Kiwale, PCMC' },
+  { id: 'amenities', path: '/amenities', label: 'Amenities', title: '21+ Lifestyle Amenities | Kolte Patil Little Earth, Kiwale, PCMC' },
+  { id: 'gallery', path: '/gallery', label: 'Gallery', title: 'Project Gallery & Sample Flats | Little Earth by Kolte Patil, Kiwale' },
+  { id: 'plans', path: '/floor-plans', label: 'Plans', title: 'Masterplan & 24 Floor Plans (2, 2.5 & 3 BHK) | Little Earth Kiwale' },
+  { id: 'connectivity', path: '/location', label: 'Location', title: 'Location & Connectivity | Kolte Patil Little Earth, Kiwale, PCMC' },
+  { id: 'faqs', path: '/maharera-faqs', label: 'FAQs', title: 'MahaRERA Registration & FAQs | Little Earth by Kolte Patil, Kiwale' },
 ];
 
 export default function App() {
@@ -78,6 +78,42 @@ export default function App() {
     time: '11:00',
     consent: true,
   });
+
+  // Clean History API navigation (zero # in URLs)
+  const navigateTo = (e, path, sectionId) => {
+    if (e) e.preventDefault();
+    if (window.location.pathname !== path) {
+      window.history.pushState(null, '', path);
+    }
+    const sec = SECTIONS.find((s) => s.id === sectionId);
+    if (sec) document.title = sec.title;
+    if (sectionId === 'top') {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } else {
+      document.getElementById(sectionId)?.scrollIntoView({ behavior: 'smooth' });
+    }
+    setActiveSection(sectionId);
+  };
+
+  // Initial route & browser back/forward sync
+  useEffect(() => {
+    const syncRoute = () => {
+      const cleanPath = window.location.pathname.replace(/\/+$/, '') || '/';
+      const match = SECTIONS.find((s) => s.path === cleanPath);
+      if (match) {
+        document.title = match.title;
+        setActiveSection(match.id);
+        if (match.id !== 'top') {
+          setTimeout(() => {
+            document.getElementById(match.id)?.scrollIntoView({ behavior: 'smooth' });
+          }, 80);
+        }
+      }
+    };
+    syncRoute();
+    window.addEventListener('popstate', syncRoute);
+    return () => window.removeEventListener('popstate', syncRoute);
+  }, []);
 
   // Scroll & Active Section tracking
   useEffect(() => {
@@ -202,7 +238,8 @@ export default function App() {
         {SECTIONS.map((s) => (
           <a
             key={s.id}
-            href={`#${s.id}`}
+            href={s.path}
+            onClick={(e) => navigateTo(e, s.path, s.id)}
             className={`section-dot ${activeSection === s.id ? 'active' : ''}`}
             title={s.label}
             aria-label={`Jump to ${s.label}`}
@@ -213,7 +250,12 @@ export default function App() {
       {/* Navigation with Original Logos & Uppercase Pill Menu */}
       <header className={`navbar ${scrolled ? 'scrolled' : ''}`}>
         <div className="container navbar-inner">
-          <a href="#top" className="brand-logos" aria-label="Little Earth by Kolte-Patil">
+          <a
+            href="/"
+            onClick={(e) => navigateTo(e, '/', 'top')}
+            className="brand-logos"
+            aria-label="Little Earth by Kolte-Patil"
+          >
             <div className="logo-pill">
               <img src={ASSETS.logos.koltePatil} alt="Kolte-Patil" />
             </div>
@@ -228,7 +270,8 @@ export default function App() {
             {SECTIONS.slice(1).map((s) => (
               <a
                 key={s.id}
-                href={`#${s.id}`}
+                href={s.path}
+                onClick={(e) => navigateTo(e, s.path, s.id)}
                 className={`nav-link ${activeSection === s.id ? 'active' : ''}`}
               >
                 {s.label.toUpperCase()}
@@ -277,7 +320,11 @@ export default function App() {
             </p>
 
             <div className="hero-actions hero-anim-4">
-              <a href="#plans" className="btn-primary">
+              <a
+                href="/floor-plans"
+                onClick={(e) => navigateTo(e, '/floor-plans', 'plans')}
+                className="btn-primary"
+              >
                 Explore Master &amp; Floor Plans <ArrowRight size={16} />
               </a>
               <button className="btn-outline-light" onClick={() => openModal('brochure')}>
@@ -293,7 +340,12 @@ export default function App() {
               </a>
             </div>
 
-            <a href="#overview" className="scroll-cue" style={{ textDecoration: 'none' }}>
+            <a
+              href="/overview"
+              onClick={(e) => navigateTo(e, '/overview', 'overview')}
+              className="scroll-cue"
+              style={{ textDecoration: 'none' }}
+            >
               <ArrowDown size={14} /> Scroll to explore township
             </a>
           </div>

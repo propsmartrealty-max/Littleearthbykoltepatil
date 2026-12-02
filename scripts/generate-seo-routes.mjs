@@ -1,5 +1,6 @@
 import fs from 'fs';
 import path from 'path';
+import { ARTICLES } from '../src/data/articlesData.js';
 
 const distDir = path.resolve('dist');
 const publicDir = path.resolve('public');
@@ -125,6 +126,22 @@ const ROUTES = [
       'Located at Sr. No. 19, Kiwale-Mamurdi Road, PCMC, Pune — 1 min from Mumbai-Pune Expressway, 4 mins from Symbiosis Skills University & 7 mins from MCA Stadium.',
   },
   {
+    slug: 'articles',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Articles, Guides & Research Artifacts | Kolte Patil Little Earth, Kiwale',
+    description:
+      'Read in-depth buyer guides, research artifacts, 2 vs 2.5 vs 3 BHK comparisons, MahaRERA verification & Pune connectivity guides for Kolte Patil Little Earth, Kiwale.',
+  },
+  ...ARTICLES.map((a) => ({
+    slug: `articles/${a.slug}`,
+    priority: '0.85',
+    changefreq: 'monthly',
+    title: `${a.title} | Kolte Patil Little Earth Kiwale`,
+    description: a.excerpt,
+    article: a,
+  })),
+  {
     slug: 'maharera-faqs',
     priority: '0.85',
     changefreq: 'monthly',
@@ -134,10 +151,10 @@ const ROUTES = [
   },
 ];
 
-// 1. Generate static HTML entrypoints for all sub-routes
+// 1. Generate static HTML entrypoints for all sub-routes (with BlogPosting JSON-LD for articles)
 for (const route of ROUTES.filter((r) => r.slug)) {
   const url = `${base}/${route.slug}`;
-  const html = templateHtml
+  let html = templateHtml
     .replace(/<title>[\s\S]*?<\/title>/i, `<title>${route.title}</title>`)
     .replace(
       /<meta\s+name="description"\s+content="[^"]*"\s*\/?>/i,
@@ -167,6 +184,41 @@ for (const route of ROUTES.filter((r) => r.slug)) {
       /<meta\s+name="twitter:description"\s+content="[^"]*"\s*\/?>/i,
       `<meta name="twitter:description" content="${route.description}" />`
     );
+
+  if (route.article) {
+    const blogSchema = {
+      '@context': 'https://schema.org',
+      '@type': 'BlogPosting',
+      headline: route.article.title,
+      description: route.article.excerpt,
+      datePublished: route.article.publishedAt,
+      dateModified: route.article.publishedAt,
+      mainEntityOfPage: url,
+      image: `${base}/assets/hero/hero-desktop.jpg`,
+      author: {
+        '@type': 'Organization',
+        name: 'Little Earth by Kolte-Patil, Kiwale',
+        url: `${base}/`,
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Little Earth by Kolte-Patil, Kiwale',
+        logo: {
+          '@type': 'ImageObject',
+          url: `${base}/favicon-512x512.png`,
+        },
+      },
+    };
+    html = html
+      .replace(
+        /<meta\s+property="og:type"\s+content="website"\s*\/?>/i,
+        `<meta property="og:type" content="article" />`
+      )
+      .replace(
+        '</head>',
+        `  <script type="application/ld+json">${JSON.stringify(blogSchema)}</script>\n  </head>`
+      );
+  }
 
   const outDir = path.join(distDir, route.slug);
   fs.mkdirSync(outDir, { recursive: true });

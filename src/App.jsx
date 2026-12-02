@@ -17,9 +17,12 @@ import {
   Phone,
   FileText,
   ArrowDown,
+  BookOpen,
+  Layers,
 } from 'lucide-react';
 import {
   ASSETS,
+  HERO_METRICS,
   CONFIGURATIONS,
   CONNECTIVITY,
   RERA_RECORDS,
@@ -27,6 +30,7 @@ import {
   PUNE_CORRIDORS,
   TOPICAL_CLUSTER_LINKS,
 } from './data/projectData';
+import { ARTICLES, RESEARCH_ARTIFACTS } from './data/articlesData';
 import { Reveal, AnimatedCounter, useScrollProgress } from './hooks/useMotion';
 
 const WHATSAPP_URL =
@@ -53,6 +57,7 @@ const SECTIONS = [
   { id: 'gallery', path: '/gallery', label: 'Gallery', title: 'Project Gallery & Sample Flats | Little Earth by Kolte Patil, Kiwale' },
   { id: 'plans', path: '/floor-plans', label: 'Plans', title: 'Masterplan & 24 Floor Plans (2, 2.5 & 3 BHK) | Little Earth Kiwale' },
   { id: 'connectivity', path: '/location', label: 'Location', title: 'Location & Connectivity | Kolte Patil Little Earth, Kiwale, PCMC' },
+  { id: 'articles', path: '/articles', label: 'Guides', title: 'Articles, Guides & Research Artifacts | Kolte Patil Little Earth, Kiwale' },
   { id: 'faqs', path: '/maharera-faqs', label: 'FAQs', title: 'MahaRERA Registration & FAQs | Little Earth by Kolte Patil, Kiwale' },
 ];
 
@@ -66,7 +71,9 @@ export default function App() {
   const [downPaymentPct, setDownPaymentPct] = useState(20);
   const [tenureYears, setTenureYears] = useState(20);
   const [copiedRera, setCopiedRera] = useState(null);
+  const [faqCategory, setFaqCategory] = useState('All');
   const [openFaq, setOpenFaq] = useState(0);
+  const [activeArticle, setActiveArticle] = useState(null);
 
   const [lightbox, setLightbox] = useState(null);
   const [modalOpen, setModalOpen] = useState(false);
@@ -102,10 +109,24 @@ export default function App() {
     setActiveSection(sectionId);
   };
 
-  // Initial route & browser back/forward sync across all topical cluster routes
+  // Initial route & browser back/forward sync across all topical cluster & article routes
   useEffect(() => {
     const syncRoute = () => {
       const cleanPath = window.location.pathname.replace(/\/+$/, '') || '/';
+      if (cleanPath.startsWith('/articles/')) {
+        const slug = cleanPath.replace('/articles/', '');
+        const foundArticle = ARTICLES.find((a) => a.slug === slug);
+        if (foundArticle) {
+          setActiveArticle(foundArticle);
+          document.title = `${foundArticle.title} | Kolte Patil Little Earth Kiwale`;
+          setActiveSection('articles');
+          setTimeout(() => {
+            document.getElementById('articles')?.scrollIntoView({ behavior: 'smooth' });
+          }, 80);
+          return;
+        }
+      }
+
       const clusterMatch = TOPICAL_CLUSTER_LINKS.find((l) => l.path === cleanPath);
       const secMatch = SECTIONS.find((s) => s.path === cleanPath);
       const targetId = clusterMatch?.sectionId || secMatch?.id || 'top';
@@ -187,6 +208,28 @@ export default function App() {
     const key = planFilter.toLowerCase();
     return ASSETS.floorplans.filter((fp) => fp.title.toLowerCase().includes(key));
   }, [planFilter]);
+
+  const filteredFaqs = useMemo(() => {
+    if (faqCategory === 'All') return FAQS;
+    return FAQS.filter((f) => f.category === faqCategory);
+  }, [faqCategory]);
+
+  const openArticle = (e, article) => {
+    if (e) e.preventDefault();
+    const path = `/articles/${article.slug}`;
+    if (window.location.pathname !== path) {
+      window.history.pushState(null, '', path);
+    }
+    document.title = `${article.title} | Kolte Patil Little Earth Kiwale`;
+    setActiveArticle(article);
+  };
+
+  const closeArticle = () => {
+    setActiveArticle(null);
+    if (window.location.pathname.startsWith('/articles/')) {
+      window.history.pushState(null, '', '/articles');
+    }
+  };
 
   const filteredGallery = useMemo(() => {
     if (galleryFilter === 'All') return ASSETS.gallery;
@@ -859,6 +902,115 @@ export default function App() {
         </div>
       </section>
 
+      {/* Research Artifacts & Editorial Guides Hub */}
+      <section id="articles" className="section">
+        <div className="container">
+          <Reveal variant="up">
+            <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
+              <Layers size={20} color="#C28E5C" />
+              <span className="eyebrow">Research Artifacts &amp; Editorial Guides</span>
+            </div>
+            <h2 className="section-heading">
+              In-Depth Guides &amp; Verified Artifacts for Little Earth Kiwale
+            </h2>
+            <p className="section-lead">
+              Explore structured township fact sheets, building-wise MahaRERA verification matrices,
+              and comprehensive buyer guides for Kolte Patil Little Earth, Kiwale, PCMC.
+            </p>
+          </Reveal>
+
+          {/* 3 Structured Knowledge Artifacts */}
+          <div className="connectivity-grid" style={{ marginTop: '2rem', marginBottom: '3rem' }}>
+            {RESEARCH_ARTIFACTS.map((art, idx) => (
+              <Reveal key={art.id} variant="up" delay={idx * 70}>
+                <div
+                  className="conn-card"
+                  style={{ flexDirection: 'column', gap: '0.75rem', background: '#F9F7F2' }}
+                >
+                  <span
+                    style={{
+                      fontSize: '0.68rem',
+                      textTransform: 'uppercase',
+                      letterSpacing: '0.12em',
+                      color: '#C28E5C',
+                      fontWeight: 700,
+                    }}
+                  >
+                    {art.tag}
+                  </span>
+                  <h3 style={{ fontSize: '1.1rem', fontWeight: 600, color: '#142820' }}>
+                    {art.title}
+                  </h3>
+                  <p style={{ fontSize: '0.84rem', color: '#4E5652' }}>{art.summary}</p>
+                  <div
+                    style={{
+                      width: '100%',
+                      borderTop: '1px solid rgba(20,40,32,0.1)',
+                      paddingTop: '0.75rem',
+                      display: 'grid',
+                      gap: '0.45rem',
+                      fontSize: '0.78rem',
+                    }}
+                  >
+                    {art.metrics.map((m) => (
+                      <div
+                        key={m.k}
+                        style={{ display: 'flex', justifyContent: 'space-between', gap: '0.5rem' }}
+                      >
+                        <span style={{ color: '#4E5652' }}>{m.k}</span>
+                        <strong style={{ color: '#142820', textAlign: 'right' }}>{m.v}</strong>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+
+          {/* 6 Editorial Blog Articles */}
+          <div className="connectivity-grid">
+            {ARTICLES.map((article, idx) => (
+              <Reveal key={article.slug} variant="up" delay={(idx % 3) * 70}>
+                <article
+                  className="conn-card"
+                  style={{ flexDirection: 'column', gap: '0.65rem', height: '100%' }}
+                >
+                  <div
+                    style={{
+                      display: 'flex',
+                      justifyContent: 'space-between',
+                      width: '100%',
+                      fontSize: '0.7rem',
+                      textTransform: 'uppercase',
+                      letterSpacing: '0.1em',
+                      color: '#C28E5C',
+                      fontWeight: 700,
+                    }}
+                  >
+                    <span>{article.category}</span>
+                    <span style={{ color: '#4E5652' }}>{article.readTime}</span>
+                  </div>
+                  <h3 style={{ fontSize: '1.08rem', fontWeight: 600, color: '#142820', lineHeight: 1.35 }}>
+                    {article.title}
+                  </h3>
+                  <p style={{ fontSize: '0.85rem', color: '#4E5652', flex: 1 }}>
+                    {article.excerpt}
+                  </p>
+                  <a
+                    href={`/articles/${article.slug}`}
+                    onClick={(e) => openArticle(e, article)}
+                    className="btn-forest"
+                    style={{ padding: '0.6rem 1.15rem', fontSize: '0.78rem', alignSelf: 'flex-start' }}
+                  >
+                    <BookOpen size={14} /> Read Full Guide
+                  </a>
+                </article>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* MahaRERA & FAQs */}
       <section id="faqs" className="section section-alt">
         <div className="container">
@@ -903,8 +1055,29 @@ export default function App() {
             ))}
           </div>
 
+          <div className="tabs-bar" style={{ marginTop: '2rem' }}>
+            {[
+              'All',
+              'Configurations & Price',
+              'MahaRERA & Legal',
+              'Location & Connectivity',
+              'Amenities & Lifestyle',
+            ].map((cat) => (
+              <button
+                key={cat}
+                className={`tab-btn ${faqCategory === cat ? 'active' : ''}`}
+                onClick={() => {
+                  setFaqCategory(cat);
+                  setOpenFaq(0);
+                }}
+              >
+                {cat}
+              </button>
+            ))}
+          </div>
+
           <div className="faq-list">
-            {FAQS.map((item, idx) => (
+            {filteredFaqs.map((item, idx) => (
               <Reveal key={item.q} variant="up" delay={idx * 45}>
                 <div className="faq-item">
                   <button
@@ -1088,6 +1261,105 @@ export default function App() {
           <Calendar size={14} /> Book Visit
         </button>
       </div>
+
+      {/* Article Reader Modal */}
+      {activeArticle && (
+        <div className="modal-backdrop" onClick={closeArticle}>
+          <article
+            className="modal-card"
+            style={{ maxWidth: '720px', maxHeight: '86vh', overflowY: 'auto' }}
+            role="dialog"
+            aria-modal="true"
+            aria-label={activeArticle.title}
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button
+              onClick={closeArticle}
+              aria-label="Close article"
+              style={{
+                position: 'absolute',
+                top: '1.25rem',
+                right: '1.25rem',
+                background: '#E6ECE8',
+                border: 'none',
+                width: '34px',
+                height: '34px',
+                borderRadius: '50%',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                cursor: 'pointer',
+              }}
+            >
+              <X size={18} color="#142820" />
+            </button>
+
+            <span className="eyebrow">
+              {activeArticle.category} • {activeArticle.readTime}
+            </span>
+            <h2
+              className="font-serif"
+              style={{ fontSize: '2rem', color: '#142820', lineHeight: 1.15, margin: '0.5rem 0 1rem' }}
+            >
+              {activeArticle.title}
+            </h2>
+            <p style={{ fontSize: '0.94rem', color: '#4E5652', marginBottom: '1.25rem' }}>
+              {activeArticle.excerpt}
+            </p>
+
+            <div
+              style={{
+                background: '#E6ECE8',
+                borderRadius: '14px',
+                padding: '1rem 1.25rem',
+                marginBottom: '1.5rem',
+              }}
+            >
+              <strong style={{ fontSize: '0.8rem', color: '#142820', textTransform: 'uppercase', letterSpacing: '0.08em' }}>
+                Key Takeaways
+              </strong>
+              <ul style={{ marginTop: '0.5rem', paddingLeft: '1.15rem', display: 'grid', gap: '0.35rem', fontSize: '0.86rem', color: '#142820' }}>
+                {activeArticle.keyTakeaways.map((k) => (
+                  <li key={k}>{k}</li>
+                ))}
+              </ul>
+            </div>
+
+            <div style={{ display: 'grid', gap: '1.25rem', marginBottom: '1.75rem' }}>
+              {activeArticle.sections.map((sec) => (
+                <section key={sec.heading}>
+                  <h3 style={{ fontSize: '1.05rem', fontWeight: 600, color: '#142820', marginBottom: '0.35rem' }}>
+                    {sec.heading}
+                  </h3>
+                  <p style={{ fontSize: '0.9rem', color: '#4E5652', lineHeight: 1.65 }}>
+                    {sec.body}
+                  </p>
+                </section>
+              ))}
+            </div>
+
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>
+              <button
+                className="btn-primary"
+                onClick={() => {
+                  closeArticle();
+                  openModal('visit');
+                }}
+              >
+                <Calendar size={15} /> Book Site Visit
+              </button>
+              <a
+                href={WHATSAPP_URL}
+                target="_blank"
+                rel="noreferrer"
+                className="btn-whatsapp"
+              >
+                <WhatsAppIcon size={15} /> WhatsApp Enquiry
+              </a>
+            </div>
+          </article>
+        </div>
+      )}
 
       {/* Lightbox Viewer */}
       {lightbox && (

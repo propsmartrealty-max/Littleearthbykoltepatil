@@ -100,36 +100,64 @@ export const RERA_RECORDS = [
 
 export const FAQS = [
   {
+    category: 'Location & Connectivity',
     q: 'Where is Kolte Patil Little Earth located?',
     a: 'Kolte Patil Little Earth is located at Sr. No. 19, Kiwale–Mamurdi Road, Kiwale, near MCA International Cricket Stadium, PCMC, Pune, Maharashtra 412101 — just 1 minute from the Mumbai–Pune Expressway.',
   },
   {
+    category: 'Configurations & Price',
     q: 'What configurations and carpet areas are available at Little Earth Kiwale?',
     a: 'Little Earth offers 2 BHK (approx. 610–736 sq. ft. carpet), 2.5 BHK (approx. 787–860 sq. ft. carpet), and 3 BHK (approx. 874–1,092+ sq. ft. carpet) residences. Specific unit availability and final carpet areas should be confirmed with the sales team.',
   },
   {
+    category: 'Configurations & Price',
     q: 'What is the indicative price range of flats in Little Earth by Kolte Patil?',
     a: 'Indicative prices start around ₹65 Lakhs* onwards for 2 BHK, ₹82 Lakhs* onwards for 2.5 BHK, and ₹96 Lakhs to ₹1.10 Cr+* for 3 BHK apartments, depending on tower, floor, and phase. Request the latest cost sheet for exact all-inclusive pricing.',
   },
   {
+    category: 'MahaRERA & Legal',
     q: 'Is Kolte Patil Little Earth RERA registered? What are the MahaRERA numbers?',
     a: 'Yes. Each building/phase holds an individual MahaRERA registration: C16 (P52100047721), B11 (P52100047722), Masulkar City Phase 3 (P52100014875), Kiwale Buildings C10 & C11 (P52100048103), C12 (P52100054068), C13 (P52100054592), and C14 (P52100054389) on maharera.mahaonline.gov.in.',
   },
   {
+    category: 'Amenities & Lifestyle',
     q: 'How many acres is Little Earth township and what amenities are included?',
     a: 'Little Earth is a 25-acre integrated gated community with 800+ families already residing. Amenities include a 27×9 mt swimming pool with kid’s pool, gymnasium, spa, glasshouse café, amphitheatre, library, yoga room, central park, jogging track, two tennis courts, basketball court, cricket practice area, skating rink, and children’s play areas.',
   },
   {
+    category: 'Location & Connectivity',
     q: 'How far is Little Earth from Mumbai–Pune Expressway, Ravet, and Hinjewadi IT Park?',
     a: 'The township is 1 minute from the Mumbai–Pune Expressway, 4 minutes from Symbiosis Skills & Open University, 5 minutes from Dehu Road Railway Station, 7 minutes from MCA Stadium, 9 minutes from Mukai Chauk (connecting Ravet & Punawale), and roughly 20 minutes from Hinjewadi IT Park.',
   },
   {
+    category: 'Amenities & Lifestyle',
     q: 'What makes Little Earth eco-friendly and suitable for families in PCMC?',
     a: 'Little Earth incorporates rainwater harvesting, solar energy utilization, energy-efficient lighting, waste management systems, extensive green landscaping, and a lush green-way boulevard within a secure gated township.',
   },
   {
+    category: 'Configurations & Price',
     q: 'Are home loans available and how can I book a site visit or download the brochure?',
     a: 'Yes, home loans are available from major banks subject to eligibility. Click Enquire Now, tap the WhatsApp enquiry button, or call 7744009295 (9:30 AM to 8:00 PM) to book a site visit, request the official brochure, or get a construction-linked payment plan.',
+  },
+  {
+    category: 'Configurations & Price',
+    q: 'What additional charges apply when buying a flat in Kiwale, Pune?',
+    a: 'Beyond base agreement value, buyers should budget for Maharashtra stamp duty, registration charges, applicable GST (for under-construction units), society formation/maintenance deposits, and parking or club charges as detailed in the official cost sheet.',
+  },
+  {
+    category: 'MahaRERA & Legal',
+    q: 'What is the difference between Little Earth buildings and phases?',
+    a: 'Little Earth is developed across multiple phases and towers (such as B11, C10–C16, and Towers D1 & D2), each with its own MahaRERA registration, possession timeline, and unit layout options.',
+  },
+  {
+    category: 'Location & Connectivity',
+    q: 'How does Little Earth Kiwale compare with Ravet and Punawale residential projects?',
+    a: 'Little Earth offers a 25-acre integrated township scale with 800+ existing families and direct 1-minute access to the Mumbai–Pune Expressway, while keeping Ravet, Mukai Chauk, and Punawale within a 9–15 minute radius.',
+  },
+  {
+    category: 'Amenities & Lifestyle',
+    q: 'Is Little Earth a gated community with 24/7 security and children’s play areas?',
+    a: 'Yes, Little Earth is a gated township featuring dedicated pedestrian walkways, central park, kids’ play areas, and resident community spaces.',
   },
 ];
 

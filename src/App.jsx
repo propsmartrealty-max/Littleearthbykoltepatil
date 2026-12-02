@@ -279,13 +279,30 @@ export default function App() {
             ))}
           </nav>
 
-          <button
-            className="btn-primary"
-            style={{ textTransform: 'uppercase', letterSpacing: '0.08em', fontSize: '0.76rem' }}
-            onClick={() => openModal('visit')}
-          >
-            ENQUIRE NOW <ArrowRight size={15} />
-          </button>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.55rem' }}>
+            <a
+              href={WHATSAPP_URL}
+              target="_blank"
+              rel="noreferrer"
+              className="btn-whatsapp"
+              style={{
+                padding: '0.72rem 1.15rem',
+                fontSize: '0.74rem',
+                textTransform: 'uppercase',
+                letterSpacing: '0.07em',
+              }}
+              aria-label="WhatsApp Enquiry"
+            >
+              <WhatsAppIcon size={15} /> WHATSAPP
+            </a>
+            <button
+              className="btn-primary"
+              style={{ textTransform: 'uppercase', letterSpacing: '0.08em', fontSize: '0.76rem' }}
+              onClick={() => openModal('visit')}
+            >
+              ENQUIRE NOW <ArrowRight size={15} />
+            </button>
+          </div>
         </div>
       </header>
 

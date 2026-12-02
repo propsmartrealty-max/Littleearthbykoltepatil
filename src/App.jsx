@@ -69,10 +69,13 @@ export default function App() {
   const [lightbox, setLightbox] = useState(null);
   const [modalOpen, setModalOpen] = useState(false);
   const [modalMode, setModalMode] = useState('visit');
+  const [submitting, setSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState('');
   const [submitted, setSubmitted] = useState(false);
   const [formData, setFormData] = useState({
     name: '',
     phone: '',
+    email: '',
     config: '2 BHK',
     date: '',
     time: '11:00',
@@ -198,12 +201,44 @@ export default function App() {
   const openModal = (mode) => {
     setModalMode(mode);
     setSubmitted(false);
+    setSubmitError('');
     setModalOpen(true);
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    setSubmitted(true);
+    setSubmitting(true);
+    setSubmitError('');
+    try {
+      const res = await fetch('https://formsubmit.co/ajax/propsmartrealty@gmail.com', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          _subject: `New Little Earth Kiwale ${modalMode === 'brochure' ? 'Brochure Request' : 'Site Visit Enquiry'} - ${formData.name}`,
+          _template: 'table',
+          _captcha: 'false',
+          Name: formData.name,
+          Phone: formData.phone,
+          Email: formData.email || 'Not provided',
+          Configuration: formData.config,
+          EnquiryType: modalMode === 'brochure' ? 'Brochure Download' : 'Site Visit / Virtual Presentation',
+          PreferredDate: formData.date || 'Flexible',
+          PreferredTime: formData.time || '11:00',
+          SourceURL: window.location.href,
+        }),
+      });
+      if (!res.ok) {
+        throw new Error('Submission failed');
+      }
+      setSubmitted(true);
+    } catch {
+      setSubmitError('Could not send right now. Please tap WhatsApp or Call Now.');
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   const openLightbox = (items, index) => {
@@ -1062,6 +1097,17 @@ export default function App() {
                 </div>
 
                 <div className="form-group">
+                  <label className="form-label">Email (Optional)</label>
+                  <input
+                    type="email"
+                    className="form-input"
+                    placeholder="you@example.com"
+                    value={formData.email}
+                    onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                  />
+                </div>
+
+                <div className="form-group">
                   <label className="form-label">Configuration</label>
                   <select
                     className="form-input"
@@ -1111,8 +1157,21 @@ export default function App() {
                   </span>
                 </label>
 
-                <button type="submit" className="btn-primary" style={{ width: '100%' }}>
-                  {modalMode === 'brochure' ? (
+                {submitError && (
+                  <p style={{ color: '#b91c1c', fontSize: '0.82rem', marginBottom: '0.75rem' }}>
+                    {submitError}
+                  </p>
+                )}
+
+                <button
+                  type="submit"
+                  className="btn-primary"
+                  style={{ width: '100%', opacity: submitting ? 0.7 : 1 }}
+                  disabled={submitting}
+                >
+                  {submitting ? (
+                    'Sending Enquiry...'
+                  ) : modalMode === 'brochure' ? (
                     <>
                       <Download size={16} /> Submit &amp; Download Brochure
                     </>

@@ -9,10 +9,12 @@
 
 /
   X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+  Link: <https://littleearthbykoltepatil.com/sitemap-index.xml>; rel="sitemap"; type="application/xml", <https://littleearthbykoltepatil.com/.well-known/ai-catalog.json>; rel="ai-catalog"
   Cache-Control: public, max-age=0, must-revalidate
 
 /index.html
   X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+  Link: <https://littleearthbykoltepatil.com/sitemap-index.xml>; rel="sitemap"; type="application/xml", <https://littleearthbykoltepatil.com/.well-known/ai-catalog.json>; rel="ai-catalog"
   Cache-Control: public, max-age=0, must-revalidate
 
 /assets/*

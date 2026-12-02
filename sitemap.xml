@@ -1,92 +1,125 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml"
+>
   <url>
     <loc>https://littleearthbykoltepatil.com/</loc>
-    <lastmod>2026-12-02T21:31:00+05:30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://littleearthbykoltepatil.com/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://littleearthbykoltepatil.com/" />
+    <lastmod>2026-12-02T16:21:40+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://littleearthbykoltepatil.com/overview</loc>
-    <lastmod>2026-12-02T21:31:00+05:30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://littleearthbykoltepatil.com/overview" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://littleearthbykoltepatil.com/overview" />
+    <lastmod>2026-12-02T16:21:40+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://littleearthbykoltepatil.com/kolte-patil-little-earth-2-bhk</loc>
-    <lastmod>2026-12-02T21:31:00+05:30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://littleearthbykoltepatil.com/kolte-patil-little-earth-2-bhk" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://littleearthbykoltepatil.com/kolte-patil-little-earth-2-bhk" />
+    <lastmod>2026-12-02T16:21:40+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://littleearthbykoltepatil.com/kolte-patil-little-earth-2-5-bhk</loc>
-    <lastmod>2026-12-02T21:31:00+05:30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://littleearthbykoltepatil.com/kolte-patil-little-earth-2-5-bhk" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://littleearthbykoltepatil.com/kolte-patil-little-earth-2-5-bhk" />
+    <lastmod>2026-12-02T16:21:40+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://littleearthbykoltepatil.com/kolte-patil-little-earth-3-bhk</loc>
-    <lastmod>2026-12-02T21:31:00+05:30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://littleearthbykoltepatil.com/kolte-patil-little-earth-3-bhk" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://littleearthbykoltepatil.com/kolte-patil-little-earth-3-bhk" />
+    <lastmod>2026-12-02T16:21:40+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://littleearthbykoltepatil.com/little-earth-kiwale-price-list</loc>
-    <lastmod>2026-12-02T21:31:00+05:30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://littleearthbykoltepatil.com/little-earth-kiwale-price-list" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://littleearthbykoltepatil.com/little-earth-kiwale-price-list" />
+    <lastmod>2026-12-02T16:21:40+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://littleearthbykoltepatil.com/floor-plans</loc>
-    <lastmod>2026-12-02T21:31:00+05:30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://littleearthbykoltepatil.com/floor-plans" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://littleearthbykoltepatil.com/floor-plans" />
+    <lastmod>2026-12-02T16:21:40+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://littleearthbykoltepatil.com/amenities</loc>
-    <lastmod>2026-12-02T21:31:00+05:30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://littleearthbykoltepatil.com/amenities" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://littleearthbykoltepatil.com/amenities" />
+    <lastmod>2026-12-02T16:21:40+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://littleearthbykoltepatil.com/gallery</loc>
-    <lastmod>2026-12-02T21:31:00+05:30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://littleearthbykoltepatil.com/gallery" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://littleearthbykoltepatil.com/gallery" />
+    <lastmod>2026-12-02T16:21:40+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://littleearthbykoltepatil.com/flats-in-kiwale-pcmc</loc>
-    <lastmod>2026-12-02T21:31:00+05:30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://littleearthbykoltepatil.com/flats-in-kiwale-pcmc" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://littleearthbykoltepatil.com/flats-in-kiwale-pcmc" />
+    <lastmod>2026-12-02T16:21:40+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://littleearthbykoltepatil.com/flats-in-mamurdi-ravet-pune</loc>
-    <lastmod>2026-12-02T21:31:00+05:30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://littleearthbykoltepatil.com/flats-in-mamurdi-ravet-pune" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://littleearthbykoltepatil.com/flats-in-mamurdi-ravet-pune" />
+    <lastmod>2026-12-02T16:21:40+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://littleearthbykoltepatil.com/flats-near-mumbai-pune-expressway</loc>
-    <lastmod>2026-12-02T21:31:00+05:30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://littleearthbykoltepatil.com/flats-near-mumbai-pune-expressway" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://littleearthbykoltepatil.com/flats-near-mumbai-pune-expressway" />
+    <lastmod>2026-12-02T16:21:40+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://littleearthbykoltepatil.com/kolte-patil-projects-pune-little-earth-review</loc>
-    <lastmod>2026-12-02T21:31:00+05:30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://littleearthbykoltepatil.com/kolte-patil-projects-pune-little-earth-review" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://littleearthbykoltepatil.com/kolte-patil-projects-pune-little-earth-review" />
+    <lastmod>2026-12-02T16:21:40+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://littleearthbykoltepatil.com/location</loc>
-    <lastmod>2026-12-02T21:31:00+05:30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://littleearthbykoltepatil.com/location" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://littleearthbykoltepatil.com/location" />
+    <lastmod>2026-12-02T16:21:40+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://littleearthbykoltepatil.com/maharera-faqs</loc>
-    <lastmod>2026-12-02T21:31:00+05:30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://littleearthbykoltepatil.com/maharera-faqs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://littleearthbykoltepatil.com/maharera-faqs" />
+    <lastmod>2026-12-02T16:21:40+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>

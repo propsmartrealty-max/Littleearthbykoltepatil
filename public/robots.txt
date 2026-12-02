@@ -1,5 +1,5 @@
-# Hardened Robots.txt for Little Earth by Kolte-Patil, Kiwale, PCMC
-# Explicitly whitelists Googlebot, GSC Inspection Tool, Image/Mobile/Video bots & Search Crawlers
+# Enterprise Robots.txt & Global Crawler Whitelist
+# Kolte Patil Little Earth, Kiwale, PCMC, Pune
 
 User-agent: Googlebot
 Allow: /
@@ -25,6 +25,9 @@ Allow: /
 User-agent: Storebot-Google
 Allow: /
 
+User-agent: Google-Extended
+Allow: /
+
 User-agent: Bingbot
 Allow: /
 
@@ -34,16 +37,40 @@ Allow: /
 User-agent: DuckDuckBot
 Allow: /
 
+User-agent: Slurp
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
 User-agent: facebot
 Allow: /
 
 User-agent: WhatsApp
 Allow: /
 
+User-agent: Twitterbot
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
 User-agent: OAI-SearchBot
 Allow: /
 
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
 User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
 Allow: /
 
 User-agent: *
@@ -52,3 +79,4 @@ Allow: /
 Sitemap: https://littleearthbykoltepatil.com/sitemap-index.xml
 Sitemap: https://littleearthbykoltepatil.com/sitemap.xml
 Sitemap: https://littleearthbykoltepatil.com/image-sitemap.xml
+Agentmap: https://littleearthbykoltepatil.com/.well-known/ai-catalog.json

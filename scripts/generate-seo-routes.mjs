@@ -2,99 +2,142 @@ import fs from 'fs';
 import path from 'path';
 
 const distDir = path.resolve('dist');
+const publicDir = path.resolve('public');
+const rootDir = path.resolve('.');
 const templateHtml = fs.readFileSync(path.join(distDir, 'index.html'), 'utf8');
+const manifest = JSON.parse(
+  fs.readFileSync(path.resolve('src/data/assetsManifest.json'), 'utf8')
+);
 const base = 'https://littleearthbykoltepatil.com';
+const buildTimestamp = new Date().toISOString().replace(/\.\d{3}Z$/, '+00:00');
 
 const ROUTES = [
   {
+    slug: '',
+    priority: '1.0',
+    changefreq: 'daily',
+    title: 'Kolte Patil Little Earth, Kiwale | Little Earth by Kolte Patil, Kiwale, PCMC — 2, 2.5 & 3 BHK Flats',
+    description:
+      'Kolte Patil Little Earth, Kiwale, PCMC: Official project showcase for Little Earth by Kolte Patil on Kiwale-Mamurdi Road, Pune. Explore 2, 2.5 & 3 BHK flats, masterplan, 24 floor plans, 21+ amenities, MahaRERA details & site visits. Call 7744009295.',
+  },
+  {
     slug: 'overview',
+    priority: '0.9',
+    changefreq: 'weekly',
     title: 'Project Overview | Kolte Patil Little Earth, Kiwale, PCMC',
     description:
       'Discover Little Earth by Kolte Patil, Kiwale, PCMC — a 25-acre integrated eco-conscious township with 800+ families residing near the Mumbai-Pune Expressway.',
   },
   {
     slug: 'kolte-patil-little-earth-2-bhk',
+    priority: '0.95',
+    changefreq: 'weekly',
     title: '2 BHK Flats in Little Earth, Kiwale | Kolte Patil Little Earth PCMC',
     description:
       'Explore 2 BHK flats in Kolte Patil Little Earth, Kiwale, PCMC (610–736 sq. ft. carpet, ₹65 Lakhs* onwards). Inspect 2 BHK floor plans, EMI calculator & amenities.',
   },
   {
     slug: 'kolte-patil-little-earth-2-5-bhk',
+    priority: '0.9',
+    changefreq: 'weekly',
     title: '2.5 BHK Flats in Little Earth, Kiwale | Kolte Patil Little Earth PCMC',
     description:
       'Explore 2.5 BHK apartments with flex study room at Little Earth by Kolte Patil, Kiwale, PCMC (787–860 sq. ft. carpet, ₹82 Lakhs* onwards). View layouts & book a visit.',
   },
   {
     slug: 'kolte-patil-little-earth-3-bhk',
+    priority: '0.95',
+    changefreq: 'weekly',
     title: '3 BHK Flats in Little Earth, Kiwale | Kolte Patil Little Earth PCMC',
     description:
       'Explore spacious 3 BHK flats in Kolte Patil Little Earth, Kiwale, PCMC (874–1,092+ sq. ft. carpet, ₹96 Lakhs–₹1.10 Cr+*). View Tower D1 & D2 floor plans.',
   },
   {
     slug: 'little-earth-kiwale-price-list',
+    priority: '0.95',
+    changefreq: 'weekly',
     title: 'Little Earth Kiwale Price List & EMI | Kolte Patil Little Earth PCMC',
     description:
       'Check indicative 2 BHK, 2.5 BHK & 3 BHK price list, home loan EMI calculator, and request the official cost sheet for Kolte Patil Little Earth, Kiwale, PCMC.',
   },
   {
+    slug: 'floor-plans',
+    priority: '0.95',
+    changefreq: 'weekly',
+    title: 'Masterplan & 24 Floor Plans (2, 2.5 & 3 BHK) | Little Earth Kiwale',
+    description:
+      'Inspect the official Masterplan and 24 architectural unit floor plans for 2 BHK, 2.5 BHK & 3 BHK flats at Kolte Patil Little Earth, Kiwale, PCMC, plus EMI calculator.',
+  },
+  {
     slug: 'amenities',
+    priority: '0.85',
+    changefreq: 'weekly',
     title: '21+ Lifestyle Amenities | Kolte Patil Little Earth, Kiwale, PCMC',
     description:
       'Explore 21+ curated amenities at Little Earth by Kolte Patil, Kiwale: 27x9m swimming pool, glasshouse café, spa, amphitheatre, tennis courts, central park & gymnasium.',
   },
   {
     slug: 'gallery',
+    priority: '0.85',
+    changefreq: 'weekly',
     title: 'Project Gallery & Sample Flats | Little Earth by Kolte Patil, Kiwale',
     description:
       'View 21 real interior and exterior photographs of Little Earth by Kolte Patil, Kiwale, PCMC — bedrooms, living rooms, green-way boulevard, pool deck & glasshouse café.',
   },
   {
-    slug: 'floor-plans',
-    title: 'Masterplan & 24 Floor Plans (2, 2.5 & 3 BHK) | Little Earth Kiwale',
-    description:
-      'Inspect the official Masterplan and 24 architectural unit floor plans for 2 BHK, 2.5 BHK & 3 BHK flats at Kolte Patil Little Earth, Kiwale, PCMC, plus EMI calculator.',
-  },
-  {
-    slug: 'location',
-    title: 'Location & Connectivity | Kolte Patil Little Earth, Kiwale, PCMC',
-    description:
-      'Located at Sr. No. 19, Kiwale-Mamurdi Road, PCMC, Pune — 1 min from Mumbai-Pune Expressway, 4 mins from Symbiosis Skills University & 7 mins from MCA Stadium.',
-  },
-  {
-    slug: 'maharera-faqs',
-    title: 'MahaRERA Registration & FAQs | Little Earth by Kolte Patil, Kiwale',
-    description:
-      'Verify all 7 MahaRERA registration numbers (C16, B11, C10-C14, Masulkar City Phase 3) and read FAQs for Little Earth by Kolte Patil, Kiwale, PCMC.',
-  },
-  {
     slug: 'flats-in-kiwale-pcmc',
+    priority: '0.9',
+    changefreq: 'weekly',
     title: 'Flats in Kiwale, PCMC, Pune | Kolte Patil Little Earth 2, 2.5 & 3 BHK',
     description:
       'Looking for flats in Kiwale, PCMC, Pune? Explore 2, 2.5 & 3 BHK gated township apartments at Kolte Patil Little Earth with 800+ families & 21+ amenities.',
   },
   {
     slug: 'flats-in-mamurdi-ravet-pune',
+    priority: '0.85',
+    changefreq: 'weekly',
     title: 'Flats Near Mamurdi, Ravet & Punawale, Pune | Little Earth Kiwale',
     description:
       'Compare flats near Mamurdi, Ravet & Punawale in West Pune. Little Earth by Kolte Patil on Kiwale-Mamurdi Road offers 25 acres of open green township living.',
   },
   {
     slug: 'flats-near-mumbai-pune-expressway',
+    priority: '0.9',
+    changefreq: 'weekly',
     title: 'Flats Near Mumbai-Pune Expressway & Hinjewadi | Little Earth Kiwale',
     description:
       'Live 1 minute from the Mumbai-Pune Expressway and 20 minutes from Hinjewadi IT Park at Kolte Patil Little Earth, Kiwale, PCMC.',
   },
   {
     slug: 'kolte-patil-projects-pune-little-earth-review',
+    priority: '0.85',
+    changefreq: 'weekly',
     title: 'Kolte-Patil Projects in Pune: Little Earth Kiwale Overview & Review',
     description:
       'Explore Kolte-Patil Developers’ 25-acre Little Earth township in Kiwale, PCMC — masterplan, 800+ resident community, amenities, and MahaRERA transparency.',
   },
+  {
+    slug: 'location',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Location & Connectivity | Kolte Patil Little Earth, Kiwale, PCMC',
+    description:
+      'Located at Sr. No. 19, Kiwale-Mamurdi Road, PCMC, Pune — 1 min from Mumbai-Pune Expressway, 4 mins from Symbiosis Skills University & 7 mins from MCA Stadium.',
+  },
+  {
+    slug: 'maharera-faqs',
+    priority: '0.85',
+    changefreq: 'monthly',
+    title: 'MahaRERA Registration & FAQs | Little Earth by Kolte Patil, Kiwale',
+    description:
+      'Verify all 7 MahaRERA registration numbers (C16, B11, C10-C14, Masulkar City Phase 3) and read FAQs for Little Earth by Kolte Patil, Kiwale, PCMC.',
+  },
 ];
 
-for (const route of ROUTES) {
+// 1. Generate static HTML entrypoints for all sub-routes
+for (const route of ROUTES.filter((r) => r.slug)) {
   const url = `${base}/${route.slug}`;
-  let html = templateHtml
+  const html = templateHtml
     .replace(/<title>[\s\S]*?<\/title>/i, `<title>${route.title}</title>`)
     .replace(
       /<meta\s+name="description"\s+content="[^"]*"\s*\/?>/i,
@@ -130,4 +173,99 @@ for (const route of ROUTES) {
   fs.writeFileSync(path.join(outDir, 'index.html'), html);
 }
 
-console.log('Generated static SEO HTML entrypoints for', ROUTES.length, 'clean routes.');
+// 2. Programmatically generate sitemap.xml with xhtml:link hreflang
+const esc = (s) =>
+  String(s)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+
+const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml"
+>
+${ROUTES.map((r) => {
+  const loc = r.slug ? `${base}/${r.slug}` : `${base}/`;
+  return `  <url>
+    <loc>${loc}</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="${loc}" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="${loc}" />
+    <lastmod>${buildTimestamp}</lastmod>
+    <changefreq>${r.changefreq}</changefreq>
+    <priority>${r.priority}</priority>
+  </url>`;
+}).join('\n')}
+</urlset>
+`;
+
+// 3. Programmatically generate image-sitemap.xml from assetsManifest.json
+const allImages = [
+  {
+    loc: `${base}${manifest.hero.desktop}`,
+    title: 'Kolte Patil Little Earth, Kiwale, PCMC — 25-Acre Township',
+    caption: 'Little Earth by Kolte Patil, Kiwale-Mamurdi Road, PCMC, Pune',
+  },
+  {
+    loc: `${base}${manifest.masterplan.src}`,
+    title: 'Kolte Patil Little Earth Kiwale Masterplan',
+    caption: manifest.masterplan.caption || 'Master Layout of Little Earth by Kolte Patil, Kiwale, PCMC',
+  },
+  ...manifest.gallery.map((g) => ({
+    loc: `${base}${g.src}`,
+    title: `Little Earth by Kolte Patil Kiwale - ${g.title}`,
+    caption: g.caption || `${g.title} at Little Earth by Kolte Patil, Kiwale, PCMC`,
+  })),
+  ...manifest.floorplans.map((f) => ({
+    loc: `${base}${f.src}`,
+    title: `Little Earth Kiwale Floor Plan - ${f.title}`,
+    caption: f.caption || `${f.title} Floor Plan at Little Earth by Kolte Patil, Kiwale, PCMC`,
+  })),
+];
+
+const imageSitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>${base}/</loc>
+    <lastmod>${buildTimestamp}</lastmod>
+${allImages
+  .map(
+    (img) => `    <image:image>
+      <image:loc>${esc(img.loc)}</image:loc>
+      <image:title>${esc(img.title)}</image:title>
+      <image:caption>${esc(img.caption)}</image:caption>
+      <image:geo_location>Kiwale, PCMC, Pune, Maharashtra, India</image:geo_location>
+    </image:image>`
+  )
+  .join('\n')}
+  </url>
+</urlset>
+`;
+
+// 4. Programmatically generate sitemap-index.xml
+const sitemapIndexXml = `<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>${base}/sitemap.xml</loc>
+    <lastmod>${buildTimestamp}</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>${base}/image-sitemap.xml</loc>
+    <lastmod>${buildTimestamp}</lastmod>
+  </sitemap>
+</sitemapindex>
+`;
+
+for (const dir of [distDir, publicDir, rootDir]) {
+  fs.writeFileSync(path.join(dir, 'sitemap.xml'), sitemapXml);
+  fs.writeFileSync(path.join(dir, 'image-sitemap.xml'), imageSitemapXml);
+  fs.writeFileSync(path.join(dir, 'sitemap-index.xml'), sitemapIndexXml);
+}
+
+console.log(
+  `Generated ${ROUTES.length - 1} SEO route pages, ${ROUTES.length} sitemap URLs, and ${allImages.length} indexed images.`
+);

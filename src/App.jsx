@@ -355,8 +355,10 @@ export default function App() {
           <source media="(max-width: 767px)" srcSet={ASSETS.hero.mobile} />
           <img
             src={ASSETS.hero.desktop}
-            alt="Little Earth by Kolte-Patil, Kiwale-Mamurdi Road, Pune"
+            alt="Kolte Patil Little Earth, Kiwale, PCMC — 25-Acre Integrated Residential Township"
             className="hero-bg-img"
+            fetchPriority="high"
+            decoding="async"
           />
         </picture>
         <div className="hero-gradient-overlay" />

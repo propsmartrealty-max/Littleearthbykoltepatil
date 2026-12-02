@@ -24,6 +24,7 @@ import {
   CONNECTIVITY,
   RERA_RECORDS,
   FAQS,
+  PUNE_CORRIDORS,
   TOPICAL_CLUSTER_LINKS,
 } from './data/projectData';
 import { Reveal, AnimatedCounter, useScrollProgress } from './hooks/useMotion';
@@ -771,6 +772,47 @@ export default function App() {
                       />
                     </div>
                   </div>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* West Pune & PCMC Real Estate Corridor Authority */}
+      <section id="pune-market" className="section section-alt">
+        <div className="container">
+          <Reveal variant="up">
+            <span className="eyebrow">West Pune &amp; PCMC Real Estate Advantage</span>
+            <h2 className="section-heading">
+              Why Kiwale–Mamurdi Leads Pune’s Western Growth Corridor
+            </h2>
+            <p className="section-lead">
+              Positioned at the nexus of PCMC, the Mumbai–Pune Expressway, and Hinjewadi IT
+              Park, Kolte Patil Little Earth connects you to Pune’s strongest residential,
+              educational, and employment micro-markets.
+            </p>
+          </Reveal>
+
+          <div className="connectivity-grid">
+            {PUNE_CORRIDORS.map((item, idx) => (
+              <Reveal key={item.corridor} variant="up" delay={idx * 70}>
+                <div className="conn-card" style={{ flexDirection: 'column', gap: '0.55rem' }}>
+                  <span
+                    style={{
+                      fontSize: '0.7rem',
+                      textTransform: 'uppercase',
+                      letterSpacing: '0.12em',
+                      color: '#C28E5C',
+                      fontWeight: 700,
+                    }}
+                  >
+                    {item.highlight}
+                  </span>
+                  <h3 style={{ fontSize: '1.12rem', fontWeight: 600, color: '#142820' }}>
+                    {item.corridor}
+                  </h3>
+                  <p style={{ fontSize: '0.88rem', color: '#4E5652' }}>{item.summary}</p>
                 </div>
               </Reveal>
             ))}

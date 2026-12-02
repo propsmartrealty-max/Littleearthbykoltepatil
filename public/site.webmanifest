@@ -1,0 +1,16 @@
+{
+  "name": "Kolte Patil Little Earth, Kiwale, PCMC",
+  "short_name": "Little Earth",
+  "description": "25-acre integrated township by Kolte-Patil on Kiwale-Mamurdi Road, PCMC, Pune offering 2, 2.5 & 3 BHK residences.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f9f7f2",
+  "theme_color": "#142820",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

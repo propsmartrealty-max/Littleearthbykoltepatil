@@ -66,6 +66,30 @@ const ROUTES = [
     description:
       'Verify all 7 MahaRERA registration numbers (C16, B11, C10-C14, Masulkar City Phase 3) and read FAQs for Little Earth by Kolte Patil, Kiwale, PCMC.',
   },
+  {
+    slug: 'flats-in-kiwale-pcmc',
+    title: 'Flats in Kiwale, PCMC, Pune | Kolte Patil Little Earth 2, 2.5 & 3 BHK',
+    description:
+      'Looking for flats in Kiwale, PCMC, Pune? Explore 2, 2.5 & 3 BHK gated township apartments at Kolte Patil Little Earth with 800+ families & 21+ amenities.',
+  },
+  {
+    slug: 'flats-in-mamurdi-ravet-pune',
+    title: 'Flats Near Mamurdi, Ravet & Punawale, Pune | Little Earth Kiwale',
+    description:
+      'Compare flats near Mamurdi, Ravet & Punawale in West Pune. Little Earth by Kolte Patil on Kiwale-Mamurdi Road offers 25 acres of open green township living.',
+  },
+  {
+    slug: 'flats-near-mumbai-pune-expressway',
+    title: 'Flats Near Mumbai-Pune Expressway & Hinjewadi | Little Earth Kiwale',
+    description:
+      'Live 1 minute from the Mumbai-Pune Expressway and 20 minutes from Hinjewadi IT Park at Kolte Patil Little Earth, Kiwale, PCMC.',
+  },
+  {
+    slug: 'kolte-patil-projects-pune-little-earth-review',
+    title: 'Kolte-Patil Projects in Pune: Little Earth Kiwale Overview & Review',
+    description:
+      'Explore Kolte-Patil Developers’ 25-acre Little Earth township in Kiwale, PCMC — masterplan, 800+ resident community, amenities, and MahaRERA transparency.',
+  },
 ];
 
 for (const route of ROUTES) {

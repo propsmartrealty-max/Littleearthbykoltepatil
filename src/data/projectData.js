@@ -133,6 +133,33 @@ export const FAQS = [
   },
 ];
 
+export const PUNE_CORRIDORS = [
+  {
+    corridor: 'Kiwale & Mamurdi (PCMC)',
+    highlight: 'Expressway Gateway',
+    summary:
+      'Direct 1-minute access to the Mumbai–Pune Expressway, Symbiosis Skills University, and MCA Stadium makes Kiwale–Mamurdi one of West Pune’s fastest-growing residential corridors.',
+  },
+  {
+    corridor: 'Ravet, Punawale & Tathawade',
+    highlight: 'Social & Retail Belt',
+    summary:
+      'Minutes from Mukai Chowk, high-street retail, CBSE/ICSE schools, and multi-specialty hospitals—offering established PCMC urban convenience with lower township density.',
+  },
+  {
+    corridor: 'Hinjewadi IT Park & Wakad',
+    highlight: 'Employment Hub',
+    summary:
+      'Smooth arterial connectivity (~20 mins) to Hinjewadi Phases 1–3, Wakad, and Baner—ideal for IT professionals seeking spacious 2, 2.5 & 3 BHK gated township homes.',
+  },
+  {
+    corridor: 'Akurdi, Nigdi & Pradhikaran',
+    highlight: 'PCMC Civic Core',
+    summary:
+      'Connected to Dehu Road Railway Station (5 mins), PCMC industrial/MIDC belts, and upcoming Pune Ring Road infrastructure.',
+  },
+];
+
 export const TOPICAL_CLUSTER_LINKS = [
   { label: 'Little Earth Kiwale Overview', path: '/overview', sectionId: 'overview' },
   { label: '2 BHK Flats in Little Earth Kiwale', path: '/kolte-patil-little-earth-2-bhk', sectionId: 'plans', configId: '2bhk', planFilter: '2 BHK' },
@@ -142,6 +169,10 @@ export const TOPICAL_CLUSTER_LINKS = [
   { label: 'Masterplan & 24 Floor Plans', path: '/floor-plans', sectionId: 'plans' },
   { label: '21+ Township Amenities & Clubhouses', path: '/amenities', sectionId: 'amenities' },
   { label: 'Project Gallery & Sample Flats', path: '/gallery', sectionId: 'gallery' },
-  { label: 'Kiwale, Mamurdi, Ravet & PCMC Location', path: '/location', sectionId: 'connectivity' },
+  { label: 'Flats in Kiwale, PCMC, Pune', path: '/flats-in-kiwale-pcmc', sectionId: 'pune-market' },
+  { label: 'Flats Near Mamurdi, Ravet & Punawale', path: '/flats-in-mamurdi-ravet-pune', sectionId: 'pune-market' },
+  { label: 'Flats Near Mumbai–Pune Expressway', path: '/flats-near-mumbai-pune-expressway', sectionId: 'connectivity' },
+  { label: 'Kolte-Patil Pune Legacy & Overview', path: '/kolte-patil-projects-pune-little-earth-review', sectionId: 'overview' },
+  { label: 'Kiwale, Mamurdi & PCMC Location', path: '/location', sectionId: 'connectivity' },
   { label: 'MahaRERA Details & Buyer FAQs', path: '/maharera-faqs', sectionId: 'faqs' },
 ];

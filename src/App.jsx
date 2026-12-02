@@ -24,6 +24,7 @@ import {
   CONNECTIVITY,
   RERA_RECORDS,
   FAQS,
+  TOPICAL_CLUSTER_LINKS,
 } from './data/projectData';
 import { Reveal, AnimatedCounter, useScrollProgress } from './hooks/useMotion';
 
@@ -83,13 +84,15 @@ export default function App() {
   });
 
   // Clean History API navigation (zero # in URLs)
-  const navigateTo = (e, path, sectionId) => {
+  const navigateTo = (e, path, sectionId, opts = {}) => {
     if (e) e.preventDefault();
     if (window.location.pathname !== path) {
       window.history.pushState(null, '', path);
     }
-    const sec = SECTIONS.find((s) => s.id === sectionId);
-    if (sec) document.title = sec.title;
+    if (opts.configId) setSelectedConfigId(opts.configId);
+    if (opts.planFilter) setPlanFilter(opts.planFilter);
+    const sec = SECTIONS.find((s) => s.path === path) || SECTIONS.find((s) => s.id === sectionId);
+    if (sec) document.title = opts.title || sec.title;
     if (sectionId === 'top') {
       window.scrollTo({ top: 0, behavior: 'smooth' });
     } else {
@@ -98,19 +101,23 @@ export default function App() {
     setActiveSection(sectionId);
   };
 
-  // Initial route & browser back/forward sync
+  // Initial route & browser back/forward sync across all topical cluster routes
   useEffect(() => {
     const syncRoute = () => {
       const cleanPath = window.location.pathname.replace(/\/+$/, '') || '/';
-      const match = SECTIONS.find((s) => s.path === cleanPath);
-      if (match) {
-        document.title = match.title;
-        setActiveSection(match.id);
-        if (match.id !== 'top') {
-          setTimeout(() => {
-            document.getElementById(match.id)?.scrollIntoView({ behavior: 'smooth' });
-          }, 80);
-        }
+      const clusterMatch = TOPICAL_CLUSTER_LINKS.find((l) => l.path === cleanPath);
+      const secMatch = SECTIONS.find((s) => s.path === cleanPath);
+      const targetId = clusterMatch?.sectionId || secMatch?.id || 'top';
+
+      if (clusterMatch?.configId) setSelectedConfigId(clusterMatch.configId);
+      if (clusterMatch?.planFilter) setPlanFilter(clusterMatch.planFilter);
+      if (secMatch) document.title = secMatch.title;
+      setActiveSection(targetId);
+
+      if (targetId !== 'top') {
+        setTimeout(() => {
+          document.getElementById(targetId)?.scrollIntoView({ behavior: 'smooth' });
+        }, 80);
       }
     };
     syncRoute();
@@ -904,6 +911,45 @@ export default function App() {
                   <WhatsAppIcon size={15} /> WhatsApp
                 </a>
               </div>
+            </div>
+          </div>
+
+          <div
+            style={{
+              borderTop: '1px solid rgba(255,255,255,0.1)',
+              paddingTop: '1.5rem',
+              marginBottom: '1.5rem',
+            }}
+          >
+            <div
+              style={{
+                fontSize: '0.74rem',
+                letterSpacing: '0.12em',
+                textTransform: 'uppercase',
+                color: '#DFAF7E',
+                fontWeight: 600,
+                marginBottom: '0.75rem',
+              }}
+            >
+              Explore Kolte Patil Little Earth, Kiwale, PCMC
+            </div>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.55rem 1.25rem', fontSize: '0.8rem' }}>
+              {TOPICAL_CLUSTER_LINKS.map((link) => (
+                <a
+                  key={link.path}
+                  href={link.path}
+                  onClick={(e) =>
+                    navigateTo(e, link.path, link.sectionId, {
+                      configId: link.configId,
+                      planFilter: link.planFilter,
+                      title: `${link.label} | Kolte Patil Little Earth, Kiwale, PCMC`,
+                    })
+                  }
+                  style={{ color: 'rgba(255,255,255,0.74)', textDecoration: 'none' }}
+                >
+                  {link.label}
+                </a>
+              ))}
             </div>
           </div>
 

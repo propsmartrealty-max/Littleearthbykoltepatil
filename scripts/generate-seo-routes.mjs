@@ -13,6 +13,30 @@ const ROUTES = [
       'Discover Little Earth by Kolte Patil, Kiwale, PCMC — a 25-acre integrated eco-conscious township with 800+ families residing near the Mumbai-Pune Expressway.',
   },
   {
+    slug: 'kolte-patil-little-earth-2-bhk',
+    title: '2 BHK Flats in Little Earth, Kiwale | Kolte Patil Little Earth PCMC',
+    description:
+      'Explore 2 BHK flats in Kolte Patil Little Earth, Kiwale, PCMC (610–736 sq. ft. carpet, ₹65 Lakhs* onwards). Inspect 2 BHK floor plans, EMI calculator & amenities.',
+  },
+  {
+    slug: 'kolte-patil-little-earth-2-5-bhk',
+    title: '2.5 BHK Flats in Little Earth, Kiwale | Kolte Patil Little Earth PCMC',
+    description:
+      'Explore 2.5 BHK apartments with flex study room at Little Earth by Kolte Patil, Kiwale, PCMC (787–860 sq. ft. carpet, ₹82 Lakhs* onwards). View layouts & book a visit.',
+  },
+  {
+    slug: 'kolte-patil-little-earth-3-bhk',
+    title: '3 BHK Flats in Little Earth, Kiwale | Kolte Patil Little Earth PCMC',
+    description:
+      'Explore spacious 3 BHK flats in Kolte Patil Little Earth, Kiwale, PCMC (874–1,092+ sq. ft. carpet, ₹96 Lakhs–₹1.10 Cr+*). View Tower D1 & D2 floor plans.',
+  },
+  {
+    slug: 'little-earth-kiwale-price-list',
+    title: 'Little Earth Kiwale Price List & EMI | Kolte Patil Little Earth PCMC',
+    description:
+      'Check indicative 2 BHK, 2.5 BHK & 3 BHK price list, home loan EMI calculator, and request the official cost sheet for Kolte Patil Little Earth, Kiwale, PCMC.',
+  },
+  {
     slug: 'amenities',
     title: '21+ Lifestyle Amenities | Kolte Patil Little Earth, Kiwale, PCMC',
     description:

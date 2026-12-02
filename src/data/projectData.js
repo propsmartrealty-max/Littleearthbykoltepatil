@@ -14,29 +14,32 @@ export const CONFIGURATIONS = [
   {
     id: '2bhk',
     name: '2 BHK',
+    path: '/kolte-patil-little-earth-2-bhk',
     tagline: 'Efficient, well-ventilated layouts crafted for modern families',
     carpetRange: '610 – 736 sq. ft.',
     priceRange: '₹65 Lakhs* onwards',
     basePriceLakhs: 65,
-    filterKey: '2 bhk',
+    filterKey: '2 BHK',
   },
   {
     id: '2.5bhk',
     name: '2.5 BHK',
+    path: '/kolte-patil-little-earth-2-5-bhk',
     tagline: 'Extra flex room for work-from-home, study, or guest suite',
     carpetRange: '787 – 860 sq. ft.',
     priceRange: '₹82 Lakhs* onwards',
     basePriceLakhs: 82,
-    filterKey: '2.5 bhk',
+    filterKey: '2.5 BHK',
   },
   {
     id: '3bhk',
     name: '3 BHK',
+    path: '/kolte-patil-little-earth-3-bhk',
     tagline: 'Expansive residences in Towers D1 & D2 with panoramic greens',
     carpetRange: '874 – 1,092+ sq. ft.',
     priceRange: '₹96 Lakhs – ₹1.10 Cr+*',
     basePriceLakhs: 98,
-    filterKey: '3 bhk',
+    filterKey: '3 BHK',
   },
 ];
 
@@ -57,7 +60,7 @@ export const CONNECTIVITY = [
     time: '5 Mins',
     place: 'Central Business Districts',
     type: 'Work & Retail',
-    detail: 'Quick access to thriving commercial and IT corridors',
+    detail: 'Quick access to thriving commercial and IT corridors in PCMC',
   },
   {
     time: '5 Mins',
@@ -75,13 +78,13 @@ export const CONNECTIVITY = [
     time: '9 Mins',
     place: 'Mukai Chauk',
     type: 'Junction',
-    detail: 'Hassle-free reach to your destination in just a few minutes',
+    detail: 'Hassle-free reach toward Ravet, Nigdi, and Wakad in minutes',
   },
   {
     time: '22 Mins',
     place: 'Aditya Birla Hospital',
     type: 'Healthcare',
-    detail: 'Top-class healthcare facilities for you in close vicinity',
+    detail: 'Top-class multi-specialty healthcare facilities in close vicinity',
   },
 ];
 
@@ -97,27 +100,48 @@ export const RERA_RECORDS = [
 
 export const FAQS = [
   {
-    q: 'How can I book a site visit?',
-    a: 'Click Enquire Now / Book Site Visit on this page or call 7744009295 (9:30 AM to 8:00 PM) to schedule your private site visit or virtual presentation.',
+    q: 'Where is Kolte Patil Little Earth located?',
+    a: 'Kolte Patil Little Earth is located at Sr. No. 19, Kiwale–Mamurdi Road, Kiwale, near MCA International Cricket Stadium, PCMC, Pune, Maharashtra 412101 — just 1 minute from the Mumbai–Pune Expressway.',
   },
   {
-    q: 'Is Little Earth RERA registered?',
-    a: 'Yes. The project is registered under MahaRERA via C16: P52100047721, B11: P52100047722, Masulkar City Phase 3: P52100014875, Kiwale Building C10 & C11: P52100048103, C12: P52100054068, C13: P52100054592, and C14: P52100054389 on maharera.mahaonline.gov.in.',
+    q: 'What configurations and carpet areas are available at Little Earth Kiwale?',
+    a: 'Little Earth offers 2 BHK (approx. 610–736 sq. ft. carpet), 2.5 BHK (approx. 787–860 sq. ft. carpet), and 3 BHK (approx. 874–1,092+ sq. ft. carpet) residences. Specific unit availability and final carpet areas should be confirmed with the sales team.',
   },
   {
-    q: 'Which BHK types are available at Little Earth?',
-    a: 'Little Earth offers thoughtfully planned 2 BHK, 2.5 BHK, and 3 BHK flats on Kiwale–Mamurdi Road, Pune.',
+    q: 'What is the indicative price range of flats in Little Earth by Kolte Patil?',
+    a: 'Indicative prices start around ₹65 Lakhs* onwards for 2 BHK, ₹82 Lakhs* onwards for 2.5 BHK, and ₹96 Lakhs to ₹1.10 Cr+* for 3 BHK apartments, depending on tower, floor, and phase. Request the latest cost sheet for exact all-inclusive pricing.',
   },
   {
-    q: 'Where is Little Earth located?',
-    a: 'Little Earth is located at Sr. No. 19, Kiwale–Mamurdi Road, Kiwale, near MCA International Cricket Stadium, Pune, Maharashtra 412101—just 1 minute from the Mumbai–Pune Expressway.',
+    q: 'Is Kolte Patil Little Earth RERA registered? What are the MahaRERA numbers?',
+    a: 'Yes. Each building/phase holds an individual MahaRERA registration: C16 (P52100047721), B11 (P52100047722), Masulkar City Phase 3 (P52100014875), Kiwale Buildings C10 & C11 (P52100048103), C12 (P52100054068), C13 (P52100054592), and C14 (P52100054389) on maharera.mahaonline.gov.in.',
   },
   {
-    q: 'What makes Little Earth eco-friendly?',
-    a: 'Little Earth incorporates sustainable features including rainwater harvesting, solar energy, energy-efficient lighting, waste management systems, organic gardens, and extensive green landscaping.',
+    q: 'How many acres is Little Earth township and what amenities are included?',
+    a: 'Little Earth is a 25-acre integrated gated community with 800+ families already residing. Amenities include a 27×9 mt swimming pool with kid’s pool, gymnasium, spa, glasshouse café, amphitheatre, library, yoga room, central park, jogging track, two tennis courts, basketball court, cricket practice area, skating rink, and children’s play areas.',
   },
   {
-    q: 'Are home loans available for Kolte-Patil Little Earth?',
-    a: 'Yes, home loans are available from major banks and financial institutions, backed by MahaRERA registration and Kolte-Patil Developers’ 30+ year track record.',
+    q: 'How far is Little Earth from Mumbai–Pune Expressway, Ravet, and Hinjewadi IT Park?',
+    a: 'The township is 1 minute from the Mumbai–Pune Expressway, 4 minutes from Symbiosis Skills & Open University, 5 minutes from Dehu Road Railway Station, 7 minutes from MCA Stadium, 9 minutes from Mukai Chauk (connecting Ravet & Punawale), and roughly 20 minutes from Hinjewadi IT Park.',
   },
+  {
+    q: 'What makes Little Earth eco-friendly and suitable for families in PCMC?',
+    a: 'Little Earth incorporates rainwater harvesting, solar energy utilization, energy-efficient lighting, waste management systems, extensive green landscaping, and a lush green-way boulevard within a secure gated township.',
+  },
+  {
+    q: 'Are home loans available and how can I book a site visit or download the brochure?',
+    a: 'Yes, home loans are available from major banks subject to eligibility. Click Enquire Now, tap the WhatsApp enquiry button, or call 7744009295 (9:30 AM to 8:00 PM) to book a site visit, request the official brochure, or get a construction-linked payment plan.',
+  },
+];
+
+export const TOPICAL_CLUSTER_LINKS = [
+  { label: 'Little Earth Kiwale Overview', path: '/overview', sectionId: 'overview' },
+  { label: '2 BHK Flats in Little Earth Kiwale', path: '/kolte-patil-little-earth-2-bhk', sectionId: 'plans', configId: '2bhk', planFilter: '2 BHK' },
+  { label: '2.5 BHK Flats in Little Earth Kiwale', path: '/kolte-patil-little-earth-2-5-bhk', sectionId: 'plans', configId: '2.5bhk', planFilter: '2.5 BHK' },
+  { label: '3 BHK Flats in Little Earth Kiwale', path: '/kolte-patil-little-earth-3-bhk', sectionId: 'plans', configId: '3bhk', planFilter: '3 BHK' },
+  { label: 'Little Earth Kiwale Price List & EMI', path: '/little-earth-kiwale-price-list', sectionId: 'plans' },
+  { label: 'Masterplan & 24 Floor Plans', path: '/floor-plans', sectionId: 'plans' },
+  { label: '21+ Township Amenities & Clubhouses', path: '/amenities', sectionId: 'amenities' },
+  { label: 'Project Gallery & Sample Flats', path: '/gallery', sectionId: 'gallery' },
+  { label: 'Kiwale, Mamurdi, Ravet & PCMC Location', path: '/location', sectionId: 'connectivity' },
+  { label: 'MahaRERA Details & Buyer FAQs', path: '/maharera-faqs', sectionId: 'faqs' },
 ];

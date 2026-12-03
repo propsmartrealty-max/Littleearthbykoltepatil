@@ -201,6 +201,7 @@ export const TOPICAL_CLUSTER_LINKS = [
   { label: 'Flats Near Mamurdi, Ravet & Punawale', path: '/flats-in-mamurdi-ravet-pune', sectionId: 'pune-market' },
   { label: 'Flats Near Mumbai–Pune Expressway', path: '/flats-near-mumbai-pune-expressway', sectionId: 'connectivity' },
   { label: 'Kolte-Patil Pune Legacy & Overview', path: '/kolte-patil-projects-pune-little-earth-review', sectionId: 'overview' },
+  { label: 'Kolte-Patil Ecosystem & Portfolio', path: '/kolte-patil-ecosystem', sectionId: 'kolte-patil-ecosystem' },
   { label: 'Kiwale, Mamurdi & PCMC Location', path: '/location', sectionId: 'connectivity' },
   { label: 'MahaRERA Details & Buyer FAQs', path: '/maharera-faqs', sectionId: 'faqs' },
 ];

@@ -118,6 +118,14 @@ const ROUTES = [
       'Explore Kolte-Patil Developers’ 25-acre Little Earth township in Kiwale, PCMC — masterplan, 800+ resident community, amenities, and MahaRERA transparency.',
   },
   {
+    slug: 'kolte-patil-ecosystem',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Kolte-Patil Developers Ecosystem & Portfolio | Little Earth Kiwale',
+    description:
+      'Explore the Kolte-Patil Developers ecosystem — 30+ years legacy, 26M+ sq.ft. delivered across Pune, 24K Luxury, Mumbai, Bengaluru, NRI Lounge & Little Earth Kiwale.',
+  },
+  {
     slug: 'location',
     priority: '0.9',
     changefreq: 'weekly',

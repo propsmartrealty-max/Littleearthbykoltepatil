@@ -31,6 +31,11 @@ import {
   TOPICAL_CLUSTER_LINKS,
 } from './data/projectData';
 import { ARTICLES, RESEARCH_ARTIFACTS } from './data/articlesData';
+import {
+  DEVELOPER_METRICS,
+  KOLTE_PATIL_PORTFOLIO,
+  ECOSYSTEM_PILLARS,
+} from './data/ecosystemData';
 import { Reveal, AnimatedCounter, useScrollProgress } from './hooks/useMotion';
 
 const WHATSAPP_URL =
@@ -71,6 +76,7 @@ export default function App() {
   const [downPaymentPct, setDownPaymentPct] = useState(20);
   const [tenureYears, setTenureYears] = useState(20);
   const [copiedRera, setCopiedRera] = useState(null);
+  const [portfolioFilter, setPortfolioFilter] = useState('All');
   const [faqCategory, setFaqCategory] = useState('All');
   const [openFaq, setOpenFaq] = useState(0);
   const [activeArticle, setActiveArticle] = useState(null);
@@ -213,6 +219,11 @@ export default function App() {
     if (faqCategory === 'All') return FAQS;
     return FAQS.filter((f) => f.category === faqCategory);
   }, [faqCategory]);
+
+  const filteredPortfolio = useMemo(() => {
+    if (portfolioFilter === 'All') return KOLTE_PATIL_PORTFOLIO;
+    return KOLTE_PATIL_PORTFOLIO.filter((p) => p.segment === portfolioFilter);
+  }, [portfolioFilter]);
 
   const openArticle = (e, article) => {
     if (e) e.preventDefault();
@@ -1028,6 +1039,140 @@ export default function App() {
                   </a>
                 </article>
               </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Kolte-Patil Ecosystem & Portfolio Hub */}
+      <section id="kolte-patil-ecosystem" className="section section-forest">
+        <div className="container">
+          <Reveal variant="up">
+            <span className="eyebrow">Kolte-Patil Developers Ecosystem</span>
+            <h2 className="section-heading">
+              Creation, Not Construction — 30+ Years Across Pune, Mumbai &amp; Bengaluru
+            </h2>
+            <p className="section-lead">
+              Little Earth in Kiwale is backed by Kolte-Patil Developers Ltd. (BSE &amp; NSE listed),
+              a trusted name with over 26 million+ sq. ft. delivered across flagship townships,
+              24K luxury residences, and commercial landmarks.
+            </p>
+          </Reveal>
+
+          {/* Developer Metrics */}
+          <div className="metrics-strip" style={{ marginTop: '2rem', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))' }}>
+            {DEVELOPER_METRICS.map((m) => (
+              <div key={m.label} className="metric-cell" style={{ gridColumn: 'auto' }}>
+                <div className="metric-value">{m.value}</div>
+                <div className="metric-label">{m.label}</div>
+              </div>
+            ))}
+          </div>
+
+          {/* Ecosystem Buyer & NRI Pillars */}
+          <div className="connectivity-grid" style={{ marginTop: '2.25rem' }}>
+            {ECOSYSTEM_PILLARS.map((pil, idx) => (
+              <Reveal key={pil.title} variant="up" delay={idx * 65}>
+                <div
+                  className="conn-card"
+                  style={{
+                    flexDirection: 'column',
+                    gap: '0.45rem',
+                    background: 'rgba(255,255,255,0.06)',
+                    borderColor: 'rgba(255,255,255,0.14)',
+                    color: '#FFFFFF',
+                  }}
+                >
+                  <h3 style={{ fontSize: '1.05rem', fontWeight: 600, color: '#DFAF7E' }}>
+                    {pil.title}
+                  </h3>
+                  <p style={{ fontSize: '0.85rem', color: 'rgba(255,255,255,0.78)' }}>
+                    {pil.desc}
+                  </p>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+
+          {/* Portfolio Filter */}
+          <div className="tabs-bar" style={{ marginTop: '2.5rem' }}>
+            {['All', 'Pune Residential', '24K Luxury', 'Mumbai & Navi Mumbai', 'Bengaluru', 'Commercial'].map((seg) => (
+              <button
+                key={seg}
+                className={`tab-btn ${portfolioFilter === seg ? 'active' : ''}`}
+                style={
+                  portfolioFilter === seg
+                    ? { background: '#C28E5C', borderColor: '#C28E5C', color: '#FFFFFF' }
+                    : {
+                        background: 'rgba(255,255,255,0.08)',
+                        color: 'rgba(255,255,255,0.88)',
+                        borderColor: 'rgba(255,255,255,0.2)',
+                      }
+                }
+                onClick={() => setPortfolioFilter(seg)}
+              >
+                {seg}
+              </button>
+            ))}
+          </div>
+
+          <div className="connectivity-grid">
+            {filteredPortfolio.map((proj) => (
+              <div
+                key={proj.name}
+                className="conn-card"
+                style={{
+                  flexDirection: 'column',
+                  gap: '0.45rem',
+                  background: proj.featured ? 'rgba(194,142,92,0.16)' : 'rgba(255,255,255,0.05)',
+                  borderColor: proj.featured ? '#DFAF7E' : 'rgba(255,255,255,0.12)',
+                }}
+              >
+                <span
+                  style={{
+                    fontSize: '0.68rem',
+                    textTransform: 'uppercase',
+                    letterSpacing: '0.12em',
+                    color: '#DFAF7E',
+                    fontWeight: 700,
+                  }}
+                >
+                  {proj.segment} • {proj.location}
+                </span>
+                <h3 style={{ fontSize: '1.12rem', fontWeight: 600, color: '#FFFFFF' }}>
+                  {proj.name}
+                </h3>
+                <p style={{ fontSize: '0.84rem', color: 'rgba(255,255,255,0.75)', flex: 1 }}>
+                  {proj.typology}
+                </p>
+                {proj.featured ? (
+                  <button
+                    className="btn-primary"
+                    style={{ padding: '0.55rem 1rem', fontSize: '0.76rem', alignSelf: 'flex-start', marginTop: '0.35rem' }}
+                    onClick={() => openModal('visit')}
+                  >
+                    Enquire for Little Earth <ArrowRight size={14} />
+                  </button>
+                ) : (
+                  <a
+                    href={proj.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    style={{
+                      color: '#DFAF7E',
+                      fontSize: '0.8rem',
+                      fontWeight: 600,
+                      textDecoration: 'none',
+                      marginTop: '0.35rem',
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      gap: '0.35rem',
+                    }}
+                  >
+                    Explore on Kolte-Patil <ArrowRight size={14} />
+                  </a>
+                )}
+              </div>
             ))}
           </div>
         </div>

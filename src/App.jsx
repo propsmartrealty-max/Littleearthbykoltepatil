@@ -858,6 +858,28 @@ export default function App() {
               </Reveal>
             ))}
           </div>
+
+          <Reveal variant="up" delay={120}>
+            <div
+              style={{
+                marginTop: '2.5rem',
+                borderRadius: '20px',
+                overflow: 'hidden',
+                border: '1px solid rgba(20,40,32,0.12)',
+                boxShadow: '0 16px 40px rgba(20,40,32,0.08)',
+              }}
+            >
+              <iframe
+                title="Kolte Patil Little Earth, Kiwale, PCMC on Google Maps"
+                src="https://maps.google.com/maps?q=Kolte+Patil+Little+Earth+Kiwale+Pune+412101&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                width="100%"
+                height="360"
+                style={{ border: 0, display: 'block' }}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
+            </div>
+          </Reveal>
         </div>
       </section>
 

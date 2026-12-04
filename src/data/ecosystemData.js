@@ -115,6 +115,13 @@ export const WEST_PUNE_MICRO_MARKETS = [
     drivers: 'Rajiv Gandhi Infotech Park (Phases 1–3), Pune Metro Line 3',
     advantage: 'Ideal commute for tech professionals seeking 2, 2.5 & 3 BHK township homes.',
   },
+  {
+    name: 'Pimpri-Chinchwad (Akurdi / Nigdi)',
+    path: '/flats-in-pimpri-chinchwad-pune',
+    driveTime: '10–15 Mins',
+    drivers: 'Dehu Road Station, Akurdi, Nigdi, Pradhikaran & PCMC Civic Core',
+    advantage: 'Flagship Kolte-Patil township in Kiwale serving all of Pimpri-Chinchwad.',
+  },
 ];
 
 export const ECOSYSTEM_PILLARS = [

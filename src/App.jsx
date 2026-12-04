@@ -440,8 +440,9 @@ export default function App() {
             </h1>
 
             <p className="hero-subtitle hero-anim-3">
-              Little Earth by Kolte Patil, Kiwale, PCMC: 2 BHK, 2.5 BHK &amp; 3 BHK flats in
-              an integrated 25-acre township just 1 minute from the Mumbai–Pune Expressway.
+              Little Earth by Kolte-Patil, Kiwale, Pimpri-Chinchwad (PCMC), Pune: 2 BHK, 2.5 BHK
+              &amp; 3 BHK flats in a 25-acre integrated township just 1 minute from the
+              Mumbai–Pune Expressway.
             </p>
 
             <div className="hero-actions hero-anim-4">

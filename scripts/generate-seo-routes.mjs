@@ -90,9 +90,17 @@ const ROUTES = [
     slug: 'flats-in-kiwale-pcmc',
     priority: '0.9',
     changefreq: 'weekly',
-    title: 'Flats in Kiwale, PCMC, Pune | Kolte Patil Little Earth 2, 2.5 & 3 BHK',
+    title: 'Flats in Kiwale, Pimpri-Chinchwad (PCMC), Pune | Kolte Patil Little Earth',
     description:
-      'Looking for flats in Kiwale, PCMC, Pune? Explore 2, 2.5 & 3 BHK gated township apartments at Kolte Patil Little Earth with 800+ families & 21+ amenities.',
+      'Looking for flats in Kiwale, Pimpri-Chinchwad, Pune? Explore 2, 2.5 & 3 BHK gated township apartments at Kolte Patil Little Earth with 800+ families & 21+ amenities.',
+  },
+  {
+    slug: 'flats-in-pimpri-chinchwad-pune',
+    priority: '0.95',
+    changefreq: 'weekly',
+    title: 'Flats in Pimpri-Chinchwad (PCMC), Pune | Kolte Patil Little Earth, Kiwale',
+    description:
+      'Discover 2, 2.5 & 3 BHK flats in Pimpri-Chinchwad, Pune at Kolte Patil Little Earth, Kiwale — a 25-acre township in the Kolte-Patil Pune real estate ecosystem.',
   },
   {
     slug: 'flats-in-mamurdi-pune',

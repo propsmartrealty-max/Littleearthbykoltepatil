@@ -38,6 +38,45 @@ export const RESEARCH_ARTIFACTS = [
       { k: 'MCA Stadium / Mukai Chauk', v: '7 Minutes / 9 Minutes' },
     ],
   },
+  {
+    id: 'west-pune-matrix',
+    tag: 'West Pune Market Artifact',
+    title: 'Pimpri-Chinchwad & West Pune Corridor Matrix',
+    summary:
+      'Connectivity & infrastructure comparison across Kiwale, Mamurdi, Ravet, Punawale, Tathawade & Hinjewadi IT Park.',
+    metrics: [
+      { k: 'Kiwale / Mamurdi', v: '0–2 Mins (Expressway Gateway)' },
+      { k: 'Ravet / Punawale', v: '8–12 Mins (Mukai Chowk & NH-48)' },
+      { k: 'Tathawade / PCMC Core', v: '10–15 Mins (Education & Civic Hub)' },
+      { k: 'Hinjewadi IT Park', v: '~20 Mins (Phases 1–3 Tech Belt)' },
+    ],
+  },
+  {
+    id: 'config-emi-matrix',
+    tag: 'Pricing & Layout Artifact',
+    title: '2, 2.5 & 3 BHK Carpet Area & Budget Snapshot',
+    summary:
+      'Indicative carpet area ranges and starting budgets across Little Earth’s three primary residential typologies.',
+    metrics: [
+      { k: '2 BHK Smart', v: '610–736 sq. ft. | ₹65L*+' },
+      { k: '2.5 BHK Luxe (Flex Room)', v: '787–860 sq. ft. | ₹82L*+' },
+      { k: '3 BHK Grand (D1 & D2)', v: '874–1,092+ sq. ft. | ₹96L–₹1.10 Cr+*' },
+      { k: 'Home Loan Tie-Ups', v: 'SBI, HDFC, ICICI, Axis & Major Banks' },
+    ],
+  },
+  {
+    id: 'kolte-patil-ecosystem-artifact',
+    tag: 'Developer Ecosystem Artifact',
+    title: 'Kolte-Patil Pune Real Estate Ecosystem Snapshot',
+    summary:
+      'Over three decades of Pune real estate delivery across integrated townships, 24K luxury residences, and commercial hubs.',
+    metrics: [
+      { k: 'Developer Track Record', v: '30+ Years | 26M+ Sq. Ft. Delivered' },
+      { k: 'Pune Townships', v: 'Little Earth (Kiwale) & Life Republic (Hinjewadi)' },
+      { k: '24K Luxury & Commercial', v: '24K Stargaze, Manor, Opula & City Vista' },
+      { k: 'Listing & Trust', v: 'BSE & NSE Listed | NRI Lounge Support' },
+    ],
+  },
 ];
 
 export const ARTICLES = [
@@ -194,6 +233,94 @@ export const ARTICLES = [
       {
         heading: 'Home Loans & Construction-Linked Payment Plans',
         body: 'Because Little Earth’s phases are MahaRERA-registered and developed by Kolte-Patil Developers Ltd., leading nationalized and private banks offer home loan facilities subject to applicant eligibility.',
+      },
+    ],
+  },
+  {
+    slug: 'flats-in-pimpri-chinchwad-kiwale-little-earth-guide',
+    category: 'Pimpri-Chinchwad Guide',
+    readTime: '5 min read',
+    publishedAt: '2026-12-04',
+    title: 'Flats in Pimpri-Chinchwad (PCMC): Why Kiwale & Little Earth Stand Out',
+    excerpt:
+      'How Kiwale in Pimpri-Chinchwad combines PCMC civic infrastructure, 1-minute expressway access, and a 25-acre Kolte-Patil township.',
+    keyTakeaways: [
+      'Direct connectivity to Akurdi, Nigdi, Pradhikaran, Dehu Road, and Chinchwad.',
+      '800+ families already residing in a completed, vibrant PCMC community.',
+      '2, 2.5 & 3 BHK options suited for both end-users and PCMC professionals.',
+    ],
+    sections: [
+      {
+        heading: 'Pimpri-Chinchwad’s Fastest-Growing Residential Gateway',
+        body: 'Pimpri-Chinchwad (PCMC) has evolved into one of Pune’s strongest residential and industrial belts. Within PCMC, Kiwale offers the unique advantage of immediate Mumbai–Pune Expressway access alongside proximity to Dehu Road Railway Station (5 mins) and Mukai Chauk (9 mins).',
+      },
+      {
+        heading: 'Township Advantage Over Standalone PCMC Buildings',
+        body: 'Little Earth by Kolte-Patil delivers 25 acres of planned open greens, a 27×9 mt swimming pool, sports courts, and internal pedestrian avenues—amenities rarely available in standalone PCMC plots.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-pune-ecosystem-little-earth-vs-life-republic',
+    category: 'Kolte-Patil Ecosystem',
+    readTime: '5 min read',
+    publishedAt: '2026-12-04',
+    title: 'Kolte-Patil Pune Ecosystem: Little Earth Kiwale vs Life Republic Hinjewadi',
+    excerpt:
+      'Comparing Kolte-Patil’s two flagship West Pune townships—Little Earth in Kiwale (PCMC) and Life Republic in Hinjewadi—to find your ideal Pune home.',
+    keyTakeaways: [
+      'Both townships carry Kolte-Patil’s 30+ year Pune engineering legacy.',
+      'Little Earth excels for Expressway, Mamurdi, Ravet & PCMC connectivity.',
+      'Life Republic sits directly inside the Hinjewadi–Marunji IT corridor.',
+    ],
+    sections: [
+      {
+        heading: 'Two Flagship Townships in West Pune',
+        body: 'Kolte-Patil Developers Ltd. anchors West Pune with two major integrated communities: Little Earth on Kiwale–Mamurdi Road (25 acres, 800+ families) and Life Republic near Hinjewadi. Buyers benefit from institutional planning, MahaRERA compliance, and dedicated NRI & home-loan support across the entire Kolte-Patil ecosystem.',
+      },
+      {
+        heading: 'Choosing Between Kiwale and Hinjewadi',
+        body: 'If your priority is 1-minute Mumbai–Pune Expressway access, quick commutes to PCMC, Dehu Road, Ravet, and Punawale, plus a 20-minute drive to Hinjewadi IT Park, Little Earth Kiwale delivers unmatched convenience.',
+      },
+    ],
+  },
+  {
+    slug: 'punawale-tathawade-hinjewadi-it-park-commute-little-earth',
+    category: 'West Pune Tech Belt',
+    readTime: '4 min read',
+    publishedAt: '2026-12-04',
+    title: 'Punawale, Tathawade & Hinjewadi IT Park: Best Township Homes for Techies',
+    excerpt:
+      'Why IT professionals working in Hinjewadi, Wakad, Punawale, and Tathawade choose 2.5 & 3 BHK residences at Little Earth, Kiwale.',
+    keyTakeaways: [
+      '~20-minute commute to Hinjewadi IT Park Phases 1–3 via NH-48 & arterial links.',
+      '10–15 minutes to Punawale, Tathawade, JSPM, and Indira educational hubs.',
+      '2.5 BHK flex-study layouts designed specifically for hybrid WFH schedules.',
+    ],
+    sections: [
+      {
+        heading: 'Seamless Access Across West Pune’s IT & Education Belt',
+        body: 'Professionals working in Hinjewadi, Wakad, and Tathawade often face heavy traffic in dense micro-markets. Living at Little Earth in Kiwale keeps Punawale (10–12 mins), Tathawade (12–15 mins), and Hinjewadi (~20 mins) within easy reach while offering serene, green township surroundings.',
+      },
+    ],
+  },
+  {
+    slug: 'little-earth-kiwale-amenities-5-clubhouses-eco-living',
+    category: 'Lifestyle & Amenities',
+    readTime: '4 min read',
+    publishedAt: '2026-12-04',
+    title: 'Inside Little Earth Kiwale: 21+ Amenities, Swimming Pool, Glasshouse Café & Eco-Living',
+    excerpt:
+      'A closer look at the lifestyle spaces at Little Earth by Kolte-Patil—27×9 mt swimming pool, spa, amphitheatre, tennis courts, and sustainable systems.',
+    keyTakeaways: [
+      '27×9 mt swimming pool + kid’s pool, gymnasium, yoga room & spa.',
+      'Social landmarks: Glasshouse Café, Amphitheatre, Library & Card Room.',
+      'Sports zones: Two tennis courts, basketball court, cricket practice & skating rink.',
+    ],
+    sections: [
+      {
+        heading: 'Curated Wellness, Sports & Community Spaces',
+        body: 'Little Earth by Kolte-Patil is built around multi-generational living. From morning laps at the 27×9 mt swimming pool and workouts in the gymnasium to evening gatherings at the Glasshouse Café, bonfire area, and open-air amphitheatre, every amenity is integrated within walking distance.',
       },
     ],
   },

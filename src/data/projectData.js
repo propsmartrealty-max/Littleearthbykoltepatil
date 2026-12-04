@@ -159,6 +159,26 @@ export const FAQS = [
     q: 'Is Little Earth a gated community with 24/7 security and children’s play areas?',
     a: 'Yes, Little Earth is a gated township featuring dedicated pedestrian walkways, central park, kids’ play areas, and resident community spaces.',
   },
+  {
+    category: 'Location & Connectivity',
+    q: 'Is Little Earth Kiwale well connected to Pimpri-Chinchwad (PCMC), Punawale, and Tathawade?',
+    a: 'Yes. Little Earth sits in Kiwale (PCMC), offering 10–15 minute access to Akurdi, Nigdi, Pradhikaran, Punawale, and Tathawade, plus 5-minute access to Dehu Road Railway Station.',
+  },
+  {
+    category: 'Amenities & Lifestyle',
+    q: 'What other Kolte-Patil projects exist in the Pune real estate ecosystem?',
+    a: 'Alongside Little Earth in Kiwale (PCMC), Kolte-Patil’s Pune ecosystem includes Life Republic (Hinjewadi), 24K Stargaze, 24K Manor, 24K Opula, Springshire, Crown, and commercial hubs like City Vista.',
+  },
+  {
+    category: 'MahaRERA & Legal',
+    q: 'Can NRIs buy flats in Kolte Patil Little Earth, Kiwale, Pimpri-Chinchwad?',
+    a: 'Yes. Kolte-Patil’s NRI Lounge assists Non-Resident Indians globally with FEMA-compliant documentation, virtual presentations, power-of-attorney guidance, and home loan tie-ups.',
+  },
+  {
+    category: 'Configurations & Price',
+    q: 'Which configuration is best for IT professionals working in Hinjewadi or Wakad?',
+    a: 'Many Hinjewadi and Wakad IT professionals prefer the 2.5 BHK Luxe (787–860 sq. ft. carpet) for its dedicated flex study / work-from-home room, or the 3 BHK Grand for growing families.',
+  },
 ];
 
 export const PUNE_CORRIDORS = [

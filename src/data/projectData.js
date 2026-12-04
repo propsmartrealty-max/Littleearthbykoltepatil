@@ -228,6 +228,8 @@ export const TOPICAL_CLUSTER_LINKS = [
   { label: 'Kolte-Patil Projects in Pune', path: '/kolte-patil-pune-projects', sectionId: 'kolte-patil-ecosystem' },
   { label: 'Kolte-Patil Pune Legacy & Overview', path: '/kolte-patil-projects-pune-little-earth-review', sectionId: 'overview' },
   { label: 'Kolte-Patil Ecosystem & Portfolio', path: '/kolte-patil-ecosystem', sectionId: 'kolte-patil-ecosystem' },
+  { label: 'Video Walkthroughs & Vlogs', path: '/vlogs', sectionId: 'vlogs' },
+  { label: 'Pune Real Estate & RERA Directory', path: '/pune-real-estate-directory', sectionId: 'directory' },
   { label: 'Kiwale, Mamurdi & PCMC Location', path: '/location', sectionId: 'connectivity' },
   { label: 'MahaRERA Details & Buyer FAQs', path: '/maharera-faqs', sectionId: 'faqs' },
 ];

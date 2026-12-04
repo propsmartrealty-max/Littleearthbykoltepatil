@@ -19,6 +19,8 @@ import {
   ArrowDown,
   BookOpen,
   Layers,
+  Play,
+  ExternalLink,
 } from 'lucide-react';
 import {
   ASSETS,
@@ -32,6 +34,7 @@ import {
 } from './data/projectData';
 import { ARTICLES, RESEARCH_ARTIFACTS } from './data/articlesData';
 import { GOOGLE_CONTENT_PLAN } from './data/contentPlan';
+import { VLOGS, PUNE_DIRECTORY_ENTRIES } from './data/vlogsData';
 import {
   DEVELOPER_METRICS,
   KOLTE_PATIL_PORTFOLIO,
@@ -1137,6 +1140,125 @@ export default function App() {
                 </a>
               ))}
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Video Walkthroughs & Vlogs Hub */}
+      <section id="vlogs" className="section section-alt">
+        <div className="container">
+          <Reveal variant="up">
+            <span className="eyebrow">Video Walkthroughs &amp; Vlogs</span>
+            <h2 className="section-heading">
+              Virtual Tours &amp; Vlogs — Little Earth, Kiwale, Pimpri-Chinchwad
+            </h2>
+            <p className="section-lead">
+              Explore sample flat interiors, 25-acre township aerials, 21+ lifestyle amenities, and
+              Mumbai–Pune Expressway connectivity walkthroughs.
+            </p>
+          </Reveal>
+
+          <div className="gallery-grid" style={{ marginTop: '2rem' }}>
+            {VLOGS.map((vlog, idx) => (
+              <Reveal key={vlog.id} variant="up" delay={idx * 65}>
+                <div
+                  className="conn-card"
+                  style={{ flexDirection: 'column', gap: '0.75rem', padding: 0, overflow: 'hidden' }}
+                >
+                  <div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', overflow: 'hidden' }}>
+                    <img
+                      src={vlog.thumbnail}
+                      alt={vlog.title}
+                      width="480"
+                      height="270"
+                      loading="lazy"
+                      decoding="async"
+                      style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
+                    />
+                    <span
+                      style={{
+                        position: 'absolute',
+                        bottom: '0.65rem',
+                        left: '0.65rem',
+                        background: 'rgba(20,40,32,0.88)',
+                        color: '#DFAF7E',
+                        fontSize: '0.68rem',
+                        fontWeight: 700,
+                        padding: '0.25rem 0.65rem',
+                        borderRadius: '999px',
+                        display: 'inline-flex',
+                        alignItems: 'center',
+                        gap: '0.35rem',
+                      }}
+                    >
+                      <Play size={12} fill="#DFAF7E" /> {vlog.category}
+                    </span>
+                  </div>
+                  <div style={{ padding: '0 1.25rem 1.25rem', display: 'grid', gap: '0.45rem' }}>
+                    <h3 style={{ fontSize: '1.02rem', fontWeight: 600, color: '#142820', lineHeight: 1.35 }}>
+                      {vlog.title}
+                    </h3>
+                    <p style={{ fontSize: '0.84rem', color: '#4E5652' }}>{vlog.description}</p>
+                    <div style={{ display: 'flex', gap: '0.65rem', marginTop: '0.35rem', flexWrap: 'wrap' }}>
+                      <button
+                        className="btn-forest"
+                        style={{ padding: '0.55rem 1rem', fontSize: '0.76rem' }}
+                        onClick={() => openModal('visit')}
+                      >
+                        Request Live Video Tour
+                      </button>
+                      <a
+                        href={vlog.targetPath}
+                        onClick={(e) => navigateTo(e, vlog.targetPath, 'plans')}
+                        className="tab-btn"
+                        style={{ padding: '0.5rem 0.9rem', fontSize: '0.76rem', textDecoration: 'none' }}
+                      >
+                        Explore Details
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Pune Real Estate Directory & Off-Page Syndication */}
+      <section id="directory" className="section">
+        <div className="container">
+          <Reveal variant="up">
+            <span className="eyebrow">Verified Directory &amp; Official Citations</span>
+            <h2 className="section-heading">
+              Pune Real Estate, MahaRERA &amp; Syndication Directory
+            </h2>
+            <p className="section-lead">
+              Direct verified links to MahaRERA registrations, official Kolte-Patil disclosures,
+              Google Maps, RSS 2.0 syndication feed, and our programmatic off-page optimization plan.
+            </p>
+          </Reveal>
+
+          <div className="connectivity-grid" style={{ marginTop: '2rem' }}>
+            {PUNE_DIRECTORY_ENTRIES.map((entry, idx) => (
+              <Reveal key={entry.name} variant="up" delay={idx * 55}>
+                <a
+                  href={entry.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="conn-card"
+                  style={{ flexDirection: 'column', gap: '0.4rem', textDecoration: 'none', color: 'inherit' }}
+                >
+                  <span style={{ fontSize: '0.68rem', fontWeight: 700, color: '#C28E5C', textTransform: 'uppercase', letterSpacing: '0.1em' }}>
+                    {entry.category}
+                  </span>
+                  <h3 style={{ fontSize: '1.02rem', fontWeight: 600, color: '#142820', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
+                    <span>{entry.name}</span>
+                    <ExternalLink size={14} color="#C28E5C" style={{ flexShrink: 0 }} />
+                  </h3>
+                  <p style={{ fontSize: '0.83rem', color: '#4E5652' }}>{entry.note}</p>
+                </a>
+              </Reveal>
+            ))}
           </div>
         </div>
       </section>

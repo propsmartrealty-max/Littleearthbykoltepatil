@@ -5,9 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && node scripts/generate-seo-routes.mjs",
+    "build": "vite build && node scripts/generate-seo-routes.mjs && node scripts/offpage-ops.mjs",
     "preview": "vite preview",
-    "seo:ops": "node scripts/seo-ops.mjs"
+    "seo:ops": "node scripts/seo-ops.mjs",
+    "seo:offpage": "node scripts/offpage-ops.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.511.0",

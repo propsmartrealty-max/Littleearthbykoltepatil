@@ -51,3 +51,13 @@
   Cache-Control: public, max-age=1800, must-revalidate
   Content-Type: application/json; charset=utf-8
   Access-Control-Allow-Origin: *
+
+/rss.xml
+  Cache-Control: public, max-age=1800, must-revalidate
+  Content-Type: application/rss+xml; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/offpage-optimization-plan.json
+  Cache-Control: public, max-age=1800, must-revalidate
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *

@@ -183,6 +183,22 @@ const ROUTES = [
       'Explore the Kolte-Patil Developers ecosystem — 30+ years legacy, 26M+ sq.ft. delivered across Pune, 24K Luxury, Mumbai, Bengaluru, NRI Lounge & Little Earth Kiwale.',
   },
   {
+    slug: 'vlogs',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Video Walkthroughs & Vlogs | Kolte Patil Little Earth, Kiwale, PCMC',
+    description:
+      'Watch sample flat walkthroughs, 25-acre township aerial tours, swimming pool & amenities vlogs, and Expressway connectivity tours for Little Earth Kiwale.',
+  },
+  {
+    slug: 'pune-real-estate-directory',
+    priority: '0.85',
+    changefreq: 'weekly',
+    title: 'Pune Real Estate, MahaRERA & Syndication Directory | Little Earth Kiwale',
+    description:
+      'Verified directory of MahaRERA links, Kolte-Patil official disclosures, Google Maps, RSS 2.0 feed, and off-page optimization resources.',
+  },
+  {
     slug: 'location',
     priority: '0.9',
     changefreq: 'weekly',

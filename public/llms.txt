@@ -16,6 +16,10 @@
 - [Kolte-Patil Pune Ecosystem](https://littleearthbykoltepatil.com/kolte-patil-pune-projects): Complete Kolte-Patil Pune portfolio including Little Earth, Life Republic, 24K Luxury & Commercial.
 - [Location & Connectivity](https://littleearthbykoltepatil.com/location): Kiwale–Mamurdi Road, PCMC, Pune 412101 connectivity to Expressway, Symbiosis Skills University, MCA Stadium, Ravet & Hinjewadi.
 - [Articles, Guides & Research Artifacts](https://littleearthbykoltepatil.com/articles): In-depth guides on Little Earth Kiwale masterplan, 2 vs 2.5 vs 3 BHK comparison, Kiwale vs Ravet vs Punawale, MahaRERA verification & home loan checklist.
+- [Video Walkthroughs & Vlogs](https://littleearthbykoltepatil.com/vlogs): Township, sample flat, amenities & Expressway connectivity video tours.
+- [Pune Real Estate & RERA Directory](https://littleearthbykoltepatil.com/pune-real-estate-directory): Verified MahaRERA, Kolte-Patil, Google Maps, RSS 2.0 & off-page syndication links.
+- [RSS 2.0 Syndication Feed](https://littleearthbykoltepatil.com/rss.xml): Machine-readable feed of all 10 articles and 4 vlogs.
+- [Off-Page Optimization Plan](https://littleearthbykoltepatil.com/offpage-optimization-plan.json): Programmatic NAP citations, GBP post templates, YouTube SEO pack & anchor cluster map.
 - [MahaRERA & Buyer FAQs](https://littleearthbykoltepatil.com/maharera-faqs): Building-wise MahaRERA registrations (C16, B11, C10–C14, Masulkar City Phase 3) and FAQs.
 
 ## Contact

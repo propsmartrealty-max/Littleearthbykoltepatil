@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import { ARTICLES } from '../src/data/articlesData.js';
 import { GOOGLE_CONTENT_PLAN } from '../src/data/contentPlan.js';
+import { VLOGS } from '../src/data/vlogsData.js';
 
 const distDir = path.resolve('dist');
 const publicDir = path.resolve('public');
@@ -326,6 +327,27 @@ for (const route of ROUTES.filter((r) => r.slug)) {
         '</head>',
         `  <script type="application/ld+json">${JSON.stringify(blogSchema)}</script>\n  </head>`
       );
+  }
+
+  if (route.slug === 'vlogs') {
+    const videoSchema = {
+      '@context': 'https://schema.org',
+      '@type': 'ItemList',
+      itemListElement: VLOGS.map((v, idx) => ({
+        '@type': 'VideoObject',
+        position: idx + 1,
+        name: v.title,
+        description: v.description,
+        thumbnailUrl: `${base}${v.thumbnail}`,
+        uploadDate: '2026-12-04T00:00:00+05:30',
+        duration: v.duration,
+        contentUrl: `${base}/vlogs`,
+      })),
+    };
+    html = html.replace(
+      '</head>',
+      `  <script type="application/ld+json">${JSON.stringify(videoSchema)}</script>\n  </head>`
+    );
   }
 
   const outDir = path.join(distDir, route.slug);

@@ -94,6 +94,54 @@ const ROUTES = [
       'Looking for flats in Kiwale, PCMC, Pune? Explore 2, 2.5 & 3 BHK gated township apartments at Kolte Patil Little Earth with 800+ families & 21+ amenities.',
   },
   {
+    slug: 'flats-in-mamurdi-pune',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Flats in Mamurdi, Pune | Kolte Patil Little Earth Kiwale-Mamurdi Road',
+    description:
+      'Explore 2, 2.5 & 3 BHK flats in Mamurdi, West Pune at Little Earth by Kolte-Patil — 1 min from Mumbai-Pune Expressway and 4 mins from Symbiosis Skills University.',
+  },
+  {
+    slug: 'flats-in-ravet-pune',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Flats in Ravet, PCMC, Pune | Kolte Patil Little Earth Near Mukai Chowk',
+    description:
+      'Searching for 2 or 3 BHK flats in Ravet, PCMC? Discover Little Earth by Kolte-Patil, just 8 mins from Ravet & Mukai Chowk with 25 acres of open green living.',
+  },
+  {
+    slug: 'flats-in-punawale-pune',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Flats in Punawale, West Pune | Kolte Patil Little Earth Kiwale Belt',
+    description:
+      'Compare flats in Punawale, Pune with Kolte Patil Little Earth in Kiwale — 2, 2.5 & 3 BHK township homes 10 mins from Punawale & Mumbai-Bangalore Highway.',
+  },
+  {
+    slug: 'flats-in-tathawade-pune',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Flats in Tathawade, West Pune | Kolte Patil Little Earth Township',
+    description:
+      'Explore 2, 2.5 & 3 BHK residences near Tathawade, West Pune at Little Earth by Kolte-Patil, connected via NH-48 with 21+ curated lifestyle amenities.',
+  },
+  {
+    slug: 'flats-in-hinjewadi-pune',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Flats Near Hinjewadi IT Park, Pune | Kolte Patil Little Earth & Life Republic',
+    description:
+      'Live ~20 mins from Hinjewadi IT Park (Phases 1–3) at Kolte Patil Little Earth, Kiwale, PCMC — 2, 2.5 & 3 BHK smart apartments in a 25-acre gated community.',
+  },
+  {
+    slug: 'kolte-patil-pune-projects',
+    priority: '0.95',
+    changefreq: 'weekly',
+    title: 'Kolte-Patil Projects in Pune | Little Earth Kiwale, Life Republic & 24K',
+    description:
+      'Explore the complete Kolte-Patil Pune ecosystem: Little Earth (Kiwale), Life Republic (Hinjewadi), 24K Stargaze, 24K Manor, Springshire & commercial landmarks.',
+  },
+  {
     slug: 'flats-in-mamurdi-ravet-pune',
     priority: '0.85',
     changefreq: 'weekly',

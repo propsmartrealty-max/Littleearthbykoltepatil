@@ -35,6 +35,7 @@ import {
   DEVELOPER_METRICS,
   KOLTE_PATIL_PORTFOLIO,
   ECOSYSTEM_PILLARS,
+  WEST_PUNE_MICRO_MARKETS,
 } from './data/ecosystemData';
 import { Reveal, AnimatedCounter, useScrollProgress } from './hooks/useMotion';
 
@@ -929,6 +930,48 @@ export default function App() {
                   </h3>
                   <p style={{ fontSize: '0.88rem', color: '#4E5652' }}>{item.summary}</p>
                 </div>
+              </Reveal>
+            ))}
+          </div>
+
+          <div className="connectivity-grid" style={{ marginTop: '1.75rem' }}>
+            {WEST_PUNE_MICRO_MARKETS.map((mm, idx) => (
+              <Reveal key={mm.name} variant="up" delay={idx * 55}>
+                <a
+                  href={mm.path}
+                  onClick={(e) =>
+                    navigateTo(e, mm.path, 'pune-market', {
+                      title: `Flats in ${mm.name} | Kolte Patil Little Earth, Kiwale, PCMC`,
+                    })
+                  }
+                  className="conn-card"
+                  style={{
+                    flexDirection: 'column',
+                    gap: '0.45rem',
+                    textDecoration: 'none',
+                    color: 'inherit',
+                  }}
+                >
+                  <div style={{ display: 'flex', justifyContent: 'space-between', width: '100%', alignItems: 'center' }}>
+                    <strong style={{ fontSize: '1.05rem', color: '#142820' }}>{mm.name}</strong>
+                    <span
+                      style={{
+                        fontSize: '0.72rem',
+                        fontWeight: 700,
+                        color: '#C28E5C',
+                        background: '#F2EDE3',
+                        padding: '0.2rem 0.6rem',
+                        borderRadius: '999px',
+                      }}
+                    >
+                      {mm.driveTime}
+                    </span>
+                  </div>
+                  <p style={{ fontSize: '0.82rem', color: '#4E5652' }}>
+                    <strong>Key Drivers:</strong> {mm.drivers}
+                  </p>
+                  <p style={{ fontSize: '0.82rem', color: '#1F3A2E' }}>{mm.advantage}</p>
+                </a>
               </Reveal>
             ))}
           </div>

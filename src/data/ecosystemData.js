@@ -72,6 +72,51 @@ export const KOLTE_PATIL_PORTFOLIO = [
   },
 ];
 
+export const WEST_PUNE_MICRO_MARKETS = [
+  {
+    name: 'Kiwale (PCMC)',
+    path: '/flats-in-kiwale-pcmc',
+    driveTime: '0 Mins (Site)',
+    drivers: 'Mumbai–Pune Expressway, Symbiosis Skills University, MCA Stadium',
+    advantage: '25-acre integrated Little Earth township with 800+ residing families.',
+  },
+  {
+    name: 'Mamurdi',
+    path: '/flats-in-mamurdi-pune',
+    driveTime: '2 Mins',
+    drivers: 'Kiwale–Mamurdi Road, Expressway Exit, Symbiosis Campus',
+    advantage: 'Direct corridor access with larger green open spaces and low-density living.',
+  },
+  {
+    name: 'Ravet',
+    path: '/flats-in-ravet-pune',
+    driveTime: '8–9 Mins',
+    drivers: 'Mukai Chowk, Ravet BRT, Aundh–Ravet BRTS Road',
+    advantage: 'Established high-street retail, schools, and seamless PCMC connectivity.',
+  },
+  {
+    name: 'Punawale',
+    path: '/flats-in-punawale-pune',
+    driveTime: '10–12 Mins',
+    drivers: 'Mumbai–Bangalore Highway (NH-48), Punawale–Tathawade Link',
+    advantage: 'Fast-growing West Pune residential belt minutes from Little Earth.',
+  },
+  {
+    name: 'Tathawade',
+    path: '/flats-in-tathawade-pune',
+    driveTime: '12–15 Mins',
+    drivers: 'JSPM Institutes, Indira College, Wakad–Tathawade Corridor',
+    advantage: 'Major education & IT residential hub connected via NH-48.',
+  },
+  {
+    name: 'Hinjewadi IT Park',
+    path: '/flats-in-hinjewadi-pune',
+    driveTime: '~20 Mins',
+    drivers: 'Rajiv Gandhi Infotech Park (Phases 1–3), Pune Metro Line 3',
+    advantage: 'Ideal commute for tech professionals seeking 2, 2.5 & 3 BHK township homes.',
+  },
+];
+
 export const ECOSYSTEM_PILLARS = [
   {
     title: 'NRI Lounge & Global Desk',

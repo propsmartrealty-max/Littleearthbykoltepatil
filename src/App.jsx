@@ -31,6 +31,7 @@ import {
   TOPICAL_CLUSTER_LINKS,
 } from './data/projectData';
 import { ARTICLES, RESEARCH_ARTIFACTS } from './data/articlesData';
+import { GOOGLE_CONTENT_PLAN } from './data/contentPlan';
 import {
   DEVELOPER_METRICS,
   KOLTE_PATIL_PORTFOLIO,
@@ -1083,6 +1084,58 @@ export default function App() {
                 </article>
               </Reveal>
             ))}
+          </div>
+          {/* Programmatic Buyer Research & Content Cluster Map */}
+          <div
+            style={{
+              marginTop: '3rem',
+              background: '#F9F7F2',
+              border: '1px solid rgba(20,40,32,0.1)',
+              borderRadius: '20px',
+              padding: '1.75rem',
+            }}
+          >
+            <div style={{ marginBottom: '1.25rem' }}>
+              <span className="eyebrow">Programmatic Topic Cluster</span>
+              <h3 style={{ fontSize: '1.35rem', fontWeight: 600, color: '#142820', marginTop: '0.35rem' }}>
+                Complete Buyer Research Directory — Kolte Patil Little Earth, Kiwale
+              </h3>
+            </div>
+            <div
+              style={{
+                display: 'grid',
+                gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))',
+                gap: '0.85rem',
+              }}
+            >
+              {GOOGLE_CONTENT_PLAN.map((item) => (
+                <a
+                  key={item.cluster}
+                  href={item.path}
+                  onClick={(e) =>
+                    navigateTo(e, item.path, item.sectionId, {
+                      title: `${item.cluster} | Kolte Patil Little Earth, Kiwale`,
+                    })
+                  }
+                  style={{
+                    background: '#FFFFFF',
+                    border: '1px solid rgba(20,40,32,0.09)',
+                    borderRadius: '12px',
+                    padding: '0.9rem 1rem',
+                    textDecoration: 'none',
+                    color: 'inherit',
+                    display: 'grid',
+                    gap: '0.25rem',
+                  }}
+                >
+                  <span style={{ fontSize: '0.68rem', fontWeight: 700, color: '#C28E5C', textTransform: 'uppercase', letterSpacing: '0.08em' }}>
+                    {item.intent}
+                  </span>
+                  <strong style={{ fontSize: '0.92rem', color: '#142820' }}>{item.cluster}</strong>
+                  <span style={{ fontSize: '0.78rem', color: '#4E5652' }}>{item.summary}</span>
+                </a>
+              ))}
+            </div>
           </div>
         </div>
       </section>

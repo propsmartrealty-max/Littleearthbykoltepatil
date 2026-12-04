@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { ARTICLES } from '../src/data/articlesData.js';
+import { GOOGLE_CONTENT_PLAN } from '../src/data/contentPlan.js';
 
 const distDir = path.resolve('dist');
 const publicDir = path.resolve('public');
@@ -188,6 +189,14 @@ const ROUTES = [
     title: 'Articles, Guides & Research Artifacts | Kolte Patil Little Earth, Kiwale',
     description:
       'Read in-depth buyer guides, research artifacts, 2 vs 2.5 vs 3 BHK comparisons, MahaRERA verification & Pune connectivity guides for Kolte Patil Little Earth, Kiwale.',
+  },
+  {
+    slug: 'content-plan',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Topic Cluster & Buyer Research Plan | Kolte Patil Little Earth, Kiwale',
+    description:
+      'Complete topic cluster and buyer research directory for Kolte Patil Little Earth, Kiwale, PCMC — configurations, pricing, floor plans, West Pune corridors & MahaRERA.',
   },
   ...ARTICLES.map((a) => ({
     slug: `articles/${a.slug}`,
@@ -387,10 +396,23 @@ const sitemapIndexXml = `<?xml version="1.0" encoding="UTF-8"?>
 </sitemapindex>
 `;
 
+const contentPlanPayload = JSON.stringify(
+  {
+    generatedAt: buildTimestamp,
+    domain: base,
+    totalRoutes: ROUTES.length,
+    totalImages: allImages.length,
+    clusters: GOOGLE_CONTENT_PLAN,
+  },
+  null,
+  2
+);
+
 for (const dir of [distDir, publicDir, rootDir]) {
   fs.writeFileSync(path.join(dir, 'sitemap.xml'), sitemapXml);
   fs.writeFileSync(path.join(dir, 'image-sitemap.xml'), imageSitemapXml);
   fs.writeFileSync(path.join(dir, 'sitemap-index.xml'), sitemapIndexXml);
+  fs.writeFileSync(path.join(dir, 'google-content-plan.json'), contentPlanPayload);
 }
 
 console.log(

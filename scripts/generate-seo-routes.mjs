@@ -241,6 +241,25 @@ for (const route of ROUTES.filter((r) => r.slug)) {
       `<meta name="twitter:description" content="${route.description}" />`
     );
 
+  const routeBreadcrumb = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Little Earth Kiwale', item: `${base}/` },
+      ...(route.article
+        ? [
+            { '@type': 'ListItem', position: 2, name: 'Guides & Articles', item: `${base}/articles` },
+            { '@type': 'ListItem', position: 3, name: route.article.title, item: url },
+          ]
+        : [{ '@type': 'ListItem', position: 2, name: route.title.split('|')[0].trim(), item: url }]),
+    ],
+  };
+
+  html = html.replace(
+    '</head>',
+    `  <script type="application/ld+json">${JSON.stringify(routeBreadcrumb)}</script>\n  </head>`
+  );
+
   if (route.article) {
     const blogSchema = {
       '@context': 'https://schema.org',

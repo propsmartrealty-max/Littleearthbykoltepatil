@@ -122,6 +122,20 @@ export const WEST_PUNE_MICRO_MARKETS = [
     drivers: 'Dehu Road Station, Akurdi, Nigdi, Pradhikaran & PCMC Civic Core',
     advantage: 'Flagship Kolte-Patil township in Kiwale serving all of Pimpri-Chinchwad.',
   },
+  {
+    name: 'Wakad & Pimple Saudagar',
+    path: '/flats-in-wakad-pune',
+    driveTime: '15–18 Mins',
+    drivers: 'Mumbai–Bangalore Highway, Wakad Bridge, Phoenix Mall of the Millennium',
+    advantage: 'Larger 25-acre township homes at Little Earth Kiwale near Wakad.',
+  },
+  {
+    name: 'Baner & Balewadi',
+    path: '/flats-in-baner-pune',
+    driveTime: '22–25 Mins',
+    drivers: 'Baner High Street, Balewadi High Street, West Pune IT Corridor',
+    advantage: 'Accessible West Pune connectivity with value-driven 2, 2.5 & 3 BHK pricing.',
+  },
 ];
 
 export const ECOSYSTEM_PILLARS = [

@@ -144,6 +144,46 @@ const ROUTES = [
       'Live ~20 mins from Hinjewadi IT Park (Phases 1–3) at Kolte Patil Little Earth, Kiwale, PCMC — 2, 2.5 & 3 BHK smart apartments in a 25-acre gated community.',
   },
   {
+    slug: 'flats-in-wakad-pune',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Flats Near Wakad, West Pune | Kolte Patil Little Earth, Kiwale, PCMC',
+    description:
+      'Comparing 2, 2.5 & 3 BHK flats in Wakad, Pune? Explore Little Earth by Kolte-Patil in Kiwale — 25-acre township 15 mins from Wakad & Mumbai-Bangalore Highway.',
+  },
+  {
+    slug: 'flats-in-baner-pune',
+    priority: '0.85',
+    changefreq: 'weekly',
+    title: 'Flats Near Baner & Balewadi, West Pune | Kolte Patil Little Earth Kiwale',
+    description:
+      'Explore spacious 2, 2.5 & 3 BHK township apartments near Baner & Balewadi at Kolte Patil Little Earth, Kiwale, PCMC, Pune.',
+  },
+  {
+    slug: 'flats-in-pimple-saudagar-pune',
+    priority: '0.85',
+    changefreq: 'weekly',
+    title: 'Flats Near Pimple Saudagar, PCMC, Pune | Kolte Patil Little Earth Kiwale',
+    description:
+      'Discover 2, 2.5 & 3 BHK gated community homes near Pimple Saudagar, PCMC at Kolte Patil Little Earth, Kiwale — 25 acres with 21+ lifestyle amenities.',
+  },
+  {
+    slug: 'new-projects-in-pune-kolte-patil',
+    priority: '0.95',
+    changefreq: 'weekly',
+    title: 'New & Ongoing Projects in Pune by Kolte-Patil | Little Earth Kiwale',
+    description:
+      'Explore new and ongoing residential projects in Pune by Kolte-Patil Developers, anchored by the 25-acre Little Earth township in Kiwale, Pimpri-Chinchwad.',
+  },
+  {
+    slug: 'ready-to-move-and-ongoing-flats-in-pune',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Ongoing & Ready Flats in Kiwale, Pune | Kolte Patil Little Earth PCMC',
+    description:
+      '800+ families already residing at Kolte Patil Little Earth, Kiwale, PCMC — explore ongoing & new-phase 2, 2.5 & 3 BHK flats across Towers D1, D2 & C10–C16.',
+  },
+  {
     slug: 'kolte-patil-pune-projects',
     priority: '0.95',
     changefreq: 'weekly',

@@ -277,7 +277,7 @@ export default function App() {
     setSubmitting(true);
     setSubmitError('');
     try {
-      const res = await fetch('https://formsubmit.co/ajax/propsmartrealty@gmail.com', {
+      const res = await fetch('/api/enquire', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

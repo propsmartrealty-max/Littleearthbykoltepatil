@@ -281,7 +281,51 @@ const ROUTES = [
   },
 ];
 
-// 1. Generate static HTML entrypoints for all sub-routes (with BlogPosting JSON-LD for articles)
+const escHtml = (s) =>
+  String(s)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+
+const renderSemanticBody = (route) => {
+  if (route.article) {
+    const a = route.article;
+    return `<main style="max-width:960px;margin:0 auto;padding:2rem;font-family:sans-serif;color:#142820;">
+      <h1>${escHtml(a.title)}</h1>
+      <p>${escHtml(a.excerpt)}</p>
+      <h2>Key Takeaways</h2>
+      <ul>${a.keyTakeaways.map((k) => `<li>${escHtml(k)}</li>`).join('')}</ul>
+      ${a.sections.map((s) => `<section><h2>${escHtml(s.heading)}</h2><p>${escHtml(s.body)}</p></section>`).join('')}
+      <nav aria-label="Explore Little Earth Kiwale"><a href="/">Home</a> | <a href="/kolte-patil-little-earth-2-bhk">2 BHK</a> | <a href="/kolte-patil-little-earth-3-bhk">3 BHK</a> | <a href="/little-earth-kiwale-price-list">Price List</a> | <a href="/floor-plans">Floor Plans</a> | <a href="/location">Location</a> | <a href="/maharera-faqs">MahaRERA &amp; FAQs</a></nav>
+    </main>`;
+  }
+  const h1 = route.title.split('|')[0].trim();
+  return `<main style="max-width:960px;margin:0 auto;padding:2rem;font-family:sans-serif;color:#142820;">
+    <h1>${escHtml(h1)}</h1>
+    <p>${escHtml(route.description)}</p>
+    <h2>Kolte Patil Little Earth, Kiwale, Pimpri-Chinchwad (PCMC), Pune</h2>
+    <p>25-acre integrated residential township on Kiwale-Mamurdi Road, PCMC, Pune with 800+ families residing, 2, 2.5 &amp; 3 BHK residences, 21+ lifestyle amenities, and 1-minute access to the Mumbai-Pune Expressway.</p>
+    <ul>
+      <li>2 BHK Smart: 610–736 sq. ft. carpet (₹65 Lakhs* onwards)</li>
+      <li>2.5 BHK Luxe: 787–860 sq. ft. carpet (₹82 Lakhs* onwards)</li>
+      <li>3 BHK Grand: 874–1,092+ sq. ft. carpet (₹96 Lakhs – ₹1.10 Cr+*)</li>
+      <li>MahaRERA: C16 (P52100047721), B11 (P52100047722), Masulkar City Phase 3 (P52100014875), C10 &amp; C11 (P52100048103), C12 (P52100054068), C13 (P52100054592), C14 (P52100054389)</li>
+    </ul>
+    <nav aria-label="Explore Little Earth Kiwale"><a href="/">Home</a> | <a href="/kolte-patil-little-earth-2-bhk">2 BHK</a> | <a href="/kolte-patil-little-earth-2-5-bhk">2.5 BHK</a> | <a href="/kolte-patil-little-earth-3-bhk">3 BHK</a> | <a href="/little-earth-kiwale-price-list">Price List</a> | <a href="/floor-plans">Floor Plans</a> | <a href="/flats-in-kiwale-pcmc">Kiwale PCMC</a> | <a href="/articles">Guides</a> | <a href="/maharera-faqs">MahaRERA &amp; FAQs</a></nav>
+  </main>`;
+};
+
+// 1. Inject semantic HTML into root index.html and generate static HTML entrypoints for all sub-routes
+const rootRoute = ROUTES.find((r) => r.slug === '');
+if (rootRoute) {
+  const rootHtml = templateHtml.replace(
+    '<div id="root"></div>',
+    `<div id="root">${renderSemanticBody(rootRoute)}</div>`
+  );
+  fs.writeFileSync(path.join(distDir, 'index.html'), rootHtml);
+}
+
 for (const route of ROUTES.filter((r) => r.slug)) {
   const url = `${base}/${route.slug}`;
   let html = templateHtml
@@ -389,6 +433,11 @@ for (const route of ROUTES.filter((r) => r.slug)) {
       `  <script type="application/ld+json">${JSON.stringify(videoSchema)}</script>\n  </head>`
     );
   }
+
+  html = html.replace(
+    '<div id="root"></div>',
+    `<div id="root">${renderSemanticBody(route)}</div>`
+  );
 
   const outDir = path.join(distDir, route.slug);
   fs.mkdirSync(outDir, { recursive: true });

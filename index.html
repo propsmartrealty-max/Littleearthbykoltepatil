@@ -371,6 +371,17 @@
         ]
       }
     </script>
+    <!-- Speculation Rules API for Instant Same-Origin Prefetch/Prerender -->
+    <script type="speculationrules">
+      {
+        "prerender": [
+          {
+            "where": { "href_matches": "/*" },
+            "eagerness": "moderate"
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>

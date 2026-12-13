@@ -21,6 +21,9 @@
     <link rel="alternate" hreflang="en-IN" href="https://littleearthbykoltepatil.com/" />
     <link rel="alternate" hreflang="x-default" href="https://littleearthbykoltepatil.com/" />
     <link rel="ai-catalog" href="/.well-known/ai-catalog.json" />
+    <link rel="ard" href="/.well-known/ard.json" />
+    <link rel="alternate" type="text/markdown" title="Kolte Patil Little Earth Kiwale LLMs Guide" href="/llms.txt" />
+    <link rel="alternate" type="text/markdown" title="Kolte Patil Little Earth Kiwale Complete AI Knowledge Base" href="/llms-full.txt" />
     <link rel="alternate" type="application/rss+xml" title="Little Earth by Kolte-Patil Kiwale RSS Feed" href="/rss.xml" />
 
     <!-- Local Geo Meta Tags (Kiwale, PCMC, Pune) -->
@@ -380,6 +383,48 @@
             "eagerness": "moderate"
           }
         ]
+      }
+    </script>
+    <!-- WebMCP Agentic Browsing Tool Registration -->
+    <script>
+      if (typeof navigator !== 'undefined' && navigator.modelContext && typeof navigator.modelContext.registerTool === 'function') {
+        try {
+          navigator.modelContext.registerTool({
+            name: 'get_little_earth_configurations',
+            description: 'Get verified 2 BHK, 2.5 BHK, and 3 BHK carpet areas, indicative prices, and enquiry contact for Kolte Patil Little Earth, Kiwale, PCMC, Pune.',
+            inputSchema: { type: 'object', properties: { bhk: { type: 'string', description: 'Optional filter: 2 BHK, 2.5 BHK, or 3 BHK' } } },
+            execute: async ({ bhk } = {}) => {
+              const configs = [
+                { bhk: '2 BHK', carpetSqFt: '610 - 736', indicativePrice: '₹65 Lakhs* onwards', url: 'https://littleearthbykoltepatil.com/kolte-patil-little-earth-2-bhk' },
+                { bhk: '2.5 BHK', carpetSqFt: '787 - 860', indicativePrice: '₹82 Lakhs* onwards', url: 'https://littleearthbykoltepatil.com/kolte-patil-little-earth-2-5-bhk' },
+                { bhk: '3 BHK', carpetSqFt: '874 - 1092+', indicativePrice: '₹96 Lakhs - ₹1.10 Cr+*', url: 'https://littleearthbykoltepatil.com/kolte-patil-little-earth-3-bhk' }
+              ];
+              return {
+                project: 'Little Earth by Kolte-Patil, Kiwale, PCMC, Pune',
+                configurations: bhk ? configs.filter((c) => c.bhk.toLowerCase().includes(String(bhk).toLowerCase())) : configs,
+                contactPhone: '+91-7744009295'
+              };
+            }
+          });
+          navigator.modelContext.registerTool({
+            name: 'get_little_earth_maharera',
+            description: 'Get building-wise MahaRERA registration numbers for Kolte Patil Little Earth, Kiwale, PCMC.',
+            inputSchema: { type: 'object', properties: {} },
+            execute: async () => ({
+              project: 'Little Earth by Kolte-Patil, Kiwale',
+              registrations: [
+                { building: 'C16', rera: 'P52100047721' },
+                { building: 'B11', rera: 'P52100047722' },
+                { building: 'C10 & C11', rera: 'P52100048103' },
+                { building: 'Masulkar City Phase 3', rera: 'P52100014875' },
+                { building: 'C12', rera: 'P52100054068' },
+                { building: 'C13', rera: 'P52100054592' },
+                { building: 'C14', rera: 'P52100054389' }
+              ],
+              verificationPortal: 'https://maharera.maharashtra.gov.in/'
+            })
+          });
+        } catch (_) {}
       }
     </script>
   </head>

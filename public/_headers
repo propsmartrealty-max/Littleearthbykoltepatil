@@ -9,12 +9,12 @@
 
 /
   X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
-  Link: <https://littleearthbykoltepatil.com/sitemap-index.xml>; rel="sitemap"; type="application/xml", <https://littleearthbykoltepatil.com/.well-known/ai-catalog.json>; rel="ai-catalog"
+  Link: <https://littleearthbykoltepatil.com/sitemap-index.xml>; rel="sitemap"; type="application/xml", <https://littleearthbykoltepatil.com/.well-known/ai-catalog.json>; rel="ai-catalog"; type="application/json", <https://littleearthbykoltepatil.com/.well-known/ard.json>; rel="ard"; type="application/json", <https://littleearthbykoltepatil.com/llms.txt>; rel="alternate"; type="text/markdown"
   Cache-Control: public, max-age=0, must-revalidate
 
 /index.html
   X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
-  Link: <https://littleearthbykoltepatil.com/sitemap-index.xml>; rel="sitemap"; type="application/xml", <https://littleearthbykoltepatil.com/.well-known/ai-catalog.json>; rel="ai-catalog"
+  Link: <https://littleearthbykoltepatil.com/sitemap-index.xml>; rel="sitemap"; type="application/xml", <https://littleearthbykoltepatil.com/.well-known/ai-catalog.json>; rel="ai-catalog"; type="application/json", <https://littleearthbykoltepatil.com/.well-known/ard.json>; rel="ard"; type="application/json", <https://littleearthbykoltepatil.com/llms.txt>; rel="alternate"; type="text/markdown"
   Cache-Control: public, max-age=0, must-revalidate
 
 /assets/*
@@ -47,7 +47,27 @@
   Content-Type: text/markdown; charset=utf-8
   Access-Control-Allow-Origin: *
 
+/llms-full.txt
+  Cache-Control: public, max-age=1800, must-revalidate
+  Content-Type: text/markdown; charset=utf-8
+  Access-Control-Allow-Origin: *
+
 /.well-known/ai-catalog.json
+  Cache-Control: public, max-age=1800, must-revalidate
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/.well-known/ard.json
+  Cache-Control: public, max-age=1800, must-revalidate
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/.well-known/agent-card.json
+  Cache-Control: public, max-age=1800, must-revalidate
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/.well-known/ai-plugin.json
   Cache-Control: public, max-age=1800, must-revalidate
   Content-Type: application/json; charset=utf-8
   Access-Control-Allow-Origin: *

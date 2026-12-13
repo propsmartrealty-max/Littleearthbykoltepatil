@@ -1,6 +1,7 @@
-# Enterprise Robots.txt & Global Crawler Whitelist
+# Enterprise Robots.txt & Global Search + AI Model Crawler Whitelist
 # Kolte Patil Little Earth, Kiwale, PCMC, Pune
 
+# --- Google Search & Gemini / AI Overviews ---
 User-agent: Googlebot
 Allow: /
 
@@ -28,36 +29,19 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-User-agent: Bingbot
+User-agent: GoogleOther
 Allow: /
 
-User-agent: Applebot
+User-agent: GoogleOther-Image
 Allow: /
 
-User-agent: DuckDuckBot
+User-agent: GoogleOther-Video
 Allow: /
 
-User-agent: Slurp
+User-agent: Google-CloudVertexBot
 Allow: /
 
-User-agent: YandexBot
-Allow: /
-
-User-agent: Baiduspider
-Allow: /
-
-User-agent: facebot
-Allow: /
-
-User-agent: WhatsApp
-Allow: /
-
-User-agent: Twitterbot
-Allow: /
-
-User-agent: LinkedInBot
-Allow: /
-
+# --- OpenAI (ChatGPT Search & GPT Models) ---
 User-agent: OAI-SearchBot
 Allow: /
 
@@ -67,10 +51,110 @@ Allow: /
 User-agent: GPTBot
 Allow: /
 
+# --- Anthropic (Claude Search & Models) ---
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# --- Perplexity AI ---
 User-agent: PerplexityBot
 Allow: /
 
-User-agent: ClaudeBot
+User-agent: Perplexity-User
+Allow: /
+
+# --- Meta AI (Llama / Meta Search) ---
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+User-agent: FacebookBot
+Allow: /
+
+User-agent: facebot
+Allow: /
+
+# --- Apple Intelligence & Siri ---
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# --- Microsoft Bing & Copilot ---
+User-agent: Bingbot
+Allow: /
+
+User-agent: msnbot
+Allow: /
+
+# --- xAI (Grok), DeepSeek, Mistral, Cohere, DuckAssist, You.com, Amazon ---
+User-agent: GrokBot
+Allow: /
+
+User-agent: xAI-Bot
+Allow: /
+
+User-agent: DeepSeekBot
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: cohere-training-data-crawler
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Diffbot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+# --- Traditional Search & Social Previews ---
+User-agent: Slurp
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: WhatsApp
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: LinkedInBot
 Allow: /
 
 User-agent: *

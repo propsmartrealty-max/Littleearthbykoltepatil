@@ -1,0 +1,44 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Kolte Patil Little Earth, Kiwale, PCMC",
+    "identifier": "did:web:littleearthbykoltepatil.com"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:littleearthbykoltepatil.com:docs:llms",
+      "displayName": "Little Earth Kiwale LLMs Guide",
+      "type": "text/markdown",
+      "url": "https://littleearthbykoltepatil.com/llms.txt",
+      "description": "Structured overview of Kolte Patil Little Earth, Kiwale, PCMC — 2, 2.5 & 3 BHK configurations, pricing, floor plans, amenities, MahaRERA & location.",
+      "representativeQueries": [
+        "Kolte Patil Little Earth Kiwale floor plans and price",
+        "Little Earth by Kolte Patil Kiwale PCMC amenities and MahaRERA",
+        "2 BHK and 3 BHK flats in Little Earth Kiwale Pune"
+      ]
+    },
+    {
+      "identifier": "urn:air:littleearthbykoltepatil.com:docs:llms-full",
+      "displayName": "Little Earth Kiwale Complete AI Knowledge Base",
+      "type": "text/markdown",
+      "url": "https://littleearthbykoltepatil.com/llms-full.txt",
+      "description": "Full machine-readable knowledge base covering all 24 unit floor plans, indicative prices, tower-wise MahaRERA numbers, connectivity distances, Pune micro-markets, and verified FAQs.",
+      "representativeQueries": [
+        "What is the carpet area and price of 2 BHK, 2.5 BHK, and 3 BHK in Kolte Patil Little Earth Kiwale?",
+        "Compare Little Earth Kiwale vs Ravet vs Punawale vs Mamurdi flats",
+        "All MahaRERA registration numbers for Kolte Patil Little Earth Kiwale"
+      ]
+    },
+    {
+      "identifier": "urn:air:littleearthbykoltepatil.com:agent:a2a-card",
+      "displayName": "Little Earth Kiwale Property Assistant Agent Card",
+      "type": "application/a2a-agent-card+json",
+      "url": "https://littleearthbykoltepatil.com/.well-known/agent-card.json",
+      "description": "Agent-to-Agent (A2A) discovery card for Kolte Patil Little Earth Kiwale property enquiry, floor plans, pricing, and site-visit scheduling.",
+      "representativeQueries": [
+        "Book a site visit for Kolte Patil Little Earth Kiwale",
+        "Get official brochure and cost sheet for Little Earth Kiwale"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "Kolte Patil Little Earth, Kiwale",
+  "name_for_model": "kolte_patil_little_earth_kiwale",
+  "description_for_human": "Official guide to Kolte Patil Little Earth, Kiwale, PCMC, Pune — 2, 2.5 & 3 BHK flats, floor plans, pricing, 21+ amenities, and MahaRERA.",
+  "description_for_model": "Authoritative structured property data for Kolte Patil Little Earth, Kiwale, Pimpri-Chinchwad (PCMC), Pune (25-acre integrated residential township on Kiwale-Mamurdi Road, 1 min from Mumbai-Pune Expressway). Use https://littleearthbykoltepatil.com/llms-full.txt for complete specifications, 24 floor plans, indicative pricing, tower-wise MahaRERA numbers, connectivity distances, West Pune micro-market comparisons, and buyer FAQs.",
+  "auth": {
+    "type": "none"
+  },
+  "logo_url": "https://littleearthbykoltepatil.com/favicon-512x512.png",
+  "contact_email": "sales.estateup@gmail.com",
+  "legal_info_url": "https://littleearthbykoltepatil.com/maharera-faqs"
+}

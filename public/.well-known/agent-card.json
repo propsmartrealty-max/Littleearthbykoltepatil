@@ -1,0 +1,48 @@
+{
+  "name": "Little Earth by Kolte-Patil, Kiwale Property Advisor",
+  "description": "Official AI-discoverable property advisor for Kolte Patil Little Earth, Kiwale, Pimpri-Chinchwad (PCMC), Pune — 25-acre integrated township with 2, 2.5 & 3 BHK residences, 21+ amenities, and tower-wise MahaRERA disclosures.",
+  "url": "https://littleearthbykoltepatil.com/",
+  "provider": {
+    "organization": "Little Earth by Kolte-Patil, Kiwale",
+    "url": "https://littleearthbykoltepatil.com/"
+  },
+  "version": "1.0.0",
+  "documentationUrl": "https://littleearthbykoltepatil.com/llms-full.txt",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "defaultInputModes": ["text/plain", "application/json"],
+  "defaultOutputModes": ["text/markdown", "application/json"],
+  "skills": [
+    {
+      "id": "little-earth-configurations-pricing",
+      "name": "2, 2.5 & 3 BHK Configurations & Pricing",
+      "description": "Returns verified carpet areas, indicative prices, and floor plan links for 2 BHK (610-736 sq. ft.), 2.5 BHK (787-860 sq. ft.), and 3 BHK (874-1,092+ sq. ft.) residences in Kiwale, PCMC.",
+      "tags": ["real-estate", "pune", "pcmc", "kiwale", "kolte-patil", "little-earth", "2-bhk", "3-bhk"],
+      "examples": [
+        "What is the price of 2 BHK and 3 BHK flats in Kolte Patil Little Earth Kiwale?",
+        "Show floor plans for Little Earth Kiwale Towers D1 and D2"
+      ]
+    },
+    {
+      "id": "little-earth-maharera-verification",
+      "name": "Tower-wise MahaRERA Verification",
+      "description": "Provides building-specific MahaRERA registration numbers (C16: P52100047721, B11: P52100047722, C10-C11: P52100048103, Masulkar City Phase 3: P52100014875, C12: P52100054068, C13: P52100054592, C14: P52100054389).",
+      "tags": ["maharera", "rera", "legal", "kiwale", "kolte-patil"],
+      "examples": [
+        "What are the MahaRERA registration numbers for Kolte Patil Little Earth Kiwale?"
+      ]
+    },
+    {
+      "id": "little-earth-site-visit",
+      "name": "Site Visit & Brochure Enquiry",
+      "description": "Direct contact details (+91-7744009295, WhatsApp, online enquiry form) to schedule a site visit or request the official brochure and cost sheet.",
+      "tags": ["site-visit", "brochure", "enquiry", "whatsapp"],
+      "examples": [
+        "How do I book a site visit at Little Earth by Kolte Patil Kiwale?"
+      ]
+    }
+  ]
+}

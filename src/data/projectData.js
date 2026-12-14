@@ -179,6 +179,46 @@ export const FAQS = [
     q: 'Which configuration is best for IT professionals working in Hinjewadi or Wakad?',
     a: 'Many Hinjewadi and Wakad IT professionals prefer the 2.5 BHK Luxe (787–860 sq. ft. carpet) for its dedicated flex study / work-from-home room, or the 3 BHK Grand for growing families.',
   },
+  {
+    category: 'MahaRERA & Legal',
+    q: 'What is the possession status and construction update of Little Earth Kiwale?',
+    a: 'Earlier phases of Little Earth by Kolte-Patil are already completed with 800+ families residing, while ongoing MahaRERA-registered towers (C10–C16, B11, and Towers D1 & D2) have phase-specific possession timelines verifiable on maharera.maharashtra.gov.in.',
+  },
+  {
+    category: 'Configurations & Price',
+    q: 'How do 2 BHK, 2.5 BHK, and 3 BHK flats compare at Little Earth Kiwale?',
+    a: 'The 2 BHK (610–736 sq. ft.) suits young couples and first-time buyers; the 2.5 BHK (787–860 sq. ft.) adds a flexible study/WFH room; and the 3 BHK in Towers D1 & D2 (874–1,092+ sq. ft.) offers larger family living areas and dual/triple balconies.',
+  },
+  {
+    category: 'Location & Connectivity',
+    q: 'What schools, colleges, and hospitals are near Kolte Patil Little Earth, Kiwale?',
+    a: 'Symbiosis Skills & Open University is 4 minutes away, Dehu Road Railway Station is 5 minutes away, and established CBSE/ICSE schools and multi-specialty hospitals in Ravet, Punawale, and Nigdi Pradhikaran are within an 8–15 minute drive.',
+  },
+  {
+    category: 'Configurations & Price',
+    q: 'What are the maintenance charges and society formation details?',
+    a: 'Maintenance charges depend on unit carpet area and phase/society handover schedule. Request the latest official cost sheet via +91-7744009295 for exact advance maintenance and corpus fund figures.',
+  },
+  {
+    category: 'Amenities & Lifestyle',
+    q: 'Is there a sample flat available to visit at Little Earth Kiwale?',
+    a: 'Yes. Guided township walkthroughs and sample flat visits can be scheduled daily between 9:30 AM and 8:00 PM IST by calling or messaging +91-7744009295 or using the site-visit enquiry form.',
+  },
+  {
+    category: 'Location & Connectivity',
+    q: 'How does Little Earth Kiwale benefit from the Mumbai–Pune Expressway and Pune Ring Road?',
+    a: 'Located 1 minute from the Mumbai–Pune Expressway and close to NH-48 and the proposed Pune Ring Road corridor, Little Earth offers fast regional connectivity across PCMC, Hinjewadi, Talegaon, and Navi Mumbai.',
+  },
+  {
+    category: 'Configurations & Price',
+    q: 'What is the booking process and payment plan for Kolte Patil Little Earth?',
+    a: 'After selecting your tower and floor plan during a site visit, booking requires KYC documents, token/booking amount, and a MahaRERA-aligned construction-linked payment plan (CLP) with optional bank loan assistance.',
+  },
+  {
+    category: 'Amenities & Lifestyle',
+    q: 'How many clubhouses and open green spaces does Little Earth Kiwale have?',
+    a: 'Little Earth spans 25 acres with five clubhouse zones, a 72-foot private green-way boulevard, a central landscaped park, jogging and cycling tracks, and 21+ indoor and outdoor lifestyle amenities.',
+  },
 ];
 
 export const PUNE_CORRIDORS = [

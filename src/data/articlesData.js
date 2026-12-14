@@ -77,6 +77,58 @@ export const RESEARCH_ARTIFACTS = [
       { k: 'Listing & Trust', v: 'BSE & NSE Listed | NRI Lounge Support' },
     ],
   },
+  {
+    id: 'towers-d1-d2-unit-inventory',
+    tag: 'Unit & Floor Plan Artifact',
+    title: 'Towers D1 & D2 Unit Carpet Area & Budget Matrix',
+    summary:
+      'Configuration-wise breakdown of 2 BHK, 2.5 BHK, and 3 BHK unit layouts across Little Earth’s 24 floor plans.',
+    metrics: [
+      { k: '2 BHK Smart Layouts', v: '610 – 736 sq. ft. carpet | ₹65L* onwards' },
+      { k: '2.5 BHK Flex Study', v: '787 – 860 sq. ft. carpet | ₹82L* onwards' },
+      { k: '3 BHK Grand (D1 & D2)', v: '874 – 1,092+ sq. ft. carpet | ₹96L – ₹1.10 Cr+*' },
+      { k: 'Total Architectural Plans', v: '24 Unit Floor Plans + 25-Acre Masterplan' },
+    ],
+  },
+  {
+    id: 'possession-construction-tracker',
+    tag: 'Possession & Phase Artifact',
+    title: 'Phase & Tower Construction & Possession Snapshot',
+    summary:
+      'Overview of completed occupied phases (800+ families) alongside ongoing MahaRERA-registered towers.',
+    metrics: [
+      { k: 'Occupied Community', v: '800+ Families Residing in Completed Phases' },
+      { k: 'Registered Towers (C-Series)', v: 'C10, C11, C12, C13, C14, C16 & B11' },
+      { k: 'Newer Family Wings', v: 'Towers D1 & D2 (2, 2.5 & 3 BHK Layouts)' },
+      { k: 'Verification Portal', v: 'maharera.maharashtra.gov.in (Phase-Wise)' },
+    ],
+  },
+  {
+    id: 'schools-hospitals-social-infra',
+    tag: 'Social Infrastructure Artifact',
+    title: 'Schools, Universities & Healthcare Near Kiwale',
+    summary:
+      'Key educational campuses, hospitals, and daily-convenience hubs around Kiwale–Mamurdi Road, PCMC.',
+    metrics: [
+      { k: 'Universities Nearby', v: 'Symbiosis Skills & Open University (4 mins)' },
+      { k: 'Schools Belt', v: 'Ravet, Punawale & Nigdi Pradhikaran (8–15 mins)' },
+      { k: 'Healthcare Access', v: 'PCMC Multi-Specialty Hospitals in Ravet & Nigdi' },
+      { k: 'Sports & Landmarks', v: 'MCA International Cricket Stadium (7 mins)' },
+    ],
+  },
+  {
+    id: 'home-loan-emi-stamp-duty-guide',
+    tag: 'Cost & Finance Artifact',
+    title: 'Home Loan, Stamp Duty & Registration Checklist',
+    summary:
+      'Key financial components to review on your Little Earth Kiwale cost sheet before booking.',
+    metrics: [
+      { k: 'Agreement & Extras', v: 'Base Price + Floor Rise + Parking + Club' },
+      { k: 'Govt. Statutory', v: 'Maharashtra Stamp Duty, Registration & GST' },
+      { k: 'Payment Schedule', v: 'Construction-Linked Payment Plan (CLP)' },
+      { k: 'Loan Advisory', v: 'SBI, HDFC, ICICI, Axis & Nationalized Banks' },
+    ],
+  },
 ];
 
 export const ARTICLES = [
@@ -321,6 +373,138 @@ export const ARTICLES = [
       {
         heading: 'Curated Wellness, Sports & Community Spaces',
         body: 'Little Earth by Kolte-Patil is built around multi-generational living. From morning laps at the 27×9 mt swimming pool and workouts in the gymnasium to evening gatherings at the Glasshouse Café, bonfire area, and open-air amphitheatre, every amenity is integrated within walking distance.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-kiwale-possession-construction-status',
+    category: 'Possession & Construction',
+    readTime: '5 min read',
+    publishedAt: '2026-12-10',
+    title: 'Kolte Patil Little Earth, Kiwale: Possession Timeline, Construction Status & Phases',
+    excerpt:
+      'Complete breakdown of occupied phases (800+ families), ongoing MahaRERA-registered towers (C10–C16, B11), and Towers D1 & D2 at Little Earth Kiwale.',
+    keyTakeaways: [
+      '800+ families are already residing in delivered phases of the 25-acre township.',
+      'Each tower holds an independent MahaRERA registration for transparent tracking.',
+      'Verify exact tower-wise possession dates and inventory directly with the sales team on 7744009295.',
+    ],
+    sections: [
+      {
+        heading: 'Delivered Phases vs. Ongoing Towers at Little Earth Kiwale',
+        body: 'Because Little Earth spans 25 acres, development is structured across multiple phases and wings. Earlier phases are already inhabited by 800+ families with active clubhouse, pool, and landscaped park operations, while newer MahaRERA-registered towers such as C12, C13, C14, C16, B11, and Towers D1 & D2 offer ongoing inventory.',
+      },
+      {
+        heading: 'How to Verify Building-Wise MahaRERA Possession Dates',
+        body: 'Homebuyers should always match their chosen unit wing against its exact MahaRERA ID—such as P52100047721 (C16), P52100047722 (B11), P52100048103 (C10 & C11), P52100054068 (C12), P52100054592 (C13), or P52100054389 (C14)—on the official MahaRERA portal.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-kiwale-reviews-pros-cons-buyer-feedback',
+    category: 'Reviews & Analysis',
+    readTime: '5 min read',
+    publishedAt: '2026-12-11',
+    title: 'Kolte Patil Little Earth, Kiwale Review: Pros, Cons & Resident Lifestyle Feedback',
+    excerpt:
+      'An objective buyer evaluation of Kolte Patil Little Earth in Kiwale, PCMC—covering township scale, Expressway connectivity, carpet areas, and key considerations.',
+    keyTakeaways: [
+      'Pros: 25-acre scale, 800+ residing families, 1-min Expressway access, and Kolte-Patil brand trust.',
+      'Considerations: Expressway-side location suits PCMC, Talegaon, Wakad & Hinjewadi commuters better than East Pune.',
+      'Sample flat and township walkthroughs help buyers assess natural light and tower views firsthand.',
+    ],
+    sections: [
+      {
+        heading: 'What Homebuyers Appreciate Most at Little Earth Kiwale',
+        body: 'Buyers consistently highlight the rarity of a 25-acre gated community with 800+ families already living on-site, mature landscaping, a 27×9 mt swimming pool, sports courts, and 1-minute Mumbai–Pune Expressway access.',
+      },
+      {
+        heading: 'Who Should Shortlist Little Earth by Kolte-Patil',
+        body: 'Families working across Hinjewadi IT Park, Wakad, PCMC industrial belts, or commuting frequently between Pune and Mumbai find Little Earth particularly practical compared to congested standalone buildings.',
+      },
+    ],
+  },
+  {
+    slug: '2-bhk-flats-in-little-earth-kiwale-floor-plan-price-guide',
+    category: '2 BHK Buyer Guide',
+    readTime: '4 min read',
+    publishedAt: '2026-12-12',
+    title: '2 BHK Flats in Kolte Patil Little Earth, Kiwale: Carpet Area, Floor Plan & Price',
+    excerpt:
+      'Detailed guide to 2 BHK apartments in Little Earth Kiwale (610–736 sq. ft. carpet, ₹65 Lakhs* onwards)—ideal for young families and first-time PCMC homebuyers.',
+    keyTakeaways: [
+      'Carpet area options ranging from approx. 610 to 736 sq. ft. across multiple layouts.',
+      'Indicative pricing starting ₹65 Lakhs* onwards with bank loan tie-ups.',
+      'Full access to 25-acre township amenities, clubhouses, pool, and security.',
+    ],
+    sections: [
+      {
+        heading: 'Smart 2 BHK Layouts Designed for Zero-Waste Living',
+        body: 'The 2 BHK residences at Little Earth Kiwale optimize living-dining flow, kitchen utility space, cross-ventilation, and private balconies while keeping entry budgets accessible for PCMC and West Pune buyers.',
+      },
+      {
+        heading: '2 BHK Affordability with Full Township Lifestyle',
+        body: 'Unlike compact standalone projects that lack open spaces, 2 BHK homeowners at Little Earth enjoy full access to 21+ lifestyle amenities, the 72-ft green boulevard, and a thriving 800+ family community.',
+      },
+    ],
+  },
+  {
+    slug: '3-bhk-flats-in-little-earth-kiwale-towers-d1-d2-guide',
+    category: '3 BHK Buyer Guide',
+    readTime: '4 min read',
+    publishedAt: '2026-12-12',
+    title: '3 BHK Flats in Little Earth, Kiwale: Towers D1 & D2 Floor Plans & Pricing',
+    excerpt:
+      'Explore spacious 3 BHK residences in Towers D1 & D2 at Kolte Patil Little Earth, Kiwale (874–1,092+ sq. ft. carpet, ₹96 Lakhs–₹1.10 Cr+*) for upgrading families.',
+    keyTakeaways: [
+      'Generous 3 BHK carpet areas from 874 to 1,092+ sq. ft. in Towers D1 & D2.',
+      'Designed for multi-generational families seeking privacy, balconies & township greens.',
+      '1-minute Expressway access and ~20 minutes to Hinjewadi IT Park.',
+    ],
+    sections: [
+      {
+        heading: 'Why Upgrading Families Choose 3 BHK Homes in Kiwale',
+        body: 'Growing families in PCMC, Ravet, and Wakad increasingly upgrade to 3 BHK residences inside integrated townships for dedicated children’s bedrooms, senior-friendly walkways, and reliable security.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-kiwale-investment-rental-yield-outlook',
+    category: 'Investment Research',
+    readTime: '5 min read',
+    publishedAt: '2026-12-13',
+    title: 'Kiwale Real Estate Investment Guide: Mumbai–Pune Expressway & Little Earth Demand',
+    excerpt:
+      'Why Kiwale–Mamurdi in PCMC attracts long-term homeowners and investors—driven by Expressway access, Pune Ring Road proximity, and Kolte-Patil township scale.',
+    keyTakeaways: [
+      'Strategic gateway connecting Mumbai–Pune Expressway, NH-48, and proposed Pune Ring Road.',
+      'Steady tenant demand from Hinjewadi IT Park, PCMC manufacturing, and Symbiosis campus.',
+      'Large 25-acre Kolte-Patil townships historically sustain stronger resale liquidity.',
+    ],
+    sections: [
+      {
+        heading: 'Infrastructure Drivers Shaping Kiwale & West Pune',
+        body: 'Kiwale sits at the intersection of the Mumbai–Pune Expressway and the PCMC growth corridor. Proximity to Hinjewadi IT Park, Talawade IT Park, Dehu Road Railway Station, and upcoming Ring Road connectivity continues to support residential demand.',
+      },
+    ],
+  },
+  {
+    slug: 'schools-hospitals-near-kolte-patil-little-earth-kiwale-pcmc',
+    category: 'Neighbourhood Guide',
+    readTime: '4 min read',
+    publishedAt: '2026-12-14',
+    title: 'Schools, Colleges & Hospitals Near Kolte Patil Little Earth, Kiwale, PCMC',
+    excerpt:
+      'A practical family checklist of universities, schools, healthcare centres, and daily retail near Little Earth by Kolte-Patil on Kiwale–Mamurdi Road.',
+    keyTakeaways: [
+      'Symbiosis Skills & Open University is just 4 minutes from the township gate.',
+      'Established CBSE/ICSE schools and colleges across Ravet, Punawale, and Nigdi Pradhikaran.',
+      'Multi-specialty hospitals and retail supermarkets within a 5–15 minute drive.',
+    ],
+    sections: [
+      {
+        heading: 'Education, Healthcare & Everyday Convenience in Kiwale–PCMC',
+        body: 'Families relocating to Little Earth Kiwale benefit from quick access to Symbiosis Skills & Open University (4 mins), MCA Stadium (7 mins), Dehu Road Railway Station (5 mins), and established schools and hospitals across Ravet, Punawale, and Nigdi.',
       },
     ],
   },

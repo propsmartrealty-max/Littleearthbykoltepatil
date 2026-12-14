@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T17:51:01.804Z",
+  "generatedAt": "2026-12-14T15:08:29.762Z",
   "canonicalDomain": "https://littleearthbykoltepatil.com",
   "napCitation": {
     "name": "Little Earth by Kolte-Patil, Kiwale, Pimpri-Chinchwad",
@@ -148,6 +148,36 @@
       "anchor": "Little Earth Kiwale vs Ravet vs Punawale review",
       "targetUrl": "https://littleearthbykoltepatil.com/articles",
       "intent": "Informational / Long-Tail"
+    },
+    {
+      "anchor": "Kolte Patil Little Earth Kiwale possession date & construction status",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-possession-construction-status",
+      "intent": "Evaluation / Due Diligence"
+    },
+    {
+      "anchor": "Kolte Patil Little Earth Kiwale reviews",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-reviews-pros-cons-buyer-feedback",
+      "intent": "Consideration / Comparison"
+    },
+    {
+      "anchor": "2 BHK flats in Kolte Patil Little Earth Kiwale price & floor plan",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/2-bhk-flats-in-little-earth-kiwale-floor-plan-price-guide",
+      "intent": "Commercial / Configuration"
+    },
+    {
+      "anchor": "3 BHK flats in Little Earth Kiwale Towers D1 D2",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/3-bhk-flats-in-little-earth-kiwale-towers-d1-d2-guide",
+      "intent": "Commercial / Configuration"
+    },
+    {
+      "anchor": "Kolte Patil Little Earth Kiwale investment & rental demand",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-investment-rental-yield-outlook",
+      "intent": "Investor Research"
+    },
+    {
+      "anchor": "Schools and hospitals near Kolte Patil Little Earth Kiwale",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/schools-hospitals-near-kolte-patil-little-earth-kiwale-pcmc",
+      "intent": "Local Neighbourhood"
     }
   ]
 }

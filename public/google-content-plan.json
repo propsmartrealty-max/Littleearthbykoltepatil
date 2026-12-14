@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-13T17:51:01+00:00",
+  "generatedAt": "2026-12-14T15:08:29+00:00",
   "domain": "https://littleearthbykoltepatil.com",
-  "totalRoutes": 42,
+  "totalRoutes": 48,
   "totalImages": 47,
   "clusters": [
     {
@@ -102,7 +102,67 @@
       "path": "/articles",
       "sectionId": "articles",
       "schemaType": "BlogPosting + BreadcrumbList",
-      "summary": "6 in-depth buyer guides and 3 structured research artifacts."
+      "summary": "16 in-depth buyer guides and 10 structured research artifacts."
+    },
+    {
+      "cluster": "Possession & Construction Status",
+      "intent": "Evaluation / Due Diligence",
+      "primaryKeyword": "Kolte Patil Little Earth Kiwale possession date & construction status",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-possession-construction-status",
+      "path": "/articles/kolte-patil-little-earth-kiwale-possession-construction-status",
+      "sectionId": "articles",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "Occupied phases (800+ families), MahaRERA C-series towers & Towers D1/D2 status."
+    },
+    {
+      "cluster": "Reviews, Pros & Cons",
+      "intent": "Consideration / Comparison",
+      "primaryKeyword": "Kolte Patil Little Earth Kiwale reviews",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-reviews-pros-cons-buyer-feedback",
+      "path": "/articles/kolte-patil-little-earth-kiwale-reviews-pros-cons-buyer-feedback",
+      "sectionId": "articles",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "Objective buyer analysis covering scale, Expressway access, and resident feedback."
+    },
+    {
+      "cluster": "2 BHK Deep-Dive Guide",
+      "intent": "Commercial / Configuration",
+      "primaryKeyword": "2 BHK flats in Kolte Patil Little Earth Kiwale price & floor plan",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/2-bhk-flats-in-little-earth-kiwale-floor-plan-price-guide",
+      "path": "/articles/2-bhk-flats-in-little-earth-kiwale-floor-plan-price-guide",
+      "sectionId": "articles",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "610–736 sq. ft. carpet layouts, zero-waste design & ₹65L*+ indicative budget."
+    },
+    {
+      "cluster": "3 BHK Towers D1 & D2 Guide",
+      "intent": "Commercial / Configuration",
+      "primaryKeyword": "3 BHK flats in Little Earth Kiwale Towers D1 D2",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/3-bhk-flats-in-little-earth-kiwale-towers-d1-d2-guide",
+      "path": "/articles/3-bhk-flats-in-little-earth-kiwale-towers-d1-d2-guide",
+      "sectionId": "articles",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "874–1,092+ sq. ft. family residences in Towers D1 & D2 (₹96L–₹1.10 Cr+*)."
+    },
+    {
+      "cluster": "Kiwale Investment & Ring Road",
+      "intent": "Investor Research",
+      "primaryKeyword": "Kolte Patil Little Earth Kiwale investment & rental demand",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-investment-rental-yield-outlook",
+      "path": "/articles/kolte-patil-little-earth-kiwale-investment-rental-yield-outlook",
+      "sectionId": "articles",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "Mumbai-Pune Expressway, NH-48, Hinjewadi IT corridor & Ring Road drivers."
+    },
+    {
+      "cluster": "Schools, Hospitals & Social Infra",
+      "intent": "Local Neighbourhood",
+      "primaryKeyword": "Schools and hospitals near Kolte Patil Little Earth Kiwale",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/schools-hospitals-near-kolte-patil-little-earth-kiwale-pcmc",
+      "path": "/articles/schools-hospitals-near-kolte-patil-little-earth-kiwale-pcmc",
+      "sectionId": "articles",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "Symbiosis Skills University, Ravet/Punawale schools, PCMC healthcare & retail."
     }
   ]
 }

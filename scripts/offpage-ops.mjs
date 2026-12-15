@@ -74,9 +74,13 @@ const offpagePlan = {
   },
   syndicationEndpoints: {
     rssFeed: `${base}/rss.xml`,
+    atomFeed: `${base}/atom.xml`,
+    jsonFeed: `${base}/feed.json`,
     sitemapIndex: `${base}/sitemap-index.xml`,
     aiCatalog: `${base}/.well-known/ai-catalog.json`,
+    ardManifest: `${base}/.well-known/ard.json`,
     llmsTxt: `${base}/llms.txt`,
+    llmsFullTxt: `${base}/llms-full.txt`,
   },
   gbpWeeklyPostTemplates: [
     {
@@ -112,16 +116,82 @@ const offpagePlan = {
   })),
 };
 
+// 3. Programmatically generate Atom 1.0 & JSON Feed 1.1 synced with RSS 2.0
+const atomXml = `<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Kolte Patil Little Earth, Kiwale, Pimpri-Chinchwad — Guides &amp; Vlogs</title>
+  <id>${base}/</id>
+  <link href="${base}/" rel="alternate" type="text/html" />
+  <link href="${base}/atom.xml" rel="self" type="application/atom+xml" />
+  <updated>${nowIso}</updated>
+  <author>
+    <name>Little Earth by Kolte-Patil, Kiwale</name>
+    <uri>${base}/</uri>
+  </author>
+${rssItems
+  .map(
+    (item) => `  <entry>
+    <title>${esc(item.title)}</title>
+    <id>${esc(item.guid)}</id>
+    <link href="${esc(item.link)}" rel="alternate" type="text/html" />
+    <updated>${new Date(item.pubDate).toISOString()}</updated>
+    <category term="${esc(item.category)}" />
+    <summary>${esc(item.description)}</summary>
+  </entry>`
+  )
+  .join('\n')}
+</feed>
+`;
+
+const jsonFeed = JSON.stringify(
+  {
+    version: 'https://jsonfeed.org/version/1.1',
+    title: 'Kolte Patil Little Earth, Kiwale, Pimpri-Chinchwad — Guides & Vlogs',
+    home_page_url: `${base}/`,
+    feed_url: `${base}/feed.json`,
+    description:
+      'Official guides, research artifacts, and video walkthroughs for Little Earth by Kolte-Patil, Kiwale, PCMC, Pune.',
+    language: 'en-IN',
+    icon: `${base}/favicon-512x512.png`,
+    favicon: `${base}/favicon-48x48.png`,
+    authors: [{ name: 'Little Earth by Kolte-Patil, Kiwale', url: `${base}/` }],
+    items: [
+      ...ARTICLES.map((a) => ({
+        id: `${base}/articles/${a.slug}`,
+        url: `${base}/articles/${a.slug}`,
+        title: a.title,
+        summary: a.excerpt,
+        content_text: `${a.excerpt}\n\nKey Takeaways:\n${a.keyTakeaways.map((k) => `- ${k}`).join('\n')}\n\n${a.sections.map((s) => `${s.heading}: ${s.body}`).join('\n\n')}`,
+        date_published: new Date(a.publishedAt).toISOString(),
+        tags: [a.category, 'Kolte Patil Little Earth', 'Kiwale', 'PCMC', 'Pune Real Estate'],
+      })),
+      ...VLOGS.map((v) => ({
+        id: `${base}/vlogs#${v.id}`,
+        url: `${base}${v.targetPath}`,
+        title: v.title,
+        summary: v.description,
+        content_text: v.description,
+        date_published: nowIso,
+        tags: [v.category, 'Little Earth Kiwale Walkthrough'],
+      })),
+    ],
+  },
+  null,
+  2
+);
+
 const offpageJson = JSON.stringify(offpagePlan, null, 2);
 
 for (const dir of ['dist', 'public', '.']) {
   const resolved = path.resolve(dir);
   if (fs.existsSync(resolved)) {
     fs.writeFileSync(path.join(resolved, 'rss.xml'), rssXml);
+    fs.writeFileSync(path.join(resolved, 'atom.xml'), atomXml);
+    fs.writeFileSync(path.join(resolved, 'feed.json'), jsonFeed);
     fs.writeFileSync(path.join(resolved, 'offpage-optimization-plan.json'), offpageJson);
   }
 }
 
 console.log(
-  `Generated rss.xml (${rssItems.length} items) and offpage-optimization-plan.json (${offpagePlan.anchorTextClusterMap.length} anchor clusters).`
+  `Generated rss.xml, atom.xml, feed.json (${rssItems.length} items) and offpage-optimization-plan.json (${offpagePlan.anchorTextClusterMap.length} anchor clusters).`
 );

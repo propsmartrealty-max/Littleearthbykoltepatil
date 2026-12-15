@@ -6,15 +6,21 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=(self)
   Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
   Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://formsubmit.co; frame-src 'self' https://maps.google.com https://www.google.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https://formsubmit.co; upgrade-insecure-requests
+  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 
 /
   X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
-  Link: <https://littleearthbykoltepatil.com/sitemap-index.xml>; rel="sitemap"; type="application/xml", <https://littleearthbykoltepatil.com/.well-known/ai-catalog.json>; rel="ai-catalog"; type="application/json", <https://littleearthbykoltepatil.com/.well-known/ard.json>; rel="ard"; type="application/json", <https://littleearthbykoltepatil.com/llms.txt>; rel="alternate"; type="text/markdown"
+  Link: <https://littleearthbykoltepatil.com/sitemap-index.xml>; rel="sitemap"; type="application/xml", <https://littleearthbykoltepatil.com/rss.xml>; rel="alternate"; type="application/rss+xml", <https://littleearthbykoltepatil.com/atom.xml>; rel="alternate"; type="application/atom+xml", <https://littleearthbykoltepatil.com/feed.json>; rel="alternate"; type="application/feed+json", <https://littleearthbykoltepatil.com/.well-known/ai-catalog.json>; rel="ai-catalog"; type="application/json", <https://littleearthbykoltepatil.com/.well-known/ard.json>; rel="ard"; type="application/json", <https://littleearthbykoltepatil.com/llms.txt>; rel="alternate"; type="text/markdown"
   Cache-Control: public, max-age=0, must-revalidate
 
 /index.html
   X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
-  Link: <https://littleearthbykoltepatil.com/sitemap-index.xml>; rel="sitemap"; type="application/xml", <https://littleearthbykoltepatil.com/.well-known/ai-catalog.json>; rel="ai-catalog"; type="application/json", <https://littleearthbykoltepatil.com/.well-known/ard.json>; rel="ard"; type="application/json", <https://littleearthbykoltepatil.com/llms.txt>; rel="alternate"; type="text/markdown"
+  Link: <https://littleearthbykoltepatil.com/sitemap-index.xml>; rel="sitemap"; type="application/xml", <https://littleearthbykoltepatil.com/rss.xml>; rel="alternate"; type="application/rss+xml", <https://littleearthbykoltepatil.com/atom.xml>; rel="alternate"; type="application/atom+xml", <https://littleearthbykoltepatil.com/feed.json>; rel="alternate"; type="application/feed+json", <https://littleearthbykoltepatil.com/.well-known/ai-catalog.json>; rel="ai-catalog"; type="application/json", <https://littleearthbykoltepatil.com/.well-known/ard.json>; rel="ard"; type="application/json", <https://littleearthbykoltepatil.com/llms.txt>; rel="alternate"; type="text/markdown"
+  Cache-Control: public, max-age=0, must-revalidate
+
+/articles/*
+  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+  Link: <https://littleearthbykoltepatil.com/rss.xml>; rel="alternate"; type="application/rss+xml", <https://littleearthbykoltepatil.com/feed.json>; rel="alternate"; type="application/feed+json", <https://littleearthbykoltepatil.com/llms.txt>; rel="alternate"; type="text/markdown"
   Cache-Control: public, max-age=0, must-revalidate
 
 /assets/*
@@ -75,6 +81,16 @@
 /rss.xml
   Cache-Control: public, max-age=1800, must-revalidate
   Content-Type: application/rss+xml; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/atom.xml
+  Cache-Control: public, max-age=1800, must-revalidate
+  Content-Type: application/atom+xml; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/feed.json
+  Cache-Control: public, max-age=1800, must-revalidate
+  Content-Type: application/feed+json; charset=utf-8
   Access-Control-Allow-Origin: *
 
 /offpage-optimization-plan.json

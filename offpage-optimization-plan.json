@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T15:08:29.762Z",
+  "generatedAt": "2026-12-15T07:41:33.744Z",
   "canonicalDomain": "https://littleearthbykoltepatil.com",
   "napCitation": {
     "name": "Little Earth by Kolte-Patil, Kiwale, Pimpri-Chinchwad",
@@ -10,9 +10,13 @@
   },
   "syndicationEndpoints": {
     "rssFeed": "https://littleearthbykoltepatil.com/rss.xml",
+    "atomFeed": "https://littleearthbykoltepatil.com/atom.xml",
+    "jsonFeed": "https://littleearthbykoltepatil.com/feed.json",
     "sitemapIndex": "https://littleearthbykoltepatil.com/sitemap-index.xml",
     "aiCatalog": "https://littleearthbykoltepatil.com/.well-known/ai-catalog.json",
-    "llmsTxt": "https://littleearthbykoltepatil.com/llms.txt"
+    "ardManifest": "https://littleearthbykoltepatil.com/.well-known/ard.json",
+    "llmsTxt": "https://littleearthbykoltepatil.com/llms.txt",
+    "llmsFullTxt": "https://littleearthbykoltepatil.com/llms-full.txt"
   },
   "gbpWeeklyPostTemplates": [
     {

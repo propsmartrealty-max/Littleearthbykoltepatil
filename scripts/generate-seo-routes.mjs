@@ -1,7 +1,8 @@
 import fs from 'fs';
 import path from 'path';
-import { ARTICLES } from '../src/data/articlesData.js';
+import { ARTICLES, RESEARCH_ARTIFACTS } from '../src/data/articlesData.js';
 import { GOOGLE_CONTENT_PLAN } from '../src/data/contentPlan.js';
+import { FAQS } from '../src/data/faqsData.js';
 import { VLOGS } from '../src/data/vlogsData.js';
 
 const distDir = path.resolve('dist');
@@ -289,30 +290,79 @@ const escHtml = (s) =>
     .replace(/"/g, '&quot;');
 
 const renderSemanticBody = (route) => {
+  const navHtml = `<nav aria-label="Explore Little Earth Kiwale">
+    <a href="/">Home</a> |
+    <a href="/kolte-patil-little-earth-2-bhk">2 BHK</a> |
+    <a href="/kolte-patil-little-earth-2-5-bhk">2.5 BHK</a> |
+    <a href="/kolte-patil-little-earth-3-bhk">3 BHK</a> |
+    <a href="/little-earth-kiwale-price-list">Price List</a> |
+    <a href="/floor-plans">Floor Plans</a> |
+    <a href="/amenities">Amenities</a> |
+    <a href="/flats-in-kiwale-pcmc">Kiwale PCMC</a> |
+    <a href="/articles">Guides</a> |
+    <a href="/maharera-faqs">MahaRERA &amp; FAQs</a> |
+    <a href="/llms.txt">LLMs Guide</a>
+  </nav>`;
+
   if (route.article) {
     const a = route.article;
     return `<main style="max-width:960px;margin:0 auto;padding:2rem;font-family:sans-serif;color:#142820;">
-      <h1>${escHtml(a.title)}</h1>
-      <p>${escHtml(a.excerpt)}</p>
-      <h2>Key Takeaways</h2>
-      <ul>${a.keyTakeaways.map((k) => `<li>${escHtml(k)}</li>`).join('')}</ul>
-      ${a.sections.map((s) => `<section><h2>${escHtml(s.heading)}</h2><p>${escHtml(s.body)}</p></section>`).join('')}
-      <nav aria-label="Explore Little Earth Kiwale"><a href="/">Home</a> | <a href="/kolte-patil-little-earth-2-bhk">2 BHK</a> | <a href="/kolte-patil-little-earth-3-bhk">3 BHK</a> | <a href="/little-earth-kiwale-price-list">Price List</a> | <a href="/floor-plans">Floor Plans</a> | <a href="/location">Location</a> | <a href="/maharera-faqs">MahaRERA &amp; FAQs</a></nav>
+      <article>
+        <header>
+          <p>${escHtml(a.category)} • ${escHtml(a.readTime)} • Published ${escHtml(a.publishedAt)}</p>
+          <h1>${escHtml(a.title)}</h1>
+          <p>${escHtml(a.excerpt)}</p>
+        </header>
+        <section>
+          <h2>Key Takeaways</h2>
+          <ul>${a.keyTakeaways.map((k) => `<li>${escHtml(k)}</li>`).join('')}</ul>
+        </section>
+        ${a.sections.map((s) => `<section><h2>${escHtml(s.heading)}</h2><p>${escHtml(s.body)}</p></section>`).join('')}
+      </article>
+      <footer>${navHtml}</footer>
     </main>`;
   }
+
   const h1 = route.title.split('|')[0].trim();
+  const extraSections = [];
+
+  if (route.slug === '' || route.slug === 'maharera-faqs') {
+    extraSections.push(`<section>
+      <h2>Frequently Asked Questions — Kolte Patil Little Earth, Kiwale</h2>
+      <dl>${FAQS.map((f) => `<dt><strong>${escHtml(f.q)}</strong></dt><dd>${escHtml(f.a)}</dd>`).join('')}</dl>
+    </section>`);
+  }
+
+  if (route.slug === '' || route.slug === 'articles' || route.slug === 'content-plan') {
+    extraSections.push(`<section>
+      <h2>Editorial Guides &amp; Research Artifacts</h2>
+      <ul>${ARTICLES.map((a) => `<li><a href="/articles/${escHtml(a.slug)}">${escHtml(a.title)}</a> — ${escHtml(a.excerpt)}</li>`).join('')}</ul>
+      <h3>Research Artifacts</h3>
+      <ul>${RESEARCH_ARTIFACTS.map((r) => `<li><strong>${escHtml(r.title)}</strong>: ${escHtml(r.summary)}</li>`).join('')}</ul>
+    </section>`);
+  }
+
   return `<main style="max-width:960px;margin:0 auto;padding:2rem;font-family:sans-serif;color:#142820;">
-    <h1>${escHtml(h1)}</h1>
-    <p>${escHtml(route.description)}</p>
-    <h2>Kolte Patil Little Earth, Kiwale, Pimpri-Chinchwad (PCMC), Pune</h2>
-    <p>25-acre integrated residential township on Kiwale-Mamurdi Road, PCMC, Pune with 800+ families residing, 2, 2.5 &amp; 3 BHK residences, 21+ lifestyle amenities, and 1-minute access to the Mumbai-Pune Expressway.</p>
-    <ul>
-      <li>2 BHK Smart: 610–736 sq. ft. carpet (₹65 Lakhs* onwards)</li>
-      <li>2.5 BHK Luxe: 787–860 sq. ft. carpet (₹82 Lakhs* onwards)</li>
-      <li>3 BHK Grand: 874–1,092+ sq. ft. carpet (₹96 Lakhs – ₹1.10 Cr+*)</li>
-      <li>MahaRERA: C16 (P52100047721), B11 (P52100047722), Masulkar City Phase 3 (P52100014875), C10 &amp; C11 (P52100048103), C12 (P52100054068), C13 (P52100054592), C14 (P52100054389)</li>
-    </ul>
-    <nav aria-label="Explore Little Earth Kiwale"><a href="/">Home</a> | <a href="/kolte-patil-little-earth-2-bhk">2 BHK</a> | <a href="/kolte-patil-little-earth-2-5-bhk">2.5 BHK</a> | <a href="/kolte-patil-little-earth-3-bhk">3 BHK</a> | <a href="/little-earth-kiwale-price-list">Price List</a> | <a href="/floor-plans">Floor Plans</a> | <a href="/flats-in-kiwale-pcmc">Kiwale PCMC</a> | <a href="/articles">Guides</a> | <a href="/maharera-faqs">MahaRERA &amp; FAQs</a></nav>
+    <header>
+      <h1>${escHtml(h1)}</h1>
+      <p>${escHtml(route.description)}</p>
+    </header>
+    <section>
+      <h2>Kolte Patil Little Earth, Kiwale, Pimpri-Chinchwad (PCMC), Pune</h2>
+      <p>25-acre integrated residential township on Kiwale-Mamurdi Road, PCMC, Pune with 800+ families residing, 2, 2.5 &amp; 3 BHK residences, 21+ lifestyle amenities, and 1-minute access to the Mumbai-Pune Expressway. Site Visit &amp; Enquiries: <a href="tel:+917744009295">+91-7744009295</a>.</p>
+      <table>
+        <caption>Little Earth Kiwale Configurations &amp; Indicative Pricing</caption>
+        <thead><tr><th>Configuration</th><th>Carpet Area</th><th>Indicative Price</th></tr></thead>
+        <tbody>
+          <tr><td>2 BHK Smart</td><td>610–736 sq. ft.</td><td>₹65 Lakhs* onwards</td></tr>
+          <tr><td>2.5 BHK Luxe</td><td>787–860 sq. ft.</td><td>₹82 Lakhs* onwards</td></tr>
+          <tr><td>3 BHK Grand (D1 &amp; D2)</td><td>874–1,092+ sq. ft.</td><td>₹96 Lakhs – ₹1.10 Cr+*</td></tr>
+        </tbody>
+      </table>
+      <p>MahaRERA Registrations: C16 (P52100047721), B11 (P52100047722), Masulkar City Phase 3 (P52100014875), C10 &amp; C11 (P52100048103), C12 (P52100054068), C13 (P52100054592), C14 (P52100054389).</p>
+    </section>
+    ${extraSections.join('\n')}
+    <footer>${navHtml}</footer>
   </main>`;
 };
 

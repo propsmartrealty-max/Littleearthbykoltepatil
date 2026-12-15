@@ -360,14 +360,15 @@ export default function App() {
             aria-label="Little Earth by Kolte-Patil"
           >
             <div className="logo-pill">
-              <img src={ASSETS.logos.koltePatil} alt="Kolte-Patil" width="30" height="30" />
+              <img src={ASSETS.logos.koltePatil} alt="Kolte-Patil Developers Pune Logo — Little Earth, Kiwale, PCMC" width="30" height="30" decoding="async" />
             </div>
             <img
               src={ASSETS.logos.littleEarth}
-              alt="Little Earth by Kolte-Patil"
+              alt="Little Earth by Kolte-Patil, Kiwale, PCMC Official Township Logo"
               className="le-logo-img"
               width="63"
               height="36"
+              decoding="async"
             />
           </a>
 
@@ -531,7 +532,7 @@ export default function App() {
             <div className="photo-frame">
               <img
                 src={elevationPhoto.src}
-                alt={elevationPhoto.caption}
+                alt={`Kolte Patil Little Earth, Kiwale, PCMC — ${elevationPhoto.title}: ${elevationPhoto.caption}`}
                 width="640"
                 height="440"
                 decoding="async"
@@ -604,7 +605,7 @@ export default function App() {
                   <div className="amenity-icon-wrap">
                     <img
                       src={item.icon}
-                      alt={item.label}
+                      alt={`${item.label} amenity at Kolte Patil Little Earth, Kiwale, PCMC`}
                       width="44"
                       height="44"
                       loading="lazy"
@@ -658,7 +659,7 @@ export default function App() {
                 >
                   <img
                     src={g.src}
-                    alt={g.caption}
+                    alt={`Kolte Patil Little Earth, Kiwale ${g.category} (${g.title}) — ${g.caption}`}
                     width="400"
                     height="300"
                     loading="lazy"
@@ -695,7 +696,7 @@ export default function App() {
               <div className="masterplan-card" style={{ marginTop: '2rem' }}>
                 <img
                   src={ASSETS.masterplan.src}
-                  alt={ASSETS.masterplan.caption}
+                  alt={`Kolte Patil Little Earth, Kiwale, PCMC Masterplan Layout — ${ASSETS.masterplan.caption}`}
                   className="masterplan-img"
                   width="800"
                   height="533"
@@ -747,7 +748,7 @@ export default function App() {
                 >
                   <img
                     src={fp.src}
-                    alt={fp.caption}
+                    alt={`Kolte Patil Little Earth, Kiwale ${fp.title} Floor Plan — ${fp.caption}`}
                     width="400"
                     height="300"
                     loading="lazy"
@@ -1168,7 +1169,7 @@ export default function App() {
                   <div style={{ position: 'relative', width: '100%', aspectRatio: '16 / 9', overflow: 'hidden' }}>
                     <img
                       src={vlog.thumbnail}
-                      alt={vlog.title}
+                      alt={`${vlog.title} — Kolte Patil Little Earth, Kiwale, PCMC`}
                       width="480"
                       height="270"
                       loading="lazy"
@@ -1497,14 +1498,16 @@ export default function App() {
             <div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.85rem', marginBottom: '1rem' }}>
                 <div className="logo-pill">
-                  <img src={ASSETS.logos.koltePatil} alt="Kolte-Patil" width="30" height="30" />
+                  <img src={ASSETS.logos.koltePatil} alt="Kolte-Patil Developers Pune Logo — Little Earth, Kiwale, PCMC" width="30" height="30" loading="lazy" decoding="async" />
                 </div>
                 <img
                   src={ASSETS.logos.littleEarth}
-                  alt="Little Earth"
+                  alt="Little Earth by Kolte-Patil, Kiwale, PCMC Official Township Logo"
                   className="le-logo-img"
                   width="63"
                   height="36"
+                  loading="lazy"
+                  decoding="async"
                 />
               </div>
               <p style={{ fontSize: '0.88rem', maxWidth: '380px' }}>
@@ -1774,8 +1777,11 @@ export default function App() {
 
             <img
               src={lightbox.items[lightbox.index].src}
-              alt={lightbox.items[lightbox.index].caption}
+              alt={`Kolte Patil Little Earth, Kiwale — ${lightbox.items[lightbox.index].title || ''} ${lightbox.items[lightbox.index].caption || ''}`.trim()}
               className="lightbox-img"
+              width="1200"
+              height="800"
+              decoding="async"
             />
 
             <div style={{ display: 'flex', alignItems: 'center', gap: '1.25rem', color: '#FFFFFF' }}>

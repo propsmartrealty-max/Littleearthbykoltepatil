@@ -23,14 +23,18 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Build production & 56-URL SSR SEO artifacts
+      - name: Build production & 69-URL SSR SEO artifacts
         run: npm run build
 
       - name: Refresh Gemini AI Search Briefs (when GEMINI_API_KEY secret is set)
-        if: ${{ secrets.GEMINI_API_KEY != '' }}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: npm run seo:gemini
+        run: |
+          if [ -n "$GEMINI_API_KEY" ]; then
+            npm run seo:gemini
+          else
+            echo "GEMINI_API_KEY secret not set; skipping Gemini refresh."
+          fi
 
       - name: Propagate Sitemaps & URLs to GSC, Google Indexing API & IndexNow
         env:
@@ -44,13 +48,18 @@ jobs:
             npm run seo:ops
           fi
 
-      - name: Purge Cloudflare Edge Cache (when CF_API_TOKEN & CF_ZONE_ID are set)
-        if: ${{ secrets.CF_API_TOKEN != '' && secrets.CF_ZONE_ID != '' }}
+      - name: Purge Cloudflare Edge Cache (when CF_API_KEY & CF_EMAIL are set)
         env:
-          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_API_KEY: ${{ secrets.CF_API_KEY }}
+          CF_EMAIL: ${{ secrets.CF_EMAIL }}
           CF_ZONE_ID: ${{ secrets.CF_ZONE_ID }}
         run: |
-          curl -fsS -X POST "https://api.cloudflare.com/client/v4/zones/${CF_ZONE_ID}/purge_cache" \
-            -H "Authorization: Bearer ${CF_API_TOKEN}" \
-            -H "Content-Type: application/json" \
-            --data '{"purge_everything":true}'
+          if [ -n "$CF_API_KEY" ] && [ -n "$CF_EMAIL" ] && [ -n "$CF_ZONE_ID" ]; then
+            curl -fsS -X POST "https://api.cloudflare.com/client/v4/zones/${CF_ZONE_ID}/purge_cache" \
+              -H "X-Auth-Email: ${CF_EMAIL}" \
+              -H "X-Auth-Key: ${CF_API_KEY}" \
+              -H "Content-Type: application/json" \
+              --data '{"purge_everything":true}'
+          else
+            echo "Cloudflare cache purge secrets not set; skipping."
+          fi

@@ -64,7 +64,7 @@ if (saPath && fs.existsSync(saPath)) {
   for (const sm of [`${base}/sitemap-index.xml`, `${base}/sitemap.xml`, `${base}/image-sitemap.xml`]) {
     const r = await fetch(
       `https://www.googleapis.com/webmasters/v3/sites/${encodeURIComponent(
-        'sc-domain:littleearthbykoltepatil.com'
+        `${base}/`
       )}/sitemaps/${encodeURIComponent(sm)}`,
       { method: 'PUT', headers: { Authorization: `Bearer ${token}` } }
     );

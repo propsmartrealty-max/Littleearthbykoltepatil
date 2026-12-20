@@ -385,6 +385,94 @@ const ROUTES = [
     description:
       'Measured drive times from Kolte Patil Little Earth, Kiwale: 1 min Mumbai-Pune Expressway, 4 mins Symbiosis, 7 mins MCA Stadium, ~20 mins Hinjewadi.',
   },
+  {
+    slug: 'kolte-patil-little-earth-kiwale',
+    priority: '0.98',
+    changefreq: 'daily',
+    title: 'Kolte Patil Little Earth, Kiwale | 2, 2.5 & 3 BHK Flats PCMC',
+    description:
+      'Official showcase for Kolte Patil Little Earth, Kiwale, PCMC — 25-acre township, 800+ families, 2, 2.5 & 3 BHK homes, 21+ amenities & MahaRERA. Call 7744009295.',
+  },
+  {
+    slug: 'kolte-patil-little-earth-pune',
+    priority: '0.95',
+    changefreq: 'weekly',
+    title: 'Kolte Patil Little Earth, Pune | 25-Acre Kiwale Township',
+    description:
+      'Explore Kolte Patil Little Earth in Pune (Kiwale–Mamurdi Road, PCMC): 2, 2.5 & 3 BHK flats, 5 clubhouses, 24 floor plans & 1-min Mumbai–Pune Expressway access.',
+  },
+  {
+    slug: 'kolte-patil-little-earth-brochure',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Kolte Patil Little Earth Brochure, Floor Plans & Cost Sheet',
+    description:
+      'Request the official Kolte Patil Little Earth, Kiwale brochure, 24 unit floor plans, 25-acre masterplan, and tower-wise price list on +91-7744009295.',
+  },
+  {
+    slug: 'kolte-patil-little-earth-2-bhk-price',
+    priority: '0.95',
+    changefreq: 'weekly',
+    title: 'Kolte Patil Little Earth 2 BHK Price (₹65L*+) | Kiwale, PCMC',
+    description:
+      'Check Kolte Patil Little Earth 2 BHK price (₹65 Lakhs* onwards, 610–736 sq. ft. carpet), floor plans, EMI calculator & payment plan in Kiwale, PCMC.',
+  },
+  {
+    slug: 'kolte-patil-little-earth-2-5-bhk-price',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Kolte Patil Little Earth 2.5 BHK Price (₹82L*+) | Kiwale, PCMC',
+    description:
+      'Check Kolte Patil Little Earth 2.5 BHK flex-study price (₹82 Lakhs* onwards, 787–860 sq. ft. carpet), floor plans & EMI calculator in Kiwale, PCMC.',
+  },
+  {
+    slug: 'kolte-patil-little-earth-3-bhk-price',
+    priority: '0.95',
+    changefreq: 'weekly',
+    title: 'Kolte Patil Little Earth 3 BHK Price (₹96L–₹1.10 Cr+*) | Kiwale',
+    description:
+      'Check Kolte Patil Little Earth 3 BHK price in Towers D1 & D2 (₹96 Lakhs–₹1.10 Cr+*, 874–1,092+ sq. ft. carpet), floor plans & payment plan in Kiwale, PCMC.',
+  },
+  {
+    slug: 'kolte-patil-little-earth-possession-date',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Kolte Patil Little Earth Possession Date & Phase Status | Kiwale',
+    description:
+      'Check occupied phases (800+ residing families) and building-wise MahaRERA possession timelines (C10–C16, B11, D1 & D2) at Kolte Patil Little Earth, Kiwale.',
+  },
+  {
+    slug: 'kolte-patil-little-earth-clubhouse-amenities',
+    priority: '0.88',
+    changefreq: 'weekly',
+    title: 'Little Earth Kiwale 5 Clubhouses, Pool & 21+ Amenities',
+    description:
+      'Explore 5 clubhouses, 27×9m swimming pool, glasshouse café, spa, amphitheatre, tennis & basketball courts at Kolte Patil Little Earth, Kiwale, PCMC.',
+  },
+  {
+    slug: 'kolte-patil-little-earth-sample-flat',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Kolte Patil Little Earth Sample Flat & Gallery | Kiwale, PCMC',
+    description:
+      'View sample flat photos and book a guided sample flat walkthrough at Kolte Patil Little Earth, Kiwale, PCMC (open daily 9:30 AM–8:00 PM) on +91-7744009295.',
+  },
+  {
+    slug: 'kolte-patil-little-earth-site-visit',
+    priority: '0.92',
+    changefreq: 'weekly',
+    title: 'Book Site Visit: Kolte Patil Little Earth, Kiwale | 7744009295',
+    description:
+      'Schedule an in-person site visit or virtual presentation for Kolte Patil Little Earth, Kiwale–Mamurdi Road, PCMC, Pune. Open daily 9:30 AM to 8:00 PM IST.',
+  },
+  {
+    slug: 'kolte-patil-little-earth-towers-d1-d2',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Little Earth Kiwale Towers D1 & D2 | 2, 2.5 & 3 BHK Floor Plans',
+    description:
+      'Inspect Towers D1 & D2 unit layouts (2, 2.5 & 3 BHK), carpet areas, and indicative pricing at Kolte Patil Little Earth, Kiwale, PCMC.',
+  },
 ];
 
 const escHtml = (s) =>
@@ -397,15 +485,28 @@ const escHtml = (s) =>
 const renderSemanticBody = (route) => {
   const navHtml = `<nav aria-label="Explore Little Earth Kiwale">
     <a href="/">Home</a> |
+    <a href="/kolte-patil-little-earth-kiwale">Kolte Patil Little Earth Kiwale</a> |
     <a href="/kolte-patil-little-earth-2-bhk">2 BHK</a> |
+    <a href="/kolte-patil-little-earth-2-bhk-price">2 BHK Price</a> |
     <a href="/kolte-patil-little-earth-2-5-bhk">2.5 BHK</a> |
     <a href="/kolte-patil-little-earth-3-bhk">3 BHK</a> |
+    <a href="/kolte-patil-little-earth-3-bhk-price">3 BHK Price</a> |
     <a href="/little-earth-kiwale-price-list">Price List</a> |
-    <a href="/floor-plans">Floor Plans</a> |
-    <a href="/amenities">Amenities</a> |
-    <a href="/flats-in-kiwale-pcmc">Kiwale PCMC</a> |
-    <a href="/articles">Guides</a> |
-    <a href="/maharera-faqs">MahaRERA &amp; FAQs</a> |
+    <a href="/little-earth-kiwale-cost-sheet">Cost Sheet</a> |
+    <a href="/little-earth-kiwale-floor-plan">Floor Plans</a> |
+    <a href="/kolte-patil-little-earth-brochure">Brochure</a> |
+    <a href="/kolte-patil-little-earth-clubhouse-amenities">5 Clubhouses &amp; Amenities</a> |
+    <a href="/kolte-patil-little-earth-sample-flat">Sample Flat</a> |
+    <a href="/kolte-patil-little-earth-site-visit">Site Visit</a> |
+    <a href="/flats-in-kiwale">Flats in Kiwale</a> |
+    <a href="/flats-in-mamurdi">Flats in Mamurdi</a> |
+    <a href="/flats-near-ravet">Flats Near Ravet</a> |
+    <a href="/flats-in-punawale-pune">Punawale</a> |
+    <a href="/flats-in-hinjewadi-pune">Hinjewadi</a> |
+    <a href="/kolte-patil-ecosystem">Kolte-Patil Ecosystem</a> |
+    <a href="/articles">30 Guides &amp; 18 Artifacts</a> |
+    <a href="/little-earth-kiwale-rera-details">MahaRERA</a> |
+    <a href="/maharera-faqs">42 FAQs</a> |
     <a href="/llms.txt">LLMs Guide</a>
   </nav>`;
 

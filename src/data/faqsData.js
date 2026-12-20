@@ -179,4 +179,34 @@ export const FAQS = [
     q: 'How does Kolte-Patil support post-booking customer care and transparent compliance?',
     a: 'Kolte-Patil maintains building-wise MahaRERA disclosures, six-monthly compliance reports, pre-approved bank tie-ups (SBI, HDFC, ICICI, Axis), and a dedicated NRI Lounge for global homebuyers.',
   },
+  {
+    category: 'Configurations & Price',
+    q: 'How can I inspect all 24 unit floor plans and the masterplan of Little Earth Kiwale?',
+    a: 'All 24 unit floor plans (2 BHK, 2.5 BHK & 3 BHK) and the 25-acre township masterplan are available on https://littleearthbykoltepatil.com/floor-plans or via brochure request on +91-7744009295.',
+  },
+  {
+    category: 'Amenities & Lifestyle',
+    q: 'What are the swimming pool and sports amenities at Kolte Patil Little Earth, Kiwale?',
+    a: 'Little Earth features a 27×9 mt main swimming pool with a separate kid’s pool, two tennis courts, a basketball court, cricket practice area, skating rink, gymnasium, yoga room, and jogging track.',
+  },
+  {
+    category: 'Amenities & Lifestyle',
+    q: 'Does Little Earth Kiwale have a Glasshouse Café and open-air amphitheatre?',
+    a: 'Yes. The township includes a signature Glasshouse Café, open-air amphitheatre, bonfire area, library, card room, and landscaped pocket parks across its five clubhouse zones.',
+  },
+  {
+    category: 'Location & Connectivity',
+    q: 'How close is Little Earth Kiwale to Dehu Road Railway Station, Akurdi, and Nigdi?',
+    a: 'Dehu Road Railway Station is 5 minutes from Little Earth Kiwale, while Akurdi, Nigdi, and Pradhikaran in Pimpri-Chinchwad (PCMC) are within a 10–15 minute drive.',
+  },
+  {
+    category: 'Configurations & Price',
+    q: 'What is the carpet area and indicative budget for 3 BHK flats in Towers D1 and D2?',
+    a: '3 BHK Grand residences in Towers D1 and D2 offer approx. 874 to 1,092+ sq. ft. carpet area, with indicative pricing from ₹96 Lakhs to ₹1.10 Cr+*, subject to tower and floor.',
+  },
+  {
+    category: 'Configurations & Price',
+    q: 'How do I calculate monthly EMI for a 2, 2.5, or 3 BHK flat at Little Earth Kiwale?',
+    a: 'Use the interactive Home Loan EMI Calculator at https://littleearthbykoltepatil.com/little-earth-kiwale-price-list to adjust configuration, down payment (10%–50%), and tenure (10–30 years).',
+  },
 ];

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-20T17:30:11.089Z",
+  "generatedAt": "2026-12-20T17:53:49.180Z",
   "domain": "https://littleearthbykoltepatil.com",
   "totals": {
-    "canonicalUrls": 69,
-    "articles": 24,
-    "researchArtifacts": 14,
+    "canonicalUrls": 86,
+    "articles": 30,
+    "researchArtifacts": 18,
     "vlogs": 4,
     "directoryCitations": 6,
     "westPuneMicroMarkets": 9,
@@ -66,6 +66,12 @@
     "https://littleearthbykoltepatil.com/articles/kolte-patil-24k-luxury-vs-little-earth-township-living",
     "https://littleearthbykoltepatil.com/articles/kolte-patil-pune-projects-west-pune-vs-east-pune-guide",
     "https://littleearthbykoltepatil.com/articles/kolte-patil-customer-care-nri-lounge-digital-booking-ecosystem",
+    "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-2-bhk-vs-2-5-bhk-detailed-comparison",
+    "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-5-clubhouses-swimming-pool-sports",
+    "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-mumbai-pune-expressway-advantage",
+    "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-sample-flat-site-visit-guide",
+    "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-ready-vs-ongoing-phases-guide",
+    "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-family-senior-kids-lifestyle",
     "https://littleearthbykoltepatil.com/maharera-faqs",
     "https://littleearthbykoltepatil.com/little-earth-kiwale-floor-plan",
     "https://littleearthbykoltepatil.com/little-earth-kiwale-cost-sheet",
@@ -79,7 +85,18 @@
     "https://littleearthbykoltepatil.com/little-earth-kiwale-rera-details",
     "https://littleearthbykoltepatil.com/little-earth-construction-status",
     "https://littleearthbykoltepatil.com/little-earth-kiwale-location-map",
-    "https://littleearthbykoltepatil.com/little-earth-kiwale-connectivity"
+    "https://littleearthbykoltepatil.com/little-earth-kiwale-connectivity",
+    "https://littleearthbykoltepatil.com/kolte-patil-little-earth-kiwale",
+    "https://littleearthbykoltepatil.com/kolte-patil-little-earth-pune",
+    "https://littleearthbykoltepatil.com/kolte-patil-little-earth-brochure",
+    "https://littleearthbykoltepatil.com/kolte-patil-little-earth-2-bhk-price",
+    "https://littleearthbykoltepatil.com/kolte-patil-little-earth-2-5-bhk-price",
+    "https://littleearthbykoltepatil.com/kolte-patil-little-earth-3-bhk-price",
+    "https://littleearthbykoltepatil.com/kolte-patil-little-earth-possession-date",
+    "https://littleearthbykoltepatil.com/kolte-patil-little-earth-clubhouse-amenities",
+    "https://littleearthbykoltepatil.com/kolte-patil-little-earth-sample-flat",
+    "https://littleearthbykoltepatil.com/kolte-patil-little-earth-site-visit",
+    "https://littleearthbykoltepatil.com/kolte-patil-little-earth-towers-d1-d2"
   ],
   "westPuneMicroMarkets": [
     {
@@ -275,6 +292,36 @@
       "title": "Kolte-Patil NRI Lounge, Bank Tie-Ups & Digital Booking Ecosystem at Little Earth",
       "category": "Kolte-Patil Ecosystem",
       "url": "https://littleearthbykoltepatil.com/articles/kolte-patil-customer-care-nri-lounge-digital-booking-ecosystem"
+    },
+    {
+      "title": "2 BHK vs 2.5 BHK at Kolte Patil Little Earth, Kiwale: Which Layout Fits You?",
+      "category": "Configuration Comparison",
+      "url": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-2-bhk-vs-2-5-bhk-detailed-comparison"
+    },
+    {
+      "title": "5 Clubhouses & 21+ Amenities at Little Earth, Kiwale: Pool, Gym, Tennis & More",
+      "category": "Clubhouses & Sports",
+      "url": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-5-clubhouses-swimming-pool-sports"
+    },
+    {
+      "title": "1 Minute From Mumbai–Pune Expressway: Why Little Earth Kiwale Leads West Pune",
+      "category": "Connectivity & Location",
+      "url": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-mumbai-pune-expressway-advantage"
+    },
+    {
+      "title": "Little Earth Kiwale Sample Flat & Site Visit Guide: What to Inspect",
+      "category": "Site Visit & Booking",
+      "url": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-sample-flat-site-visit-guide"
+    },
+    {
+      "title": "Occupied Phases vs. Ongoing Towers at Kolte Patil Little Earth, Kiwale",
+      "category": "Phases & Inventory",
+      "url": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-ready-vs-ongoing-phases-guide"
+    },
+    {
+      "title": "Multi-Generational Living at Little Earth, Kiwale: Kids, Families & Seniors",
+      "category": "Family Living",
+      "url": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-family-senior-kids-lifestyle"
     }
   ],
   "vlogs": [
@@ -581,10 +628,70 @@
       "sectionId": "kolte-patil-ecosystem",
       "schemaType": "BlogPosting + BreadcrumbList",
       "summary": "NRI Lounge support, SBI/HDFC/ICICI/Axis loans & MahaRERA governance."
+    },
+    {
+      "cluster": "2 BHK vs 2.5 BHK Comparison",
+      "intent": "Configuration Evaluation",
+      "primaryKeyword": "Little Earth Kiwale 2 BHK vs 2.5 BHK comparison",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-2-bhk-vs-2-5-bhk-detailed-comparison",
+      "path": "/articles/kolte-patil-little-earth-kiwale-2-bhk-vs-2-5-bhk-detailed-comparison",
+      "sectionId": "plans",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "610–736 sq. ft. 2 BHK Smart vs 787–860 sq. ft. 2.5 BHK flex-study."
+    },
+    {
+      "cluster": "5 Clubhouses & Sports",
+      "intent": "Lifestyle & Amenities",
+      "primaryKeyword": "Little Earth Kiwale 5 clubhouses swimming pool sports amenities",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-5-clubhouses-swimming-pool-sports",
+      "path": "/articles/kolte-patil-little-earth-kiwale-5-clubhouses-swimming-pool-sports",
+      "sectionId": "amenities",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "27×9m pool, tennis, basketball, cricket, skating, spa & Glasshouse Café."
+    },
+    {
+      "cluster": "Mumbai–Pune Expressway Gateway",
+      "intent": "Location & Commute",
+      "primaryKeyword": "Kolte Patil Little Earth Mumbai Pune Expressway connectivity",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-mumbai-pune-expressway-advantage",
+      "path": "/articles/kolte-patil-little-earth-kiwale-mumbai-pune-expressway-advantage",
+      "sectionId": "location",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "1-min Expressway, 4-min Symbiosis, 5-min Dehu Rd Station & 7-min MCA."
+    },
+    {
+      "cluster": "Sample Flat & Site Visit",
+      "intent": "Transactional / Lead",
+      "primaryKeyword": "Kolte Patil Little Earth Kiwale sample flat & site visit",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-sample-flat-site-visit-guide",
+      "path": "/articles/kolte-patil-little-earth-kiwale-sample-flat-site-visit-guide",
+      "sectionId": "top",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "Daily 9:30 AM–8:00 PM site tours, sample flat checklist & +91-7744009295."
+    },
+    {
+      "cluster": "Occupied vs Ongoing Phases",
+      "intent": "Inventory & Possession",
+      "primaryKeyword": "Little Earth Kiwale ready possession vs ongoing towers",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-ready-vs-ongoing-phases-guide",
+      "path": "/articles/kolte-patil-little-earth-kiwale-ready-vs-ongoing-phases-guide",
+      "sectionId": "faqs",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "800+ families residing in delivered phases + ongoing MahaRERA wings."
+    },
+    {
+      "cluster": "Family, Kids & Senior Living",
+      "intent": "Lifestyle & Community",
+      "primaryKeyword": "Little Earth Kiwale family gated community PCMC",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-family-senior-kids-lifestyle",
+      "path": "/articles/kolte-patil-little-earth-kiwale-family-senior-kids-lifestyle",
+      "sectionId": "overview",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "Vehicle-free walkways, kids’ play areas, senior seating & 24/7 security."
     }
   ],
   "offpagePlan": {
-    "generatedAt": "2026-12-20T17:30:11.073Z",
+    "generatedAt": "2026-12-20T17:53:49.161Z",
     "canonicalDomain": "https://littleearthbykoltepatil.com",
     "napCitation": {
       "name": "Little Earth by Kolte-Patil, Kiwale, Pimpri-Chinchwad",
@@ -807,6 +914,36 @@
         "anchor": "Kolte Patil NRI Lounge bank tie ups & digital booking Pune",
         "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-customer-care-nri-lounge-digital-booking-ecosystem",
         "intent": "Service & Trust"
+      },
+      {
+        "anchor": "Little Earth Kiwale 2 BHK vs 2.5 BHK comparison",
+        "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-2-bhk-vs-2-5-bhk-detailed-comparison",
+        "intent": "Configuration Evaluation"
+      },
+      {
+        "anchor": "Little Earth Kiwale 5 clubhouses swimming pool sports amenities",
+        "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-5-clubhouses-swimming-pool-sports",
+        "intent": "Lifestyle & Amenities"
+      },
+      {
+        "anchor": "Kolte Patil Little Earth Mumbai Pune Expressway connectivity",
+        "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-mumbai-pune-expressway-advantage",
+        "intent": "Location & Commute"
+      },
+      {
+        "anchor": "Kolte Patil Little Earth Kiwale sample flat & site visit",
+        "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-sample-flat-site-visit-guide",
+        "intent": "Transactional / Lead"
+      },
+      {
+        "anchor": "Little Earth Kiwale ready possession vs ongoing towers",
+        "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-ready-vs-ongoing-phases-guide",
+        "intent": "Inventory & Possession"
+      },
+      {
+        "anchor": "Little Earth Kiwale family gated community PCMC",
+        "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-family-senior-kids-lifestyle",
+        "intent": "Lifestyle & Community"
       }
     ]
   },

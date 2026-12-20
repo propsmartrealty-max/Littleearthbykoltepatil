@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T17:49:48.916Z",
+  "generatedAt": "2026-12-20T17:53:49.161Z",
   "canonicalDomain": "https://littleearthbykoltepatil.com",
   "napCitation": {
     "name": "Little Earth by Kolte-Patil, Kiwale, Pimpri-Chinchwad",
@@ -222,6 +222,36 @@
       "anchor": "Kolte Patil NRI Lounge bank tie ups & digital booking Pune",
       "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-customer-care-nri-lounge-digital-booking-ecosystem",
       "intent": "Service & Trust"
+    },
+    {
+      "anchor": "Little Earth Kiwale 2 BHK vs 2.5 BHK comparison",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-2-bhk-vs-2-5-bhk-detailed-comparison",
+      "intent": "Configuration Evaluation"
+    },
+    {
+      "anchor": "Little Earth Kiwale 5 clubhouses swimming pool sports amenities",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-5-clubhouses-swimming-pool-sports",
+      "intent": "Lifestyle & Amenities"
+    },
+    {
+      "anchor": "Kolte Patil Little Earth Mumbai Pune Expressway connectivity",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-mumbai-pune-expressway-advantage",
+      "intent": "Location & Commute"
+    },
+    {
+      "anchor": "Kolte Patil Little Earth Kiwale sample flat & site visit",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-sample-flat-site-visit-guide",
+      "intent": "Transactional / Lead"
+    },
+    {
+      "anchor": "Little Earth Kiwale ready possession vs ongoing towers",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-ready-vs-ongoing-phases-guide",
+      "intent": "Inventory & Possession"
+    },
+    {
+      "anchor": "Little Earth Kiwale family gated community PCMC",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-family-senior-kids-lifestyle",
+      "intent": "Lifestyle & Community"
     }
   ]
 }

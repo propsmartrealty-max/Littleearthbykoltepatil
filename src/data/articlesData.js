@@ -181,6 +181,58 @@ export const RESEARCH_ARTIFACTS = [
       { k: 'Banking & Legal', v: 'SBI, HDFC, ICICI, Axis Tie-Ups & MahaRERA Disclosures' },
     ],
   },
+  {
+    id: 'little-earth-kiwale-clubhouse-sports-matrix',
+    tag: 'Clubhouses & Sports Artifact',
+    title: '5 Clubhouses, Swimming Pool & Sports Infrastructure Matrix',
+    summary:
+      'Complete inventory of indoor social lounges, aquatic decks, and outdoor sports courts across Little Earth Kiwale.',
+    metrics: [
+      { k: 'Clubhouse Network', v: '5 Clubhouse Zones + Glasshouse Café & Amphitheatre' },
+      { k: 'Aquatics & Fitness', v: '27×9 mt Swimming Pool + Kid’s Pool, Gym, Yoga & Spa' },
+      { k: 'Outdoor Sports', v: '2 Tennis Courts, Basketball, Cricket Net & Skating Rink' },
+      { k: 'Leisure & Trails', v: 'Jogging Track, Pocket Parks, Bonfire Area & Kids Play' },
+    ],
+  },
+  {
+    id: 'little-earth-kiwale-tower-wise-rera-summary',
+    tag: 'MahaRERA Reference Artifact',
+    title: 'All 7 Little Earth Kiwale MahaRERA Registrations at a Glance',
+    summary:
+      'Tower-by-tower MahaRERA IDs for due diligence on maharera.maharashtra.gov.in.',
+    metrics: [
+      { k: 'C16 & B11', v: 'P52100047721 (C16) | P52100047722 (B11)' },
+      { k: 'C10, C11 & Phase 3', v: 'P52100048103 (C10–C11) | P52100014875 (Phase 3)' },
+      { k: 'C12 & C13', v: 'P52100054068 (C12) | P52100054592 (C13)' },
+      { k: 'C14', v: 'P52100054389 (Building C14)' },
+    ],
+  },
+  {
+    id: 'little-earth-kiwale-commute-time-matrix',
+    tag: 'Connectivity Benchmark Artifact',
+    title: 'Measured Drive Times From Little Earth Kiwale Gate',
+    summary:
+      'Verified highway, rail, university, stadium, and IT-park drive times from Kiwale–Mamurdi Road.',
+    metrics: [
+      { k: 'Expressway & Rail', v: '1 Min Mumbai–Pune Expressway | 5 Mins Dehu Rd Stn' },
+      { k: 'Education & Stadium', v: '4 Mins Symbiosis University | 7 Mins MCA Stadium' },
+      { k: 'PCMC Junctions', v: '9 Mins Mukai Chowk | 10–15 Mins Ravet & Akurdi' },
+      { k: 'IT & Business Hubs', v: '~20 Mins Hinjewadi IT Park | 15–18 Mins Wakad' },
+    ],
+  },
+  {
+    id: 'little-earth-kiwale-floor-plan-dimensions-guide',
+    tag: 'Floor Plan Inventory Artifact',
+    title: '24 Unit Floor Plans & Carpet Area Range Summary',
+    summary:
+      'Architectural plan summary spanning 2 BHK Smart, 2.5 BHK Flex-Study, and 3 BHK Grand residences.',
+    metrics: [
+      { k: '2 BHK Smart Plans', v: '610 – 736 sq. ft. Carpet | ₹65 Lakhs* Onwards' },
+      { k: '2.5 BHK Luxe Plans', v: '787 – 860 sq. ft. Carpet | ₹82 Lakhs* Onwards' },
+      { k: '3 BHK Grand (D1 & D2)', v: '874 – 1,092+ sq. ft. Carpet | ₹96L – ₹1.10 Cr+*' },
+      { k: 'Master Layout', v: '25 Acres with 72-Ft Green-Way Boulevard' },
+    ],
+  },
 ];
 
 export const ARTICLES = [
@@ -717,6 +769,126 @@ export const ARTICLES = [
       {
         heading: 'End-to-End Support From Site Visit to Possession',
         body: 'From initial virtual or in-person sample flat walkthroughs to bank loan sanction, MahaRERA verification, and society handover, the Kolte-Patil ecosystem streamlines every stage of homeownership.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-kiwale-2-bhk-vs-2-5-bhk-detailed-comparison',
+    category: 'Configuration Comparison',
+    readTime: '4 min read',
+    publishedAt: '2026-12-20',
+    title: '2 BHK vs 2.5 BHK at Kolte Patil Little Earth, Kiwale: Which Layout Fits You?',
+    excerpt:
+      'Side-by-side comparison of 2 BHK (610–736 sq. ft., ₹65L*+) and 2.5 BHK flex-study (787–860 sq. ft., ₹82L*+) apartments at Little Earth Kiwale.',
+    keyTakeaways: [
+      '2 BHK Smart maximizes affordability and rental yield in PCMC.',
+      '2.5 BHK Luxe adds a dedicated study/WFH or kids’ room without jumping to 3 BHK budgets.',
+      'Both typologies enjoy full access to 25 acres, 5 clubhouses & 21+ amenities.',
+    ],
+    sections: [
+      {
+        heading: 'Choosing Between 2 BHK Smart and 2.5 BHK Flex-Study',
+        body: 'Young couples and investors often prefer the 2 BHK Smart (610–736 sq. ft.) for lower EMIs, while hybrid-working IT professionals from Hinjewadi and Wakad choose the 2.5 BHK Luxe (787–860 sq. ft.) for its extra study room.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-kiwale-5-clubhouses-swimming-pool-sports',
+    category: 'Clubhouses & Sports',
+    readTime: '5 min read',
+    publishedAt: '2026-12-20',
+    title: '5 Clubhouses & 21+ Amenities at Little Earth, Kiwale: Pool, Gym, Tennis & More',
+    excerpt:
+      'Inside the multi-zone recreation network at Kolte Patil Little Earth Kiwale—five clubhouses, 27×9 mt swimming pool, glasshouse café, spa & sports courts.',
+    keyTakeaways: [
+      '27×9 mt swimming pool with kid’s pool, fully equipped gym, yoga room & spa.',
+      'Two tennis courts, basketball court, cricket practice net & skating rink.',
+      'Social hubs including Glasshouse Café, Amphitheatre, Library & Card Room.',
+    ],
+    sections: [
+      {
+        heading: 'Resort-Scale Recreation Inside a 25-Acre PCMC Township',
+        body: 'Rather than crowding residents into one small hall, Little Earth distributes five clubhouse zones and 21+ indoor and outdoor amenities across its 25-acre masterplan.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-kiwale-mumbai-pune-expressway-advantage',
+    category: 'Connectivity & Location',
+    readTime: '4 min read',
+    publishedAt: '2026-12-20',
+    title: '1 Minute From Mumbai–Pune Expressway: Why Little Earth Kiwale Leads West Pune',
+    excerpt:
+      'How immediate Mumbai–Pune Expressway access, Dehu Road Station (5 mins), and Symbiosis University (4 mins) drive livability at Little Earth Kiwale.',
+    keyTakeaways: [
+      '1-minute access to the Mumbai–Pune Expressway for intercity & PCMC travel.',
+      '4 mins to Symbiosis Skills University, 5 mins to Dehu Road Station, 7 mins to MCA Stadium.',
+      '~20 mins to Hinjewadi IT Park and 9 mins to Mukai Chowk (Ravet/Punawale).',
+    ],
+    sections: [
+      {
+        heading: 'Zero Internal Bottlenecks at the Expressway Gateway',
+        body: 'Located at Sr. No. 19 on Kiwale–Mamurdi Road, residents save 20–30 minutes daily compared to congested inner-Wakad or Hinjewadi arterial lanes.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-kiwale-sample-flat-site-visit-guide',
+    category: 'Site Visit & Booking',
+    readTime: '4 min read',
+    publishedAt: '2026-12-20',
+    title: 'Little Earth Kiwale Sample Flat & Site Visit Guide: What to Inspect',
+    excerpt:
+      'Plan your guided visit to Kolte Patil Little Earth, Kiwale—sample flat walkthroughs, masterplan review, MahaRERA check, and cost sheet request.',
+    keyTakeaways: [
+      'Site office open daily 9:30 AM to 8:00 PM IST at Kiwale–Mamurdi Road, PCMC.',
+      'Inspect finished phases (800+ residing families) alongside ongoing D1/D2 & C-series towers.',
+      'Call or WhatsApp +91-7744009295 to schedule a private walkthrough or virtual tour.',
+    ],
+    sections: [
+      {
+        heading: 'Checklist for Your Little Earth Kiwale Site Visit',
+        body: 'Walk the 72-ft green-way boulevard, inspect the 27×9 mt pool and clubhouse zones, review your preferred 2, 2.5, or 3 BHK floor plan, and request a tower-specific cost sheet.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-kiwale-ready-vs-ongoing-phases-guide',
+    category: 'Phases & Inventory',
+    readTime: '4 min read',
+    publishedAt: '2026-12-20',
+    title: 'Occupied Phases vs. Ongoing Towers at Kolte Patil Little Earth, Kiwale',
+    excerpt:
+      'Understand the difference between delivered occupied wings (800+ families) and ongoing MahaRERA-registered towers (C10–C16, B11, D1 & D2).',
+    keyTakeaways: [
+      '800+ families already live in completed phases with operational amenities.',
+      'Ongoing towers carry individual MahaRERA IDs and construction-linked payment plans.',
+      'Confirm live unit availability directly with the sales team on +91-7744009295.',
+    ],
+    sections: [
+      {
+        heading: 'Immediate Community Life With Modern Ongoing Releases',
+        body: 'Buying into an established 25-acre township means you can see the actual delivered quality, landscaping, and resident community before choosing your tower.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-kiwale-family-senior-kids-lifestyle',
+    category: 'Family Living',
+    readTime: '4 min read',
+    publishedAt: '2026-12-20',
+    title: 'Multi-Generational Living at Little Earth, Kiwale: Kids, Families & Seniors',
+    excerpt:
+      'Why families with children and senior citizens prefer Little Earth by Kolte-Patil—vehicle-free walkways, central park, skating rink, and 24/7 gated security.',
+    keyTakeaways: [
+      'Dedicated kids’ play areas, kid’s pool, skating rink, and Symbiosis campus nearby.',
+      'Senior-friendly landscaped seating nooks, yoga room, and shaded walking tracks.',
+      '800+ residing families create a safe, active neighbourhood community in PCMC.',
+    ],
+    sections: [
+      {
+        heading: 'Designed for Every Generation Under One Roof',
+        body: 'From morning walks along the green-way boulevard to evening sports and cultural events at the amphitheatre, Little Earth fosters genuine neighbourhood warmth.',
       },
     ],
   },

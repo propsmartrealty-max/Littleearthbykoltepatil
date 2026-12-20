@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "seo:ops": "node scripts/seo-ops.mjs",
     "seo:offpage": "node scripts/offpage-ops.mjs",
-    "seo:expand": "node scripts/seo-expand.mjs"
+    "seo:expand": "node scripts/seo-expand.mjs",
+    "seo:gemini": "node scripts/gemini-seo.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.511.0",

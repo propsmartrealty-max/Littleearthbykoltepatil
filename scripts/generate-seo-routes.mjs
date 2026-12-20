@@ -552,6 +552,10 @@ const renderSemanticBody = (route) => {
     <header>
       <h1>${escHtml(h1)}</h1>
       <p>${escHtml(route.description)}</p>
+      <figure>
+        <img src="/assets/hero/hero-desktop.jpg" alt="${escHtml(h1)} — Kolte Patil Little Earth, Kiwale, PCMC, Pune 25-Acre Township" width="1440" height="810" />
+        <figcaption>Kolte Patil Little Earth, Kiwale–Mamurdi Road, Pimpri-Chinchwad (PCMC), Pune 412101</figcaption>
+      </figure>
     </header>
     <section>
       <h2>Kolte Patil Little Earth, Kiwale, Pimpri-Chinchwad (PCMC), Pune</h2>

@@ -38,6 +38,7 @@ For the complete machine-readable property knowledge base (all 24 floor plans, t
 - [Kolte-Patil Ecosystem Hub](https://littleearthbykoltepatil.com/kolte-patil-ecosystem): 30+ years Pune legacy, 26M+ sq.ft. delivered, 15 portfolio landmarks & 8 ecosystem pillars.
 - [OpenAPI 3.1 Spec](https://littleearthbykoltepatil.com/.well-known/openapi.json): Machine-readable API specification for Gemini Extensions and AI agent tool-use.
 - [Gemini AI Search Briefs](https://littleearthbykoltepatil.com/gemini-ai-search-briefs.json): Gemini-calibrated entity summary and AI citation answers.
+- [Keyword Permutation Matrix](https://littleearthbykoltepatil.com/keyword-permutation-matrix.json): Structured keyword permutation and canonical URL routing map.
 - [AI Catalog (ARD 1.0)](https://littleearthbykoltepatil.com/.well-known/ai-catalog.json): Agentic Resource Discovery manifest.
 
 ## Optional

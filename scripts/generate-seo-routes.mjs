@@ -3,6 +3,7 @@ import path from 'path';
 import { ARTICLES, RESEARCH_ARTIFACTS } from '../src/data/articlesData.js';
 import { GOOGLE_CONTENT_PLAN } from '../src/data/contentPlan.js';
 import { FAQS } from '../src/data/faqsData.js';
+import { buildKeywordPermutationMatrix } from '../src/data/keywordMatrix.js';
 import { VLOGS } from '../src/data/vlogsData.js';
 
 const distDir = path.resolve('dist');
@@ -279,6 +280,110 @@ const ROUTES = [
     title: 'MahaRERA Registration & FAQs | Little Earth by Kolte Patil, Kiwale',
     description:
       'Verify all 7 MahaRERA registration numbers (C16, B11, C10-C14, Masulkar City Phase 3) and read FAQs for Little Earth by Kolte Patil, Kiwale, PCMC.',
+  },
+  {
+    slug: 'little-earth-kiwale-floor-plan',
+    priority: '0.95',
+    changefreq: 'weekly',
+    title: 'Little Earth Kiwale Floor Plan (2, 2.5 & 3 BHK) | Kolte Patil Little Earth',
+    description:
+      'Explore all 24 unit floor plans, carpet areas (610–1,092+ sq. ft.), and master layout for 2 BHK, 2.5 BHK & 3 BHK flats at Kolte Patil Little Earth, Kiwale, PCMC.',
+  },
+  {
+    slug: 'little-earth-kiwale-cost-sheet',
+    priority: '0.95',
+    changefreq: 'weekly',
+    title: 'Little Earth Kiwale Cost Sheet & Payment Plan | Kolte Patil Little Earth',
+    description:
+      'Request the official cost sheet, stamp duty, registration, GST & construction-linked payment plan for 2, 2.5 & 3 BHK flats at Kolte Patil Little Earth, Kiwale.',
+  },
+  {
+    slug: 'flats-in-kiwale',
+    priority: '0.95',
+    changefreq: 'weekly',
+    title: 'Flats in Kiwale, Pune | 2, 2.5 & 3 BHK at Kolte Patil Little Earth',
+    description:
+      'Looking for flats in Kiwale, Pune? Explore 2, 2.5 & 3 BHK gated township apartments at Kolte Patil Little Earth with 800+ families & 1-min Expressway access.',
+  },
+  {
+    slug: 'flats-in-mamurdi',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Flats in Mamurdi, Pune | Kolte Patil Little Earth Kiwale-Mamurdi Road',
+    description:
+      'Discover 2, 2.5 & 3 BHK flats in Mamurdi, West Pune at Little Earth by Kolte-Patil — 25-acre township near MCA Stadium and Symbiosis Skills University.',
+  },
+  {
+    slug: 'flats-near-ravet',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Flats Near Ravet, PCMC | Kolte Patil Little Earth, Kiwale',
+    description:
+      'Explore spacious 2, 2.5 & 3 BHK flats near Ravet & Mukai Chowk at Kolte Patil Little Earth, Kiwale — 8 mins from Ravet with 21+ township amenities.',
+  },
+  {
+    slug: 'kolte-patil-little-earth-review',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Kolte Patil Little Earth Review: Resident Feedback, Pros & Cons',
+    description:
+      'Read an objective review of Kolte Patil Little Earth, Kiwale covering 25-acre masterplan, 800+ residing families, connectivity, amenities & carpet areas.',
+  },
+  {
+    slug: 'little-earth-kiwale-investment-review',
+    priority: '0.85',
+    changefreq: 'weekly',
+    title: 'Little Earth Kiwale Investment Review & Demand Drivers | Pune Real Estate',
+    description:
+      'Evaluate investment and rental demand at Kolte Patil Little Earth, Kiwale — driven by Mumbai-Pune Expressway, Hinjewadi IT Park & Pune Ring Road.',
+  },
+  {
+    slug: 'best-projects-in-kiwale',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Best Residential Projects in Kiwale, Pune | Kolte Patil Little Earth',
+    description:
+      'Compare residential projects in Kiwale, PCMC and see why the 25-acre Kolte Patil Little Earth township with 800+ families leads West Pune.',
+  },
+  {
+    slug: 'little-earth-vs-ravet-projects',
+    priority: '0.85',
+    changefreq: 'weekly',
+    title: 'Little Earth Kiwale vs Ravet Projects | 25-Acre Township Comparison',
+    description:
+      'Compare Kolte Patil Little Earth in Kiwale against Ravet residential projects across open green space, Expressway access, amenities & pricing.',
+  },
+  {
+    slug: 'little-earth-kiwale-rera-details',
+    priority: '0.9',
+    changefreq: 'monthly',
+    title: 'Little Earth Kiwale MahaRERA Details | Building-Wise RERA Numbers',
+    description:
+      'Check verified MahaRERA numbers for Kolte Patil Little Earth Kiwale: C16 (P52100047721), B11 (P52100047722), C10-C11 (P52100048103), C12, C13 & C14.',
+  },
+  {
+    slug: 'little-earth-construction-status',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Little Earth Kiwale Construction Status & Possession Timeline',
+    description:
+      'Check phase-wise possession and construction status for Kolte Patil Little Earth, Kiwale — 800+ families residing in completed phases + ongoing towers.',
+  },
+  {
+    slug: 'little-earth-kiwale-location-map',
+    priority: '0.85',
+    changefreq: 'monthly',
+    title: 'Little Earth Kiwale Location Map & Directions | Sr. No. 19 PCMC',
+    description:
+      'View the exact location map and directions for Kolte Patil Little Earth at Sr. No. 19, Kiwale-Mamurdi Road, near MCA Stadium, PCMC, Pune 412101.',
+  },
+  {
+    slug: 'little-earth-kiwale-connectivity',
+    priority: '0.85',
+    changefreq: 'monthly',
+    title: 'Little Earth Kiwale Connectivity: Expressway, Ravet & Hinjewadi IT Park',
+    description:
+      'Measured drive times from Kolte Patil Little Earth, Kiwale: 1 min Mumbai-Pune Expressway, 4 mins Symbiosis, 7 mins MCA Stadium, ~20 mins Hinjewadi.',
   },
 ];
 
@@ -601,13 +706,26 @@ const contentPlanPayload = JSON.stringify(
   2
 );
 
+const keywordMatrix = buildKeywordPermutationMatrix();
+const keywordMatrixPayload = JSON.stringify(
+  {
+    generatedAt: buildTimestamp,
+    domain: base,
+    totalPermutations: keywordMatrix.length,
+    entries: keywordMatrix,
+  },
+  null,
+  2
+);
+
 for (const dir of [distDir, publicDir, rootDir]) {
   fs.writeFileSync(path.join(dir, 'sitemap.xml'), sitemapXml);
   fs.writeFileSync(path.join(dir, 'image-sitemap.xml'), imageSitemapXml);
   fs.writeFileSync(path.join(dir, 'sitemap-index.xml'), sitemapIndexXml);
   fs.writeFileSync(path.join(dir, 'google-content-plan.json'), contentPlanPayload);
+  fs.writeFileSync(path.join(dir, 'keyword-permutation-matrix.json'), keywordMatrixPayload);
 }
 
 console.log(
-  `Generated ${ROUTES.length - 1} SEO route pages, ${ROUTES.length} sitemap URLs, and ${allImages.length} indexed images.`
+  `Generated ${ROUTES.length - 1} SEO route pages, ${ROUTES.length} sitemap URLs, ${allImages.length} indexed images, and ${keywordMatrix.length} keyword permutations.`
 );

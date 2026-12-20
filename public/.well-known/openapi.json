@@ -78,6 +78,30 @@
           }
         }
       }
+    },
+    "/api/ai-search": {
+      "get": {
+        "operationId": "searchLittleEarthKnowledgeBase",
+        "summary": "Query Cloudflare AI Search for Kolte Patil Little Earth, Kiwale configurations, pricing, MahaRERA, connectivity & articles",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "schema": { "type": "string" },
+            "description": "Natural-language search query (e.g. '2 BHK price', 'MahaRERA C16', 'Hinjewadi commute')"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Ranked JSON or Markdown search results",
+            "content": {
+              "application/json": { "schema": { "type": "object" } },
+              "text/markdown": { "schema": { "type": "string" } }
+            }
+          }
+        }
+      }
     }
   }
 }

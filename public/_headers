@@ -7,6 +7,8 @@
   Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
   Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://formsubmit.co; frame-src 'self' https://maps.google.com https://www.google.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https://formsubmit.co; upgrade-insecure-requests
   X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+  X-AI-Agent-Ready: true
+  X-Cloudflare-AI-Search: enabled
 
 /
   X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
@@ -81,6 +83,16 @@
 /.well-known/openapi.json
   Cache-Control: public, max-age=1800, must-revalidate
   Content-Type: application/openapi+json; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/.well-known/mcp.json
+  Cache-Control: public, max-age=1800, must-revalidate
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/.well-known/nlweb.json
+  Cache-Control: public, max-age=1800, must-revalidate
+  Content-Type: application/json; charset=utf-8
   Access-Control-Allow-Origin: *
 
 /rss.xml

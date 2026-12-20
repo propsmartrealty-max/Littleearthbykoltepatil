@@ -98,6 +98,16 @@ Allow: /
 User-agent: msnbot
 Allow: /
 
+# --- Cloudflare AI Search & AutoRAG ---
+User-agent: Cloudflare-AI-Search
+Allow: /
+
+User-agent: CloudflareBot
+Allow: /
+
+User-agent: CloudFlare-AutoRAG
+Allow: /
+
 # --- xAI (Grok), DeepSeek, Mistral, Cohere, DuckAssist, You.com, Amazon ---
 User-agent: GrokBot
 Allow: /

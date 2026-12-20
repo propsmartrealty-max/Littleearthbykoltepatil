@@ -61,6 +61,17 @@
         "Kolte Patil Little Earth Kiwale quick AI summary and price list",
         "Little Earth Kiwale MahaRERA and 2 BHK 3 BHK citation answers"
       ]
+    },
+    {
+      "identifier": "urn:air:littleearthbykoltepatil.com:mcp:server-card",
+      "displayName": "Little Earth Kiwale MCP & Cloudflare AI Search",
+      "type": "application/json",
+      "url": "https://littleearthbykoltepatil.com/.well-known/mcp.json",
+      "description": "Model Context Protocol (MCP) resource hub and Cloudflare Pages /api/ai-search endpoint for AI agents.",
+      "representativeQueries": [
+        "Search Kolte Patil Little Earth Kiwale via AI agent",
+        "Fetch MCP resources for Little Earth Kiwale"
+      ]
     }
   ]
 }

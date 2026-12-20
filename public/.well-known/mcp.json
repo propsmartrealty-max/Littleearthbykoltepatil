@@ -1,0 +1,44 @@
+{
+  "mcpVersion": "2025-03-26",
+  "name": "little-earth-kolte-patil-kiwale",
+  "displayName": "Kolte Patil Little Earth, Kiwale — AI & MCP Resource Hub",
+  "description": "Official Model Context Protocol (MCP) discovery card for Kolte Patil Little Earth, Kiwale, PCMC, Pune — 2, 2.5 & 3 BHK residences, floor plans, pricing, MahaRERA, and live /api/ai-search.",
+  "homepage": "https://littleearthbykoltepatil.com/",
+  "capabilities": {
+    "resources": true,
+    "tools": true
+  },
+  "searchEndpoint": {
+    "url": "https://littleearthbykoltepatil.com/api/ai-search",
+    "methods": ["GET", "POST"],
+    "queryParam": "q",
+    "supportsMarkdownAccept": true
+  },
+  "resources": [
+    {
+      "uri": "https://littleearthbykoltepatil.com/llms-full.txt",
+      "name": "Complete AI Knowledge Base (Markdown)",
+      "mimeType": "text/markdown"
+    },
+    {
+      "uri": "https://littleearthbykoltepatil.com/gemini-ai-search-briefs.json",
+      "name": "Gemini AI Search Citation Briefs",
+      "mimeType": "application/json"
+    },
+    {
+      "uri": "https://littleearthbykoltepatil.com/seo-master-manifest.json",
+      "name": "Master SEO & Content Manifest (69 URLs)",
+      "mimeType": "application/json"
+    },
+    {
+      "uri": "https://littleearthbykoltepatil.com/keyword-permutation-matrix.json",
+      "name": "Keyword Permutation & Routing Matrix (222 entries)",
+      "mimeType": "application/json"
+    },
+    {
+      "uri": "https://littleearthbykoltepatil.com/feed.json",
+      "name": "JSON Feed 1.1 (24 Articles + 4 Vlogs)",
+      "mimeType": "application/feed+json"
+    }
+  ]
+}

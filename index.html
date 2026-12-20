@@ -33,6 +33,8 @@
     <link rel="service-desc" type="application/json" href="/.well-known/ai-catalog.json" />
     <link rel="ard" href="/.well-known/ard.json" />
     <link rel="openapi" type="application/json" href="/.well-known/openapi.json" />
+    <link rel="mcp" type="application/json" href="/.well-known/mcp.json" />
+    <link rel="nlweb" type="application/json" href="/.well-known/nlweb.json" />
     <link rel="alternate" type="text/markdown" title="Kolte Patil Little Earth Kiwale LLMs Guide" href="/llms.txt" />
     <link rel="alternate" type="text/markdown" title="Kolte Patil Little Earth Kiwale Complete AI Knowledge Base" href="/llms-full.txt" />
     <link rel="alternate" type="application/rss+xml" title="Little Earth by Kolte-Patil Kiwale RSS Feed" href="/rss.xml" />
@@ -474,6 +476,15 @@
               knowledgeBaseUrl: 'https://littleearthbykoltepatil.com/llms-full.txt',
               siteVisitPhone: '+91-7744009295'
             })
+          });
+          navigator.modelContext.registerTool({
+            name: 'search_little_earth_ai',
+            description: 'Query Cloudflare AI Search (/api/ai-search) for any question about Kolte Patil Little Earth, Kiwale, PCMC, pricing, floor plans, MahaRERA, or Pune micro-markets.',
+            inputSchema: { type: 'object', required: ['query'], properties: { query: { type: 'string', description: 'Natural-language search query' } } },
+            execute: async ({ query }) => {
+              const res = await fetch('/api/ai-search?q=' + encodeURIComponent(query || ''));
+              return res.json();
+            }
           });
         } catch (_) {}
       }

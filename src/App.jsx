@@ -1517,9 +1517,9 @@ export default function App() {
             </div>
 
             <div>
-              <h3 style={{ color: '#FFFFFF', fontSize: '0.88rem', marginBottom: '0.85rem', letterSpacing: '0.08em', textTransform: 'uppercase' }}>
+              <h2 style={{ color: '#FFFFFF', fontSize: '0.88rem', marginBottom: '0.85rem', letterSpacing: '0.08em', textTransform: 'uppercase' }}>
                 Site Address &amp; Contact
-              </h3>
+              </h2>
               <p style={{ fontSize: '0.86rem', display: 'flex', gap: '0.5rem', marginBottom: '0.75rem' }}>
                 <MapPin size={16} color="#DFAF7E" style={{ flexShrink: 0, marginTop: '3px' }} />
                 <span>
@@ -1539,9 +1539,9 @@ export default function App() {
             </div>
 
             <div>
-              <h3 style={{ color: '#FFFFFF', fontSize: '0.88rem', marginBottom: '0.85rem', letterSpacing: '0.08em', textTransform: 'uppercase' }}>
+              <h2 style={{ color: '#FFFFFF', fontSize: '0.88rem', marginBottom: '0.85rem', letterSpacing: '0.08em', textTransform: 'uppercase' }}>
                 Virtual Presentation &amp; Visit
-              </h3>
+              </h2>
               <p style={{ fontSize: '0.86rem', marginBottom: '1rem' }}>
                 Official hours: 9:30 to 20:00. Schedule a private tour or request the official
                 brochure.
@@ -1842,9 +1842,9 @@ export default function App() {
             {submitted ? (
               <div style={{ textAlign: 'center', padding: '1.5rem 0' }}>
                 <CheckCircle2 size={48} color="#1F3A2E" style={{ margin: '0 auto 1rem' }} />
-                <h3 className="font-serif" style={{ fontSize: '2rem', color: '#142820' }}>
+                <h2 className="font-serif" style={{ fontSize: '2rem', color: '#142820' }}>
                   Enquiry Received
-                </h3>
+                </h2>
                 <p style={{ color: '#4E5652', marginTop: '0.5rem', fontSize: '0.92rem' }}>
                   Thank you, <strong>{formData.name || 'Guest'}</strong>. Our Kolte-Patil
                   relationship team will contact you between 9:30 AM and 8:00 PM regarding{' '}
@@ -1863,11 +1863,11 @@ export default function App() {
                 <span className="eyebrow">
                   {modalMode === 'brochure' ? 'Download Brochure' : 'Enquire / Site Visit'}
                 </span>
-                <h3 className="font-serif" style={{ fontSize: '1.9rem', color: '#142820', margin: '0.35rem 0 1rem' }}>
+                <h2 className="font-serif" style={{ fontSize: '1.9rem', color: '#142820', margin: '0.35rem 0 1rem' }}>
                   {modalMode === 'brochure'
                     ? 'Download Official Brochure'
                     : 'Book Site Visit / Virtual Presentation'}
-                </h3>
+                </h2>
 
                 <div className="form-group">
                   <label htmlFor="lead-name" className="form-label">Full Name</label>

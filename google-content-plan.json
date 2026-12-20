@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-15T07:44:56+00:00",
+  "generatedAt": "2026-12-20T07:18:48+00:00",
   "domain": "https://littleearthbykoltepatil.com",
-  "totalRoutes": 48,
+  "totalRoutes": 52,
   "totalImages": 47,
   "clusters": [
     {
@@ -163,6 +163,46 @@
       "sectionId": "articles",
       "schemaType": "BlogPosting + BreadcrumbList",
       "summary": "Symbiosis Skills University, Ravet/Punawale schools, PCMC healthcare & retail."
+    },
+    {
+      "cluster": "Kiwale vs Tathawade & Wakad",
+      "intent": "Comparison / Consideration",
+      "primaryKeyword": "Kolte Patil Little Earth Kiwale vs Wakad and Tathawade",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-vs-tathawade-wakad-projects",
+      "path": "/articles/kolte-patil-little-earth-kiwale-vs-tathawade-wakad-projects",
+      "sectionId": "articles",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "25-acre township value vs dense Tathawade & Wakad projects."
+    },
+    {
+      "cluster": "NRI Home Buying Guide",
+      "intent": "NRI / Outstation Buyers",
+      "primaryKeyword": "NRI buy flat in Kolte Patil Little Earth Kiwale Pune",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-nri-home-buying-guide",
+      "path": "/articles/kolte-patil-little-earth-kiwale-nri-home-buying-guide",
+      "sectionId": "articles",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "FEMA rules, NRE/NRO accounts, POA, virtual tours & Kolte-Patil NRI Lounge."
+    },
+    {
+      "cluster": "Eco-Conscious Township Design",
+      "intent": "Lifestyle & Sustainability",
+      "primaryKeyword": "Kolte Patil Little Earth Kiwale eco friendly township features",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-sustainable-eco-township-features",
+      "path": "/articles/kolte-patil-little-earth-kiwale-sustainable-eco-township-features",
+      "sectionId": "articles",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "Rainwater harvesting, solar energy, 72-ft boulevard & central park."
+    },
+    {
+      "cluster": "Cost Sheet & Statutory Charges",
+      "intent": "Transactional / Finance",
+      "primaryKeyword": "Little Earth Kiwale cost sheet stamp duty GST payment plan",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-cost-sheet-stamp-duty-registration-guide",
+      "path": "/articles/kolte-patil-little-earth-kiwale-cost-sheet-stamp-duty-registration-guide",
+      "sectionId": "articles",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "Agreement value, floor-rise, GST, Maharashtra stamp duty & CLP schedule."
     }
   ]
 }

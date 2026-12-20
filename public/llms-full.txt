@@ -90,10 +90,22 @@ A: Call or WhatsApp +91-7744009295 (9:30 AM – 8:00 PM IST) or submit an enquir
 
 ## 8. Programmatic Editorial Guides & Research Artifacts
 
-- **Articles Hub**: https://littleearthbykoltepatil.com/articles (16 in-depth guides & 10 research artifacts)
+- **Articles Hub**: https://littleearthbykoltepatil.com/articles (20 in-depth guides & 12 research artifacts)
 - [Possession Timeline & Construction Status](https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-possession-construction-status)
 - [Little Earth Kiwale Review: Pros, Cons & Resident Feedback](https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-reviews-pros-cons-buyer-feedback)
 - [2 BHK Flats in Little Earth Kiwale: Carpet Area & Price](https://littleearthbykoltepatil.com/articles/2-bhk-flats-in-little-earth-kiwale-floor-plan-price-guide)
 - [3 BHK Flats in Little Earth Kiwale: Towers D1 & D2](https://littleearthbykoltepatil.com/articles/3-bhk-flats-in-little-earth-kiwale-towers-d1-d2-guide)
 - [Kiwale Real Estate Investment & Ring Road Outlook](https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-investment-rental-yield-outlook)
 - [Schools, Colleges & Hospitals Near Little Earth Kiwale](https://littleearthbykoltepatil.com/articles/schools-hospitals-near-kolte-patil-little-earth-kiwale-pcmc)
+- [Little Earth Kiwale vs Tathawade & Wakad Comparison](https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-vs-tathawade-wakad-projects)
+- [NRI Guide to Buying at Little Earth Kiwale](https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-nri-home-buying-guide)
+- [Eco-Conscious Living: Rainwater, Solar & Green Boulevard](https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-sustainable-eco-township-features)
+- [Cost Sheet, Stamp Duty, GST & Payment Plan Guide](https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-cost-sheet-stamp-duty-registration-guide)
+
+## 9. Machine-Readable APIs & Feeds
+
+- **OpenAPI 3.1 Spec**: https://littleearthbykoltepatil.com/.well-known/openapi.json
+- **ARD 1.0 / AI Catalog**: https://littleearthbykoltepatil.com/.well-known/ard.json
+- **A2A Agent Card**: https://littleearthbykoltepatil.com/.well-known/agent-card.json
+- **JSON Feed 1.1**: https://littleearthbykoltepatil.com/feed.json
+- **RSS 2.0 / Atom 1.0**: https://littleearthbykoltepatil.com/rss.xml | https://littleearthbykoltepatil.com/atom.xml

@@ -129,6 +129,32 @@ export const RESEARCH_ARTIFACTS = [
       { k: 'Loan Advisory', v: 'SBI, HDFC, ICICI, Axis & Nationalized Banks' },
     ],
   },
+  {
+    id: 'expressway-ring-road-growth-corridor',
+    tag: 'Infrastructure Catalyst Artifact',
+    title: 'Kiwale–Mamurdi Expressway & Pune Ring Road Catalyst Matrix',
+    summary:
+      'Macro connectivity drivers supporting long-term residential livability across Kiwale, Mamurdi, Ravet, and PCMC.',
+    metrics: [
+      { k: 'Expressway Access', v: '1 Minute to Mumbai–Pune Expressway Entry' },
+      { k: 'Highway Corridor', v: 'Direct Link to NH-48 (Mumbai–Bangalore Highway)' },
+      { k: 'Rail & Transit', v: '5 Mins to Dehu Road Station | PCMC Arterial Roads' },
+      { k: 'Regional Growth', v: 'Proposed Pune Ring Road & Hinjewadi–PCMC Belt' },
+    ],
+  },
+  {
+    id: 'nri-outstation-buyer-checklist',
+    tag: 'NRI & Outstation Artifact',
+    title: 'NRI & Outstation Buyer FEMA, POA & Loan Matrix',
+    summary:
+      'Structured checklist for NRI and out-of-city buyers investing in Kolte Patil Little Earth, Kiwale.',
+    metrics: [
+      { k: 'Identity & Residency', v: 'Passport, Valid Visa / OCI / PIO & PAN Card' },
+      { k: 'Banking Channel', v: 'NRE / NRO Account & FEMA-Compliant Remittance' },
+      { k: 'Remote Execution', v: 'Embassy / Consulate Attested Power of Attorney' },
+      { k: 'Developer Desk', v: 'Dedicated Kolte-Patil NRI Lounge & Virtual Tours' },
+    ],
+  },
 ];
 
 export const ARTICLES = [
@@ -505,6 +531,86 @@ export const ARTICLES = [
       {
         heading: 'Education, Healthcare & Everyday Convenience in Kiwale–PCMC',
         body: 'Families relocating to Little Earth Kiwale benefit from quick access to Symbiosis Skills & Open University (4 mins), MCA Stadium (7 mins), Dehu Road Railway Station (5 mins), and established schools and hospitals across Ravet, Punawale, and Nigdi.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-kiwale-vs-tathawade-wakad-projects',
+    category: 'Micro-Market Comparison',
+    readTime: '5 min read',
+    publishedAt: '2026-12-16',
+    title: 'Kolte Patil Little Earth, Kiwale vs Tathawade & Wakad: Township Value Comparison',
+    excerpt:
+      'Compare 25-acre township living at Little Earth Kiwale against standalone residential projects in Tathawade and Wakad across space, commute, and pricing.',
+    keyTakeaways: [
+      '25-acre gated scale with 800+ families vs. smaller standalone plots in Wakad & Tathawade.',
+      '1-minute Mumbai–Pune Expressway access while keeping Hinjewadi & Wakad within 15–20 mins.',
+      'Competitive 2, 2.5 & 3 BHK entry budgets (₹65L*+ to ₹1.10 Cr+*) with 21+ lifestyle amenities.',
+    ],
+    sections: [
+      {
+        heading: 'Open Green Scale vs. High-Density Urban Pockets',
+        body: 'Buyers comparing Tathawade, Wakad, and Kiwale often discover that Little Earth by Kolte-Patil offers significantly larger open landscapes, a 72-ft private boulevard, five clubhouse zones, and 21+ amenities at a more accessible price per sq. ft.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-kiwale-nri-home-buying-guide',
+    category: 'NRI Buyer Guide',
+    readTime: '5 min read',
+    publishedAt: '2026-12-17',
+    title: 'NRI Guide to Buying at Kolte Patil Little Earth, Kiwale, Pune',
+    excerpt:
+      'Everything NRIs need to know about buying 2, 2.5, or 3 BHK homes at Little Earth Kiwale—FEMA rules, NRE/NRO payments, POA, and Kolte-Patil NRI Lounge support.',
+    keyTakeaways: [
+      'FEMA-compliant documentation supported by Kolte-Patil’s dedicated NRI Lounge.',
+      'Virtual sample flat & masterplan walkthroughs available for overseas buyers.',
+      'Major Indian banks provide NRI home loan facilities subject to eligibility.',
+    ],
+    sections: [
+      {
+        heading: 'Seamless Remote Booking & Transparency via MahaRERA',
+        body: 'With building-wise MahaRERA registrations, listed developer governance (BSE/NSE), and virtual presentation support on +91-7744009295, Non-Resident Indians can evaluate floor plans, verify legal approvals, and book remotely with confidence.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-kiwale-sustainable-eco-township-features',
+    category: 'Sustainability & Design',
+    readTime: '4 min read',
+    publishedAt: '2026-12-18',
+    title: 'Eco-Conscious Living at Little Earth, Kiwale: Rainwater, Solar & Green Boulevard',
+    excerpt:
+      'Explore the environmental engineering behind Kolte Patil Little Earth—rainwater harvesting, solar energy, waste management, and the 72-ft green-way boulevard.',
+    keyTakeaways: [
+      'Integrated rainwater harvesting and solar energy utilization across common systems.',
+      '72-ft green-way boulevard, pocket parks, and central landscaped park.',
+      'Designed for natural cross-ventilation and lower long-term community operating footprints.',
+    ],
+    sections: [
+      {
+        heading: 'Built Around Long-Term Ecological & Community Health',
+        body: 'Little Earth by Kolte-Patil pairs modern apartment engineering with green-way pedestrian zones, native tree cover, rainwater recharge pits, and solar-assisted common area lighting for sustainable family living in PCMC.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-kiwale-cost-sheet-stamp-duty-registration-guide',
+    category: 'Cost Sheet & Finance',
+    readTime: '5 min read',
+    publishedAt: '2026-12-19',
+    title: 'Understanding Little Earth Kiwale Cost Sheet: Stamp Duty, GST & Payment Plan',
+    excerpt:
+      'A clear breakdown of agreement value, floor-rise, parking, GST, Maharashtra stamp duty, and construction-linked payment schedules at Little Earth Kiwale.',
+    keyTakeaways: [
+      'All-inclusive budgets include agreement value, statutory taxes, and society/club charges.',
+      'Construction-linked payment plans (CLP) align milestones with MahaRERA progress.',
+      'Use the interactive EMI calculator on the Price List page or call 7744009295 for an official cost sheet.',
+    ],
+    sections: [
+      {
+        heading: 'Transparent Cost Sheet Evaluation Before Booking',
+        body: 'Before finalizing your 2, 2.5, or 3 BHK unit at Little Earth Kiwale, request the official tower-specific cost sheet to review base rate, floor-rise, covered parking, Maharashtra stamp duty, registration, and applicable GST.',
       },
     ],
   },

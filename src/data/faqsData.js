@@ -119,4 +119,34 @@ export const FAQS = [
     q: 'How many clubhouses and open green spaces does Little Earth Kiwale have?',
     a: 'Little Earth spans 25 acres with five clubhouse zones, a 72-foot private green-way boulevard, a central landscaped park, jogging and cycling tracks, and 21+ indoor and outdoor lifestyle amenities.',
   },
+  {
+    category: 'Location & Connectivity',
+    q: 'How does Kolte Patil Little Earth, Kiwale compare with flats in Wakad and Tathawade?',
+    a: 'While Wakad and Tathawade offer dense urban pockets, Little Earth in Kiwale provides a 25-acre integrated township with 800+ residing families, 1-minute Mumbai–Pune Expressway access, and lower internal congestion while staying 12–18 minutes from Wakad and Tathawade.',
+  },
+  {
+    category: 'Amenities & Lifestyle',
+    q: 'Does Little Earth Kiwale have retail spaces and daily convenience stores inside the township?',
+    a: 'Yes, the township masterplan integrates a dedicated Shopping Plaza and internal retail convenience along the 72-ft boulevard, complementing supermarkets and dining options across Kiwale, Mamurdi, and Ravet.',
+  },
+  {
+    category: 'MahaRERA & Legal',
+    q: 'What documents are required for NRI homebuyers at Kolte Patil Little Earth, Kiwale?',
+    a: 'NRI buyers typically require a valid passport, OCI/PIO card or visa, PAN card, NRE/NRO bank statements, and an attested Power of Attorney (if executing remotely), supported by Kolte-Patil’s dedicated NRI Lounge.',
+  },
+  {
+    category: 'Configurations & Price',
+    q: 'What is the rental demand like for 2 and 3 BHK flats in Little Earth Kiwale?',
+    a: 'With 1-minute Expressway access, Symbiosis Skills University 4 minutes away, and Hinjewadi IT Park ~20 minutes away, Little Earth sees consistent tenant interest from IT, manufacturing, and university professionals.',
+  },
+  {
+    category: 'Amenities & Lifestyle',
+    q: 'Are pets and senior-citizen friendly walkways accommodated in Little Earth Kiwale?',
+    a: 'Yes. The 25-acre gated community features wide landscaped pathways, seating nooks, a central park, amphitheatre, and vehicle-free leisure pockets suitable for senior citizens and families.',
+  },
+  {
+    category: 'Configurations & Price',
+    q: 'What are the official site-visit timings and enquiry contact details for Little Earth Kiwale?',
+    a: 'The Little Earth site office at Sr. No. 19, Kiwale–Mamurdi Road, PCMC is open daily from 9:30 AM to 8:00 PM IST. Call or WhatsApp +91-7744009295 to schedule a guided tour or request the brochure.',
+  },
 ];

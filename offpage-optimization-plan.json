@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T07:44:56.829Z",
+  "generatedAt": "2026-12-20T07:18:48.350Z",
   "canonicalDomain": "https://littleearthbykoltepatil.com",
   "napCitation": {
     "name": "Little Earth by Kolte-Patil, Kiwale, Pimpri-Chinchwad",
@@ -182,6 +182,26 @@
       "anchor": "Schools and hospitals near Kolte Patil Little Earth Kiwale",
       "targetUrl": "https://littleearthbykoltepatil.com/articles/schools-hospitals-near-kolte-patil-little-earth-kiwale-pcmc",
       "intent": "Local Neighbourhood"
+    },
+    {
+      "anchor": "Kolte Patil Little Earth Kiwale vs Wakad and Tathawade",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-vs-tathawade-wakad-projects",
+      "intent": "Comparison / Consideration"
+    },
+    {
+      "anchor": "NRI buy flat in Kolte Patil Little Earth Kiwale Pune",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-nri-home-buying-guide",
+      "intent": "NRI / Outstation Buyers"
+    },
+    {
+      "anchor": "Kolte Patil Little Earth Kiwale eco friendly township features",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-sustainable-eco-township-features",
+      "intent": "Lifestyle & Sustainability"
+    },
+    {
+      "anchor": "Little Earth Kiwale cost sheet stamp duty GST payment plan",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-cost-sheet-stamp-duty-registration-guide",
+      "intent": "Transactional / Finance"
     }
   ]
 }

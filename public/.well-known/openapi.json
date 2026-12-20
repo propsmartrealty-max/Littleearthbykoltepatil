@@ -1,0 +1,67 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Kolte Patil Little Earth, Kiwale, PCMC — AI & Gemini Discovery API",
+    "version": "1.0.0",
+    "description": "Machine-readable endpoints for Gemini Extensions, Vertex AI Search, ChatGPT Actions, and AI agents querying Kolte Patil Little Earth, Kiwale, Pimpri-Chinchwad (PCMC), Pune.",
+    "contact": {
+      "name": "Little Earth by Kolte-Patil, Kiwale",
+      "url": "https://littleearthbykoltepatil.com/"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://littleearthbykoltepatil.com"
+    }
+  ],
+  "paths": {
+    "/llms-full.txt": {
+      "get": {
+        "operationId": "getLittleEarthKnowledgeBase",
+        "summary": "Get complete Markdown knowledge base for Kolte Patil Little Earth, Kiwale",
+        "responses": {
+          "200": {
+            "description": "Markdown knowledge base covering 2, 2.5 & 3 BHK specs, pricing, MahaRERA, amenities, connectivity, and FAQs.",
+            "content": {
+              "text/markdown": {
+                "schema": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/seo-master-manifest.json": {
+      "get": {
+        "operationId": "getLittleEarthMasterManifest",
+        "summary": "Get structured JSON manifest of all canonical URLs, articles, vlogs, micro-markets, and Kolte-Patil Pune portfolio",
+        "responses": {
+          "200": {
+            "description": "Structured JSON SEO & content manifest",
+            "content": {
+              "application/json": {
+                "schema": { "type": "object" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/feed.json": {
+      "get": {
+        "operationId": "getLittleEarthJsonFeed",
+        "summary": "Get JSON Feed 1.1 of all editorial guides and video walkthroughs for Little Earth Kiwale",
+        "responses": {
+          "200": {
+            "description": "JSON Feed 1.1 payload",
+            "content": {
+              "application/feed+json": {
+                "schema": { "type": "object" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

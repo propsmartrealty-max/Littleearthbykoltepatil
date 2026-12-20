@@ -14,6 +14,8 @@
     />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="Google-Extended" content="index, follow" />
+    <meta name="Google-CloudVertexBot" content="index, follow" />
     <meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <meta name="OAI-SearchBot" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <meta name="ChatGPT-User" content="index, follow" />
@@ -30,6 +32,7 @@
     <link rel="ai-catalog" href="/.well-known/ai-catalog.json" />
     <link rel="service-desc" type="application/json" href="/.well-known/ai-catalog.json" />
     <link rel="ard" href="/.well-known/ard.json" />
+    <link rel="openapi" type="application/json" href="/.well-known/openapi.json" />
     <link rel="alternate" type="text/markdown" title="Kolte Patil Little Earth Kiwale LLMs Guide" href="/llms.txt" />
     <link rel="alternate" type="text/markdown" title="Kolte Patil Little Earth Kiwale Complete AI Knowledge Base" href="/llms-full.txt" />
     <link rel="alternate" type="application/rss+xml" title="Little Earth by Kolte-Patil Kiwale RSS Feed" href="/rss.xml" />
@@ -432,6 +435,37 @@
                 { building: 'C14', rera: 'P52100054389' }
               ],
               verificationPortal: 'https://maharera.maharashtra.gov.in/'
+            })
+          });
+          navigator.modelContext.registerTool({
+            name: 'get_little_earth_connectivity',
+            description: 'Get verified drive times from Kolte Patil Little Earth, Kiwale, PCMC to Mumbai-Pune Expressway, Ravet, Punawale, Hinjewadi IT Park, and landmarks.',
+            inputSchema: { type: 'object', properties: {} },
+            execute: async () => ({
+              address: 'Sr. No. 19, Kiwale-Mamurdi Road, Kiwale, near MCA Stadium, PCMC, Pune 412101',
+              coordinates: { lat: 18.6746, lng: 73.7327 },
+              driveTimes: [
+                { landmark: 'Mumbai-Pune Expressway', time: '1 min' },
+                { landmark: 'Symbiosis Skills & Open University', time: '4 mins' },
+                { landmark: 'Dehu Road Railway Station', time: '5 mins' },
+                { landmark: 'MCA International Cricket Stadium', time: '7 mins' },
+                { landmark: 'Mukai Chowk (Ravet / Punawale)', time: '9 mins' },
+                { landmark: 'Hinjewadi IT Park (Phases 1-3)', time: '~20 mins' }
+              ]
+            })
+          });
+          navigator.modelContext.registerTool({
+            name: 'get_little_earth_ecosystem_overview',
+            description: 'Get Kolte-Patil Little Earth township scale, 21+ amenities, 5 clubhouses, and Pune real estate ecosystem summary.',
+            inputSchema: { type: 'object', properties: {} },
+            execute: async () => ({
+              townshipScale: '25 Acres',
+              residingFamilies: '800+',
+              clubhouses: 5,
+              amenitiesCount: '21+',
+              developer: 'Kolte-Patil Developers Ltd. (30+ Years, 26M+ sq. ft. delivered)',
+              knowledgeBaseUrl: 'https://littleearthbykoltepatil.com/llms-full.txt',
+              siteVisitPhone: '+91-7744009295'
             })
           });
         } catch (_) {}

@@ -39,6 +39,17 @@
         "Book a site visit for Kolte Patil Little Earth Kiwale",
         "Get official brochure and cost sheet for Little Earth Kiwale"
       ]
+    },
+    {
+      "identifier": "urn:air:littleearthbykoltepatil.com:api:openapi",
+      "displayName": "Little Earth Kiwale OpenAPI 3.1 Discovery Spec",
+      "type": "application/openapi+json",
+      "url": "https://littleearthbykoltepatil.com/.well-known/openapi.json",
+      "description": "OpenAPI 3.1 specification for Gemini Extensions, Vertex AI, and AI agent tool-use against Little Earth Kiwale machine-readable endpoints.",
+      "representativeQueries": [
+        "Fetch structured data for Kolte Patil Little Earth Kiwale",
+        "Query Little Earth Kiwale JSON feed and master manifest"
+      ]
     }
   ]
 }

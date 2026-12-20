@@ -481,13 +481,30 @@ if (rootRoute) {
   fs.writeFileSync(path.join(distDir, 'index.html'), rootHtml);
 }
 
+const fitSerpTitle = (raw) => {
+  const s = String(raw).replace(/\s+/g, ' ').trim();
+  if (s.length <= 70) return s;
+  const head = s.split('|')[0].trim();
+  if (head.length <= 49) return `${head} | Little Earth Kiwale`;
+  if (head.length <= 70) return head;
+  return head.slice(0, 69).replace(/\s+\S*$/, '').trim();
+};
+
+const fitSerpDesc = (raw) => {
+  const s = String(raw).replace(/\s+/g, ' ').trim();
+  if (s.length <= 158) return s;
+  return s.slice(0, 155).replace(/\s+\S*$/, '').trim() + '...';
+};
+
 for (const route of ROUTES.filter((r) => r.slug)) {
   const url = `${base}/${route.slug}`;
+  const serpTitle = fitSerpTitle(route.title);
+  const serpDesc = fitSerpDesc(route.description);
   let html = templateHtml
-    .replace(/<title>[\s\S]*?<\/title>/i, `<title>${route.title}</title>`)
+    .replace(/<title>[\s\S]*?<\/title>/i, `<title>${serpTitle}</title>`)
     .replace(
       /<meta\s+name="description"\s+content="[^"]*"\s*\/?>/i,
-      `<meta name="description" content="${route.description}" />`
+      `<meta name="description" content="${serpDesc}" />`
     )
     .replace(
       /<link\s+rel="canonical"\s+href="[^"]*"\s*\/?>/i,

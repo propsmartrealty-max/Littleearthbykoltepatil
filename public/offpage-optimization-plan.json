@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T07:18:48.350Z",
+  "generatedAt": "2026-12-20T07:24:39.067Z",
   "canonicalDomain": "https://littleearthbykoltepatil.com",
   "napCitation": {
     "name": "Little Earth by Kolte-Patil, Kiwale, Pimpri-Chinchwad",
@@ -202,6 +202,26 @@
       "anchor": "Little Earth Kiwale cost sheet stamp duty GST payment plan",
       "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-cost-sheet-stamp-duty-registration-guide",
       "intent": "Transactional / Finance"
+    },
+    {
+      "anchor": "Kolte Patil Developers Pune legacy & delivered projects",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-developers-pune-30-year-legacy-track-record",
+      "intent": "Brand Authority"
+    },
+    {
+      "anchor": "Kolte Patil 24K luxury vs Little Earth Kiwale Pune",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-24k-luxury-vs-little-earth-township-living",
+      "intent": "Ecosystem Comparison"
+    },
+    {
+      "anchor": "Kolte Patil ongoing and delivered projects in Pune",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-pune-projects-west-pune-vs-east-pune-guide",
+      "intent": "Portfolio Discovery"
+    },
+    {
+      "anchor": "Kolte Patil NRI Lounge bank tie ups & digital booking Pune",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-customer-care-nri-lounge-digital-booking-ecosystem",
+      "intent": "Service & Trust"
     }
   ]
 }

@@ -70,6 +70,48 @@ export const KOLTE_PATIL_PORTFOLIO = [
     typology: 'Grade-A Retail & Office Spaces',
     url: 'https://www.koltepatil.com/pune/commercial-properties',
   },
+  {
+    name: '24K Sereno & 24K Altura',
+    location: 'Baner, West Pune',
+    segment: '24K Luxury',
+    typology: 'Ultra-Luxury 3 & 4 BHK Baner Residences',
+    url: 'https://www.koltepatil.com/pune/residential-properties',
+  },
+  {
+    name: 'Three Jewels & Equa',
+    location: 'Katraj & Wagholi, Pune',
+    segment: 'Pune Residential',
+    typology: '2 & 3 BHK Family Communities',
+    url: 'https://www.koltepatil.com/pune/residential-properties',
+  },
+  {
+    name: 'Green Olive, Western Avenue & IVA',
+    location: 'Hinjewadi & Wakad, West Pune',
+    segment: 'Pune Residential',
+    typology: 'Delivered West Pune IT-Corridor Landmarks',
+    url: 'https://www.koltepatil.com/pune/residential-properties',
+  },
+  {
+    name: 'Stargaze & Tuscan Estate',
+    location: 'Bavdhan & Kharadi, Pune',
+    segment: 'Pune Residential',
+    typology: 'Established Gated Communities in East & West Pune',
+    url: 'https://www.koltepatil.com/pune/residential-properties',
+  },
+  {
+    name: 'Giga & K52 Commercial',
+    location: 'Viman Nagar & Koregaon Park Annexe, Pune',
+    segment: 'Commercial',
+    typology: 'Boutique Commercial & Business Suites',
+    url: 'https://www.koltepatil.com/pune/commercial-properties',
+  },
+  {
+    name: 'Verge & Alora Redevelopment',
+    location: 'Western & Central Suburbs, Mumbai',
+    segment: 'Mumbai & Navi Mumbai',
+    typology: 'Urban Redevelopment & Modern Apartments',
+    url: 'https://www.koltepatil.com/mumbai/residential-properties',
+  },
 ];
 
 export const WEST_PUNE_MICRO_MARKETS = [
@@ -154,5 +196,21 @@ export const ECOSYSTEM_PILLARS = [
   {
     title: 'Creation, Not Construction',
     desc: 'Over three decades of engineering quality, sustainable green-building standards, and long-term community management across Pune.',
+  },
+  {
+    title: 'Integrated Township Mastery',
+    desc: 'Proven scale across 25-acre Little Earth (Kiwale) and 400+ acre Life Republic (Hinjewadi)—delivering self-sustained social infrastructure.',
+  },
+  {
+    title: '24K Luxury & Commercial Pedigree',
+    desc: 'Spanning ultra-luxury 24K residences in Baner, Bavdhan & Pimple Nilakh alongside Grade-A commercial hubs in Kharadi and Wakad.',
+  },
+  {
+    title: 'Digital-First Buyer & Handover Support',
+    desc: 'Transparent cost sheets, digital booking workflows, construction updates, and structured society handover governance.',
+  },
+  {
+    title: 'Multi-City Listed Governance',
+    desc: 'Publicly listed on BSE & NSE with audited disclosures across Pune, Mumbai, Navi Mumbai, and Bengaluru developments.',
   },
 ];

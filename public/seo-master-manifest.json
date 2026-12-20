@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-20T07:18:48.363Z",
+  "generatedAt": "2026-12-20T07:24:39.080Z",
   "domain": "https://littleearthbykoltepatil.com",
   "totals": {
-    "canonicalUrls": 52,
-    "articles": 20,
-    "researchArtifacts": 12,
+    "canonicalUrls": 56,
+    "articles": 24,
+    "researchArtifacts": 14,
     "vlogs": 4,
     "directoryCitations": 6,
     "westPuneMicroMarkets": 9,
-    "koltePatilPortfolioProjects": 9
+    "koltePatilPortfolioProjects": 15
   },
   "canonicalUrls": [
     "https://littleearthbykoltepatil.com/",
@@ -62,6 +62,10 @@
     "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-nri-home-buying-guide",
     "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-sustainable-eco-township-features",
     "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-cost-sheet-stamp-duty-registration-guide",
+    "https://littleearthbykoltepatil.com/articles/kolte-patil-developers-pune-30-year-legacy-track-record",
+    "https://littleearthbykoltepatil.com/articles/kolte-patil-24k-luxury-vs-little-earth-township-living",
+    "https://littleearthbykoltepatil.com/articles/kolte-patil-pune-projects-west-pune-vs-east-pune-guide",
+    "https://littleearthbykoltepatil.com/articles/kolte-patil-customer-care-nri-lounge-digital-booking-ecosystem",
     "https://littleearthbykoltepatil.com/maharera-faqs"
   ],
   "westPuneMicroMarkets": [
@@ -238,6 +242,26 @@
       "title": "Understanding Little Earth Kiwale Cost Sheet: Stamp Duty, GST & Payment Plan",
       "category": "Cost Sheet & Finance",
       "url": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-cost-sheet-stamp-duty-registration-guide"
+    },
+    {
+      "title": "Kolte-Patil Developers Pune: 30+ Years, 26M+ Sq.Ft. Delivered & Brand Trust",
+      "category": "Kolte-Patil Ecosystem",
+      "url": "https://littleearthbykoltepatil.com/articles/kolte-patil-developers-pune-30-year-legacy-track-record"
+    },
+    {
+      "title": "Kolte-Patil 24K Luxury vs. Little Earth Township Living: Choosing Your Pune Home",
+      "category": "Kolte-Patil Ecosystem",
+      "url": "https://littleearthbykoltepatil.com/articles/kolte-patil-24k-luxury-vs-little-earth-township-living"
+    },
+    {
+      "title": "Kolte-Patil Projects in Pune: West Pune (Kiwale & Hinjewadi) vs. East Pune",
+      "category": "Kolte-Patil Ecosystem",
+      "url": "https://littleearthbykoltepatil.com/articles/kolte-patil-pune-projects-west-pune-vs-east-pune-guide"
+    },
+    {
+      "title": "Kolte-Patil NRI Lounge, Bank Tie-Ups & Digital Booking Ecosystem at Little Earth",
+      "category": "Kolte-Patil Ecosystem",
+      "url": "https://littleearthbykoltepatil.com/articles/kolte-patil-customer-care-nri-lounge-digital-booking-ecosystem"
     }
   ],
   "vlogs": [
@@ -504,10 +528,50 @@
       "sectionId": "articles",
       "schemaType": "BlogPosting + BreadcrumbList",
       "summary": "Agreement value, floor-rise, GST, Maharashtra stamp duty & CLP schedule."
+    },
+    {
+      "cluster": "Kolte-Patil 30-Year Pune Legacy",
+      "intent": "Brand Authority",
+      "primaryKeyword": "Kolte Patil Developers Pune legacy & delivered projects",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-developers-pune-30-year-legacy-track-record",
+      "path": "/articles/kolte-patil-developers-pune-30-year-legacy-track-record",
+      "sectionId": "kolte-patil-ecosystem",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "30+ years Pune real estate legacy, 26M+ sq.ft. delivered & BSE/NSE trust."
+    },
+    {
+      "cluster": "24K Luxury vs Little Earth",
+      "intent": "Ecosystem Comparison",
+      "primaryKeyword": "Kolte Patil 24K luxury vs Little Earth Kiwale Pune",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-24k-luxury-vs-little-earth-township-living",
+      "path": "/articles/kolte-patil-24k-luxury-vs-little-earth-township-living",
+      "sectionId": "kolte-patil-ecosystem",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "Comparing 24K Baner/Bavdhan luxury against 25-acre Little Earth township."
+    },
+    {
+      "cluster": "Kolte-Patil West vs East Pune",
+      "intent": "Portfolio Discovery",
+      "primaryKeyword": "Kolte Patil ongoing and delivered projects in Pune",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-pune-projects-west-pune-vs-east-pune-guide",
+      "path": "/articles/kolte-patil-pune-projects-west-pune-vs-east-pune-guide",
+      "sectionId": "kolte-patil-ecosystem",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "West Pune (Kiwale, Hinjewadi, Wakad, Baner) vs East Pune (Kharadi, Wagholi)."
+    },
+    {
+      "cluster": "NRI Lounge & Digital Booking",
+      "intent": "Service & Trust",
+      "primaryKeyword": "Kolte Patil NRI Lounge bank tie ups & digital booking Pune",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-customer-care-nri-lounge-digital-booking-ecosystem",
+      "path": "/articles/kolte-patil-customer-care-nri-lounge-digital-booking-ecosystem",
+      "sectionId": "kolte-patil-ecosystem",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "NRI Lounge support, SBI/HDFC/ICICI/Axis loans & MahaRERA governance."
     }
   ],
   "offpagePlan": {
-    "generatedAt": "2026-12-20T07:18:48.350Z",
+    "generatedAt": "2026-12-20T07:24:39.067Z",
     "canonicalDomain": "https://littleearthbykoltepatil.com",
     "napCitation": {
       "name": "Little Earth by Kolte-Patil, Kiwale, Pimpri-Chinchwad",
@@ -710,6 +774,26 @@
         "anchor": "Little Earth Kiwale cost sheet stamp duty GST payment plan",
         "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-cost-sheet-stamp-duty-registration-guide",
         "intent": "Transactional / Finance"
+      },
+      {
+        "anchor": "Kolte Patil Developers Pune legacy & delivered projects",
+        "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-developers-pune-30-year-legacy-track-record",
+        "intent": "Brand Authority"
+      },
+      {
+        "anchor": "Kolte Patil 24K luxury vs Little Earth Kiwale Pune",
+        "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-24k-luxury-vs-little-earth-township-living",
+        "intent": "Ecosystem Comparison"
+      },
+      {
+        "anchor": "Kolte Patil ongoing and delivered projects in Pune",
+        "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-pune-projects-west-pune-vs-east-pune-guide",
+        "intent": "Portfolio Discovery"
+      },
+      {
+        "anchor": "Kolte Patil NRI Lounge bank tie ups & digital booking Pune",
+        "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-customer-care-nri-lounge-digital-booking-ecosystem",
+        "intent": "Service & Trust"
       }
     ]
   }

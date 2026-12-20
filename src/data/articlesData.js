@@ -155,6 +155,32 @@ export const RESEARCH_ARTIFACTS = [
       { k: 'Developer Desk', v: 'Dedicated Kolte-Patil NRI Lounge & Virtual Tours' },
     ],
   },
+  {
+    id: 'kolte-patil-pune-footprint-matrix',
+    tag: 'Kolte-Patil Footprint Artifact',
+    title: 'Kolte-Patil Pune & Multi-City Portfolio Matrix',
+    summary:
+      'Overview of Kolte-Patil’s integrated townships, 24K luxury residences, and commercial landmarks across Pune, Mumbai, and Bengaluru.',
+    metrics: [
+      { k: 'West Pune Townships', v: 'Little Earth (Kiwale) & Life Republic (Hinjewadi)' },
+      { k: '24K Luxury Segment', v: 'Stargaze, Manor, Opula, Atria, Grazio, Sereno, Altura' },
+      { k: 'East & South Pune', v: 'Tuscan Estate, Springshire, Equa & Three Jewels' },
+      { k: 'Commercial Hubs', v: 'City Vista (Kharadi), City Avenue (Wakad), Giga & K52' },
+    ],
+  },
+  {
+    id: 'kolte-patil-digital-nri-service-ecosystem',
+    tag: 'Governance & Service Artifact',
+    title: 'Kolte-Patil Listed Governance, Banking & NRI Service Ecosystem',
+    summary:
+      'Institutional trust pillars supporting homebuyers from initial virtual tour through MahaRERA handover.',
+    metrics: [
+      { k: 'Exchange Listing', v: 'BSE & NSE Listed Real Estate Developer (30+ Years)' },
+      { k: 'Delivery Scale', v: '26M+ Sq. Ft. Delivered Across 50+ Landmarks' },
+      { k: 'NRI & Global Support', v: 'Dedicated NRI Lounge (UAE, US, UK, SG, Europe)' },
+      { k: 'Banking & Legal', v: 'SBI, HDFC, ICICI, Axis Tie-Ups & MahaRERA Disclosures' },
+    ],
+  },
 ];
 
 export const ARTICLES = [
@@ -611,6 +637,86 @@ export const ARTICLES = [
       {
         heading: 'Transparent Cost Sheet Evaluation Before Booking',
         body: 'Before finalizing your 2, 2.5, or 3 BHK unit at Little Earth Kiwale, request the official tower-specific cost sheet to review base rate, floor-rise, covered parking, Maharashtra stamp duty, registration, and applicable GST.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-developers-pune-30-year-legacy-track-record',
+    category: 'Kolte-Patil Ecosystem',
+    readTime: '5 min read',
+    publishedAt: '2026-12-20',
+    title: 'Kolte-Patil Developers Pune: 30+ Years, 26M+ Sq.Ft. Delivered & Brand Trust',
+    excerpt:
+      'How Kolte-Patil’s 30+ year Pune track record, BSE/NSE listing, and 50+ landmark developments strengthen buyer confidence at Little Earth, Kiwale.',
+    keyTakeaways: [
+      '30+ years of Pune real estate leadership with 26M+ sq. ft. delivered.',
+      'Publicly listed on BSE & NSE with audited governance and MahaRERA transparency.',
+      'Flagship Pune portfolio spanning Little Earth (Kiwale), Life Republic, and 24K Luxury.',
+    ],
+    sections: [
+      {
+        heading: 'Creation, Not Construction Across Pune Real Estate',
+        body: 'Guided by its philosophy of "Creation, not Construction," Kolte-Patil Developers Ltd. has shaped residential and commercial skylines across Pune, Mumbai, Navi Mumbai, and Bengaluru. For homebuyers at Little Earth in Kiwale, this institutional pedigree translates into reliable construction quality and long-term community stewardship.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-24k-luxury-vs-little-earth-township-living',
+    category: 'Kolte-Patil Ecosystem',
+    readTime: '4 min read',
+    publishedAt: '2026-12-20',
+    title: 'Kolte-Patil 24K Luxury vs. Little Earth Township Living: Choosing Your Pune Home',
+    excerpt:
+      'Comparing Kolte-Patil’s ultra-luxury 24K residences in Baner, Bavdhan & Pimple Nilakh with family-focused 25-acre township living at Little Earth, Kiwale.',
+    keyTakeaways: [
+      '24K Luxury (Stargaze, Manor, Sereno, Altura) focuses on bespoke 3 & 4 BHK residences.',
+      'Little Earth (Kiwale) delivers accessible 2, 2.5 & 3 BHK homes inside a 25-acre township.',
+      'Both benefit from Kolte-Patil’s engineering standards, bank tie-ups & NRI Lounge.',
+    ],
+    sections: [
+      {
+        heading: 'Matching Kolte-Patil Segments to Your Family Goals',
+        body: 'Whether upgrading to a 24K luxury residence in Baner or Pimple Nilakh or choosing a vibrant 25-acre township in Kiwale with 800+ families and 21+ amenities, Kolte-Patil’s Pune portfolio covers every residential milestone.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-pune-projects-west-pune-vs-east-pune-guide',
+    category: 'Kolte-Patil Ecosystem',
+    readTime: '5 min read',
+    publishedAt: '2026-12-20',
+    title: 'Kolte-Patil Projects in Pune: West Pune (Kiwale & Hinjewadi) vs. East Pune',
+    excerpt:
+      'Explore Kolte-Patil’s complete Pune footprint—Little Earth (Kiwale), Life Republic (Hinjewadi), Western Avenue (Wakad), Springshire (Wagholi) & City Vista (Kharadi).',
+    keyTakeaways: [
+      'West Pune anchors: Little Earth (Kiwale), Life Republic (Hinjewadi), 24K Baner & Bavdhan.',
+      'East & South Pune anchors: Tuscan Estate & City Vista (Kharadi), Springshire, Three Jewels.',
+      'Kiwale stands out for 1-minute Mumbai–Pune Expressway access and PCMC connectivity.',
+    ],
+    sections: [
+      {
+        heading: 'A City-Wide Real Estate Ecosystem Across Pune',
+        body: 'Kolte-Patil maintains deep roots across both West Pune’s IT/Expressway corridor (Kiwale, Mamurdi, Hinjewadi, Wakad, Baner, Bavdhan) and East/South Pune (Kharadi, Wagholi, Viman Nagar, Katraj), giving buyers unmatched intra-city flexibility.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-customer-care-nri-lounge-digital-booking-ecosystem',
+    category: 'Kolte-Patil Ecosystem',
+    readTime: '4 min read',
+    publishedAt: '2026-12-20',
+    title: 'Kolte-Patil NRI Lounge, Bank Tie-Ups & Digital Booking Ecosystem at Little Earth',
+    excerpt:
+      'How Kolte-Patil’s NRI Lounge, pre-approved banking partners, and transparent MahaRERA disclosures simplify buying at Little Earth, Kiwale.',
+    keyTakeaways: [
+      'Dedicated NRI Lounge supporting buyers across UAE, US, UK, Singapore & Europe.',
+      'Pre-approved home loan tie-ups with SBI, HDFC, ICICI & Axis Bank.',
+      'Direct site-visit scheduling, cost sheet requests & virtual tours on +91-7744009295.',
+    ],
+    sections: [
+      {
+        heading: 'End-to-End Support From Site Visit to Possession',
+        body: 'From initial virtual or in-person sample flat walkthroughs to bank loan sanction, MahaRERA verification, and society handover, the Kolte-Patil ecosystem streamlines every stage of homeownership.',
       },
     ],
   },

@@ -149,4 +149,34 @@ export const FAQS = [
     q: 'What are the official site-visit timings and enquiry contact details for Little Earth Kiwale?',
     a: 'The Little Earth site office at Sr. No. 19, Kiwale–Mamurdi Road, PCMC is open daily from 9:30 AM to 8:00 PM IST. Call or WhatsApp +91-7744009295 to schedule a guided tour or request the brochure.',
   },
+  {
+    category: 'Kolte-Patil Ecosystem',
+    q: 'How long has Kolte-Patil Developers been building in Pune and how much has it delivered?',
+    a: 'Kolte-Patil Developers Ltd. has over 30 years of Pune real estate legacy, with 26M+ sq. ft. delivered across 50+ landmark residential and commercial developments and is publicly listed on BSE and NSE.',
+  },
+  {
+    category: 'Kolte-Patil Ecosystem',
+    q: 'Which are Kolte-Patil’s delivered residential projects in West Pune near Hinjewadi and Wakad?',
+    a: 'In West Pune, Kolte-Patil’s ecosystem includes Little Earth (Kiwale), Life Republic (Hinjewadi–Marunji), Green Olive (Hinjewadi), Western Avenue and IVA (Wakad), Stargaze (Bavdhan), and 24K luxury towers in Baner and Pimple Nilakh.',
+  },
+  {
+    category: 'Kolte-Patil Ecosystem',
+    q: 'What is the difference between Kolte-Patil 24K Luxury and Little Earth by Kolte-Patil?',
+    a: '24K is Kolte-Patil’s ultra-luxury line (3 & 4 BHK residences in Baner, Bavdhan, Pimple Nilakh, and Kharadi), whereas Little Earth in Kiwale offers 2, 2.5 & 3 BHK homes inside an accessible 25-acre family township.',
+  },
+  {
+    category: 'Kolte-Patil Ecosystem',
+    q: 'Does Kolte-Patil also develop commercial properties in Pune?',
+    a: 'Yes. Kolte-Patil’s commercial portfolio in Pune includes Grade-A retail and office developments such as City Vista (Kharadi), City Avenue (Wakad), Florence, Giga (Viman Nagar), and K52.',
+  },
+  {
+    category: 'Kolte-Patil Ecosystem',
+    q: 'Which cities are part of the wider Kolte-Patil real estate ecosystem?',
+    a: 'Beyond its flagship Pune base, Kolte-Patil develops residential and redevelopment communities across Mumbai (Vivere, Serenova, Alora, Verge), Navi Mumbai (La Vita), and Bengaluru (Lakeside24, Exente, Raaga, Mirabilis).',
+  },
+  {
+    category: 'Kolte-Patil Ecosystem',
+    q: 'How does Kolte-Patil support post-booking customer care and transparent compliance?',
+    a: 'Kolte-Patil maintains building-wise MahaRERA disclosures, six-monthly compliance reports, pre-approved bank tie-ups (SBI, HDFC, ICICI, Axis), and a dedicated NRI Lounge for global homebuyers.',
+  },
 ];

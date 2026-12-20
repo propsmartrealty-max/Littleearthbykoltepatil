@@ -90,7 +90,7 @@ A: Call or WhatsApp +91-7744009295 (9:30 AM – 8:00 PM IST) or submit an enquir
 
 ## 8. Programmatic Editorial Guides & Research Artifacts
 
-- **Articles Hub**: https://littleearthbykoltepatil.com/articles (20 in-depth guides & 12 research artifacts)
+- **Articles Hub**: https://littleearthbykoltepatil.com/articles (24 in-depth guides & 14 research artifacts)
 - [Possession Timeline & Construction Status](https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-possession-construction-status)
 - [Little Earth Kiwale Review: Pros, Cons & Resident Feedback](https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-reviews-pros-cons-buyer-feedback)
 - [2 BHK Flats in Little Earth Kiwale: Carpet Area & Price](https://littleearthbykoltepatil.com/articles/2-bhk-flats-in-little-earth-kiwale-floor-plan-price-guide)
@@ -101,8 +101,21 @@ A: Call or WhatsApp +91-7744009295 (9:30 AM – 8:00 PM IST) or submit an enquir
 - [NRI Guide to Buying at Little Earth Kiwale](https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-nri-home-buying-guide)
 - [Eco-Conscious Living: Rainwater, Solar & Green Boulevard](https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-sustainable-eco-township-features)
 - [Cost Sheet, Stamp Duty, GST & Payment Plan Guide](https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-cost-sheet-stamp-duty-registration-guide)
+- [Kolte-Patil Developers Pune: 30+ Year Legacy & Track Record](https://littleearthbykoltepatil.com/articles/kolte-patil-developers-pune-30-year-legacy-track-record)
+- [Kolte-Patil 24K Luxury vs. Little Earth Township Living](https://littleearthbykoltepatil.com/articles/kolte-patil-24k-luxury-vs-little-earth-township-living)
+- [Kolte-Patil Projects in Pune: West Pune vs. East Pune](https://littleearthbykoltepatil.com/articles/kolte-patil-pune-projects-west-pune-vs-east-pune-guide)
+- [Kolte-Patil NRI Lounge, Bank Tie-Ups & Digital Booking](https://littleearthbykoltepatil.com/articles/kolte-patil-customer-care-nri-lounge-digital-booking-ecosystem)
 
-## 9. Machine-Readable APIs & Feeds
+## 9. Kolte-Patil Pune & Multi-City Ecosystem
+
+- **Track Record**: 30+ years | 26M+ sq. ft. delivered | 50+ landmark developments | BSE & NSE listed
+- **West Pune Townships & Residential**: Little Earth (Kiwale), Life Republic (Hinjewadi–Marunji), Green Olive (Hinjewadi), Western Avenue & IVA (Wakad), Stargaze (Bavdhan)
+- **24K Luxury**: 24K Stargaze, 24K Manor, 24K Opula, 24K Atria, 24K Grazio, 24K Sereno, 24K Altura (Baner, Bavdhan, Pimple Nilakh, Kharadi)
+- **East & South Pune**: Tuscan Estate (Kharadi), Springshire & Equa (Wagholi), Three Jewels (Katraj)
+- **Commercial**: City Vista (Kharadi), City Avenue (Wakad), Florence, Giga (Viman Nagar), K52
+- **Mumbai, Navi Mumbai & Bengaluru**: Vivere, Serenova, Alora, Verge, La Vita, Lakeside24, Exente, Raaga, Mirabilis
+
+## 10. Machine-Readable APIs & Feeds
 
 - **OpenAPI 3.1 Spec**: https://littleearthbykoltepatil.com/.well-known/openapi.json
 - **ARD 1.0 / AI Catalog**: https://littleearthbykoltepatil.com/.well-known/ard.json

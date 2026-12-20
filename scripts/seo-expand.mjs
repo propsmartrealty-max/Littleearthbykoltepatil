@@ -50,6 +50,7 @@ const masterManifest = {
   directoryCitations: PUNE_DIRECTORY_ENTRIES,
   offPageKeywordClusters: GOOGLE_CONTENT_PLAN,
   offpagePlan,
+  geminiAiSearchBriefsEndpoint: `${base}/gemini-ai-search-briefs.json`,
 };
 
 const json = JSON.stringify(masterManifest, null, 2);
@@ -60,6 +61,12 @@ console.log(
   `Step 2: Generated seo-master-manifest.json (${urls.length} URLs, ${ARTICLES.length} articles, ${VLOGS.length} vlogs).`
 );
 
-// 3. Propagate across Google (GSC + Indexing API) & IndexNow
-console.log('Step 3: Propagating across Google Search Console, Google Indexing API & IndexNow...');
+// 3. Refresh Gemini AI Search Briefs when GEMINI_API_KEY is configured
+if (process.env.GEMINI_API_KEY) {
+  console.log('Step 3: Refreshing Gemini AI Search Briefs via gemini-3.5-flash-lite...');
+  execSync('npm run seo:gemini', { stdio: 'inherit' });
+}
+
+// 4. Propagate across Google (GSC + Indexing API) & IndexNow
+console.log('Step 4: Propagating across Google Search Console, Google Indexing API & IndexNow...');
 execSync('npm run seo:ops', { stdio: 'inherit' });

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T07:24:39.080Z",
+  "generatedAt": "2026-12-20T17:27:22.673Z",
   "domain": "https://littleearthbykoltepatil.com",
   "totals": {
     "canonicalUrls": 56,
@@ -571,7 +571,7 @@
     }
   ],
   "offpagePlan": {
-    "generatedAt": "2026-12-20T07:24:39.067Z",
+    "generatedAt": "2026-12-20T17:27:22.658Z",
     "canonicalDomain": "https://littleearthbykoltepatil.com",
     "napCitation": {
       "name": "Little Earth by Kolte-Patil, Kiwale, Pimpri-Chinchwad",
@@ -796,5 +796,6 @@
         "intent": "Service & Trust"
       }
     ]
-  }
+  },
+  "geminiAiSearchBriefsEndpoint": "https://littleearthbykoltepatil.com/gemini-ai-search-briefs.json"
 }

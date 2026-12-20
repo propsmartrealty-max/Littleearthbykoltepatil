@@ -62,6 +62,22 @@
           }
         }
       }
+    },
+    "/gemini-ai-search-briefs.json": {
+      "get": {
+        "operationId": "getLittleEarthGeminiBriefs",
+        "summary": "Get Gemini-calibrated entity summary and AI citation answers for Kolte Patil Little Earth, Kiwale",
+        "responses": {
+          "200": {
+            "description": "Gemini AI Search & GEO citation briefs JSON",
+            "content": {
+              "application/json": {
+                "schema": { "type": "object" }
+              }
+            }
+          }
+        }
+      }
     }
   }
 }

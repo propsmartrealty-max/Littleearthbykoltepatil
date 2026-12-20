@@ -1,0 +1,56 @@
+name: Enterprise SEO, Gemini & Indexing Sync
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '0 3 * * 1'
+  workflow_dispatch:
+
+jobs:
+  seo-infra-sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build production & 56-URL SSR SEO artifacts
+        run: npm run build
+
+      - name: Refresh Gemini AI Search Briefs (when GEMINI_API_KEY secret is set)
+        if: ${{ secrets.GEMINI_API_KEY != '' }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: npm run seo:gemini
+
+      - name: Propagate Sitemaps & URLs to GSC, Google Indexing API & IndexNow
+        env:
+          GSC_SA_JSON: ${{ secrets.GSC_SA_JSON }}
+        run: |
+          if [ -n "$GSC_SA_JSON" ]; then
+            echo "$GSC_SA_JSON" > /tmp/gsc-sa.json
+            GSC_SA_JSON_PATH=/tmp/gsc-sa.json npm run seo:ops
+            rm -f /tmp/gsc-sa.json
+          else
+            npm run seo:ops
+          fi
+
+      - name: Purge Cloudflare Edge Cache (when CF_API_TOKEN & CF_ZONE_ID are set)
+        if: ${{ secrets.CF_API_TOKEN != '' && secrets.CF_ZONE_ID != '' }}
+        env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ZONE_ID: ${{ secrets.CF_ZONE_ID }}
+        run: |
+          curl -fsS -X POST "https://api.cloudflare.com/client/v4/zones/${CF_ZONE_ID}/purge_cache" \
+            -H "Authorization: Bearer ${CF_API_TOKEN}" \
+            -H "Content-Type: application/json" \
+            --data '{"purge_everything":true}'

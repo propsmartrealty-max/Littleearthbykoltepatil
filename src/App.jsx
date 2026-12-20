@@ -60,6 +60,8 @@ function WhatsAppIcon({ size = 16 }) {
   );
 }
 
+const toWebp = (src) => (src ? src.replace(/\.(jpe?g|png)$/i, '.webp') : src);
+
 const SECTIONS = [
   { id: 'top', path: '/', label: 'Home', title: 'Kolte Patil Little Earth, Kiwale | Little Earth by Kolte Patil, Kiwale, PCMC — 2, 2.5 & 3 BHK Flats' },
   { id: 'overview', path: '/overview', label: 'Overview', title: 'Project Overview | Kolte Patil Little Earth, Kiwale, PCMC' },
@@ -417,7 +419,9 @@ export default function App() {
       {/* Hero Section with Ken Burns Motion & Animated Counters */}
       <section id="top" className="hero">
         <picture>
+          <source media="(max-width: 767px)" type="image/webp" srcSet={toWebp(ASSETS.hero.mobile)} />
           <source media="(max-width: 767px)" srcSet={ASSETS.hero.mobile} />
+          <source type="image/webp" srcSet={toWebp(ASSETS.hero.desktop)} />
           <img
             src={ASSETS.hero.desktop}
             alt="Kolte Patil Little Earth, Kiwale, PCMC — 25-Acre Integrated Residential Township"
@@ -530,13 +534,16 @@ export default function App() {
         <div className="container overview-grid">
           <Reveal variant="left">
             <div className="photo-frame">
-              <img
-                src={elevationPhoto.src}
-                alt={`Kolte Patil Little Earth, Kiwale, PCMC — ${elevationPhoto.title}: ${elevationPhoto.caption}`}
-                width="640"
-                height="440"
-                decoding="async"
-              />
+              <picture>
+                <source type="image/webp" srcSet={toWebp(elevationPhoto.src)} />
+                <img
+                  src={elevationPhoto.src}
+                  alt={`Kolte Patil Little Earth, Kiwale, PCMC — ${elevationPhoto.title}: ${elevationPhoto.caption}`}
+                  width="640"
+                  height="440"
+                  decoding="async"
+                />
+              </picture>
               <div className="visual-caption">
                 <span style={{ textTransform: 'capitalize' }}>{elevationPhoto.title}</span>
                 <span style={{ color: '#DFAF7E', fontWeight: 600 }}>800+ Families</span>
@@ -657,14 +664,17 @@ export default function App() {
                   tabIndex={0}
                   onKeyDown={(e) => e.key === 'Enter' && openLightbox(filteredGallery, idx)}
                 >
-                  <img
-                    src={g.src}
-                    alt={`Kolte Patil Little Earth, Kiwale ${g.category} (${g.title}) — ${g.caption}`}
-                    width="400"
-                    height="300"
-                    loading="lazy"
-                    decoding="async"
-                  />
+                  <picture>
+                    <source type="image/webp" srcSet={toWebp(g.src)} />
+                    <img
+                      src={g.src}
+                      alt={`Kolte Patil Little Earth, Kiwale ${g.category} (${g.title}) — ${g.caption}`}
+                      width="400"
+                      height="300"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </picture>
                   <div className="gallery-overlay">
                     <div>
                       <div className="gallery-cat">{g.category}</div>
@@ -694,16 +704,19 @@ export default function App() {
           {ASSETS.masterplan && (
             <Reveal variant="scale" delay={80}>
               <div className="masterplan-card" style={{ marginTop: '2rem' }}>
-                <img
-                  src={ASSETS.masterplan.src}
-                  alt={`Kolte Patil Little Earth, Kiwale, PCMC Masterplan Layout — ${ASSETS.masterplan.caption}`}
-                  className="masterplan-img"
-                  width="800"
-                  height="533"
-                  loading="lazy"
-                  decoding="async"
-                  onClick={() => openLightbox([ASSETS.masterplan], 0)}
-                />
+                <picture>
+                  <source type="image/webp" srcSet={toWebp(ASSETS.masterplan.src)} />
+                  <img
+                    src={ASSETS.masterplan.src}
+                    alt={`Kolte Patil Little Earth, Kiwale, PCMC Masterplan Layout — ${ASSETS.masterplan.caption}`}
+                    className="masterplan-img"
+                    width="800"
+                    height="533"
+                    loading="lazy"
+                    decoding="async"
+                    onClick={() => openLightbox([ASSETS.masterplan], 0)}
+                  />
+                </picture>
                 <div>
                   <span className="eyebrow">Township Master Layout</span>
                   <h3 className="font-serif" style={{ fontSize: '2rem', color: '#142820', margin: '0.5rem 0' }}>
@@ -746,14 +759,17 @@ export default function App() {
                   tabIndex={0}
                   onKeyDown={(e) => e.key === 'Enter' && openLightbox(filteredFloorPlans, idx)}
                 >
-                  <img
-                    src={fp.src}
-                    alt={`Kolte Patil Little Earth, Kiwale ${fp.title} Floor Plan — ${fp.caption}`}
-                    width="400"
-                    height="300"
-                    loading="lazy"
-                    decoding="async"
-                  />
+                  <picture>
+                    <source type="image/webp" srcSet={toWebp(fp.src)} />
+                    <img
+                      src={fp.src}
+                      alt={`Kolte Patil Little Earth, Kiwale ${fp.title} Floor Plan — ${fp.caption}`}
+                      width="400"
+                      height="300"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </picture>
                   <div className="floorplan-card-body">
                     <span className="floorplan-title">{fp.title}</span>
                     <ZoomIn size={16} color="#C28E5C" />

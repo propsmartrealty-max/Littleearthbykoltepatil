@@ -48,6 +48,39 @@ function scoreItem(item, tokens) {
   return score;
 }
 
+async function generateGeminiAnswer(apiKey, query, ranked) {
+  if (!apiKey || !query) return null;
+  try {
+    const contextText = ranked
+      .map((r, i) => `[${i + 1}] ${r.title} (${r.url}): ${r.text}`)
+      .join('\n');
+    const prompt = `You are the official AI advisor for Kolte Patil Little Earth, Kiwale, PCMC, Pune.
+Answer the user's question concisely (under 80 words) using ONLY the verified facts below, and cite the relevant URL or phone (+91-7744009295) when helpful.
+
+User Question: ${query}
+
+Verified Facts:
+${contextText}`;
+
+    const res = await fetch(
+      `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${encodeURIComponent(apiKey)}`,
+      {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          contents: [{ parts: [{ text: prompt }] }],
+          generationConfig: { temperature: 0.2, maxOutputTokens: 220 },
+        }),
+      }
+    );
+    if (!res.ok) return null;
+    const data = await res.json();
+    return data?.candidates?.[0]?.content?.parts?.[0]?.text?.trim() || null;
+  } catch (_) {
+    return null;
+  }
+}
+
 export async function onRequest(context) {
   if (context.request.method === 'OPTIONS') {
     return new Response(null, { status: 204, headers: CORS_HEADERS });
@@ -67,7 +100,6 @@ export async function onRequest(context) {
   const normalized = String(query).trim().toLowerCase();
   const tokens = normalized.split(/\s+/).filter((t) => t.length >= 2);
 
-  // Pull live static JSON feeds from Cloudflare Pages ASSETS binding
   const docs = [...CORE_FACTS];
   try {
     const assetOrigin = url.origin;
@@ -117,12 +149,16 @@ export async function onRequest(context) {
         .slice(0, 8)
     : docs.slice(0, 8).map((d) => ({ ...d, score: 1 }));
 
+  const geminiAnswer = await generateGeminiAnswer(context.env.GEMINI_API_KEY, query, ranked);
+
   const accept = context.request.headers.get('Accept') || '';
   if (format === 'markdown' || accept.includes('text/markdown')) {
     const md = [
       `# Kolte Patil Little Earth, Kiwale — AI Search Results`,
       query ? `> Query: ${query}` : '> Canonical Overview',
+      ...(geminiAnswer ? ['', `## Gemini AI Summary`, geminiAnswer] : []),
       '',
+      '## Grounded Sources',
       ...ranked.map((r) => `- **[${r.title}](${r.url})** (${r.category}): ${r.text}`),
       '',
       `- Full Knowledge Base: https://littleearthbykoltepatil.com/llms-full.txt`,
@@ -137,9 +173,12 @@ export async function onRequest(context) {
   return new Response(
     JSON.stringify(
       {
-        provider: 'Cloudflare Pages AI Search',
+        provider: 'Cloudflare Pages AI Search + Gemini',
+        geminiEnabled: Boolean(context.env.GEMINI_API_KEY),
+        model: context.env.GEMINI_API_KEY ? 'gemini-3.5-flash-lite' : null,
         project: 'Little Earth by Kolte-Patil, Kiwale, PCMC, Pune',
         query: query || null,
+        geminiAnswer,
         totalMatches: ranked.length,
         results: ranked,
         knowledgeBase: 'https://littleearthbykoltepatil.com/llms-full.txt',

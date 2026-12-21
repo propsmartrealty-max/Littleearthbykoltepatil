@@ -239,4 +239,24 @@ export const FAQS = [
     q: 'How do I compare availability across internal towers inside Little Earth Kiwale?',
     a: 'Visit the site office on Kiwale–Mamurdi Road (9:30 AM – 8:00 PM) or call/WhatsApp +91-7744009295 to receive the latest tower-wise inventory, floor plans, and cost sheets.',
   },
+  {
+    category: 'Configurations & Price',
+    q: 'What is the difference between RERA carpet area and balcony area at Little Earth Kiwale?',
+    a: 'RERA carpet area measures the net usable floor area inside the apartment walls (610–736 sq. ft. for 2 BHK, 787–860 sq. ft. for 2.5 BHK, and 874–1,092+ sq. ft. for 3 BHK), with balconies and utilities specified separately on the floor plan.',
+  },
+  {
+    category: 'Amenities & Lifestyle',
+    q: 'What security and pedestrian safety features are inside Little Earth Kiwale?',
+    a: 'Little Earth is a 25-acre gated township with manned entry, a 72-ft private boulevard, dedicated pedestrian walkways, central landscaped park, and vehicle-free kids’ play areas.',
+  },
+  {
+    category: 'Configurations & Price',
+    q: 'Which banks provide pre-approved home loans for Little Earth by Kolte-Patil, Kiwale?',
+    a: 'Leading banks including SBI, HDFC, ICICI, Axis Bank, and other major housing finance institutions offer home loans subject to individual eligibility.',
+  },
+  {
+    category: 'Location & Connectivity',
+    q: 'How does Little Earth Kiwale connect to Talawade IT Park, Talegaon MIDC, and Chinchwad?',
+    a: 'Via Kiwale–Mamurdi Road, NH-48, and Dehu Road–PCMC arterial roads, residents reach Talawade IT Park, Chinchwad, Akurdi, Nigdi, and Talegaon MIDC within 10–25 minutes.',
+  },
 ];

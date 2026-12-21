@@ -595,9 +595,9 @@ const renderSemanticBody = (route) => {
     <a href="/kolte-patil-little-earth-masulkar-city-phase-3">Masulkar City Phase 3</a> |
     <a href="/kolte-patil-little-earth-occupied-phases">800+ Families Occupied</a> |
     <a href="/kolte-patil-ecosystem">Kolte-Patil Ecosystem</a> |
-    <a href="/articles">36 Guides &amp; 22 Artifacts</a> |
+    <a href="/articles">40 Guides &amp; 24 Artifacts</a> |
     <a href="/little-earth-kiwale-rera-details">MahaRERA</a> |
-    <a href="/maharera-faqs">48 FAQs</a> |
+    <a href="/maharera-faqs">52 FAQs</a> |
     <a href="/llms.txt">LLMs Guide</a>
   </nav>`;
 
@@ -639,12 +639,52 @@ const renderSemanticBody = (route) => {
     </section>`);
   }
 
+  if (route.slug.includes('rera') || route.slug.includes('building') || route.slug.includes('masulkar') || route.slug.includes('tower') || route.slug.includes('occupied')) {
+    extraSections.push(`<section>
+      <h2>Building-Wise MahaRERA Registrations — Little Earth, Kiwale</h2>
+      <table>
+        <caption>Verified MahaRERA Registrations on maharera.maharashtra.gov.in</caption>
+        <thead><tr><th>Building / Phase</th><th>MahaRERA ID</th><th>Township</th></tr></thead>
+        <tbody>
+          <tr><td>Building C16</td><td>P52100047721</td><td>Little Earth, Kiwale</td></tr>
+          <tr><td>Building B11</td><td>P52100047722</td><td>Little Earth, Kiwale</td></tr>
+          <tr><td>Kiwale Buildings C10 &amp; C11</td><td>P52100048103</td><td>Little Earth, Kiwale</td></tr>
+          <tr><td>Masulkar City Phase 3</td><td>P52100014875</td><td>Little Earth, Kiwale</td></tr>
+          <tr><td>Building C12</td><td>P52100054068</td><td>Little Earth, Kiwale</td></tr>
+          <tr><td>Building C13</td><td>P52100054592</td><td>Little Earth, Kiwale</td></tr>
+          <tr><td>Building C14</td><td>P52100054389</td><td>Little Earth, Kiwale</td></tr>
+        </tbody>
+      </table>
+    </section>`);
+  }
+
+  if (route.slug.includes('location') || route.slug.includes('connectivity') || route.slug.includes('expressway') || route.slug.includes('flats-in-')) {
+    extraSections.push(`<section>
+      <h2>Kiwale–Mamurdi Connectivity &amp; Drive Times</h2>
+      <table>
+        <caption>Measured Distances From Little Earth Kiwale</caption>
+        <thead><tr><th>Landmark / Hub</th><th>Drive Time</th></tr></thead>
+        <tbody>
+          <tr><td>Mumbai–Pune Expressway</td><td>1 Minute</td></tr>
+          <tr><td>Symbiosis Skills &amp; Open University</td><td>4 Minutes</td></tr>
+          <tr><td>Dehu Road Railway Station</td><td>5 Minutes</td></tr>
+          <tr><td>MCA International Cricket Stadium</td><td>7 Minutes</td></tr>
+          <tr><td>Mukai Chowk (Ravet / Punawale)</td><td>9 Minutes</td></tr>
+          <tr><td>Hinjewadi IT Park (Phases 1–3)</td><td>~20 Minutes</td></tr>
+        </tbody>
+      </table>
+    </section>`);
+  }
+
   return `<main style="max-width:960px;margin:0 auto;padding:2rem;font-family:sans-serif;color:#142820;">
     <header>
       <h1>${escHtml(h1)}</h1>
       <p>${escHtml(route.description)}</p>
       <figure>
-        <img src="/assets/hero/hero-desktop.jpg" alt="${escHtml(h1)} — Kolte Patil Little Earth, Kiwale, PCMC, Pune 25-Acre Township" width="1440" height="810" />
+        <picture>
+          <source type="image/webp" srcSet="/assets/hero/hero-desktop.webp" />
+          <img src="/assets/hero/hero-desktop.jpg" alt="${escHtml(h1)} — Kolte Patil Little Earth, Kiwale, PCMC, Pune 25-Acre Township" width="1440" height="810" />
+        </picture>
         <figcaption>Kolte Patil Little Earth, Kiwale–Mamurdi Road, Pimpri-Chinchwad (PCMC), Pune 412101</figcaption>
       </figure>
     </header>
@@ -807,6 +847,23 @@ for (const route of ROUTES.filter((r) => r.slug)) {
     html = html.replace(
       '</head>',
       `  <script type="application/ld+json">${JSON.stringify(videoSchema)}</script>\n  </head>`
+    );
+  }
+
+  if (!route.article && (route.slug.includes('rera') || route.slug.includes('bhk') || route.slug.includes('price') || route.slug.includes('possession'))) {
+    const matchedFaqs = FAQS.slice(0, 6);
+    const faqSchema = {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: matchedFaqs.map((f) => ({
+        '@type': 'Question',
+        name: f.q,
+        acceptedAnswer: { '@type': 'Answer', text: f.a },
+      })),
+    };
+    html = html.replace(
+      '</head>',
+      `  <script type="application/ld+json">${JSON.stringify(faqSchema)}</script>\n  </head>`
     );
   }
 

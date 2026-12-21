@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T06:19:32.630Z",
+  "generatedAt": "2026-12-21T06:25:21.035Z",
   "canonicalDomain": "https://littleearthbykoltepatil.com",
   "napCitation": {
     "name": "Little Earth by Kolte-Patil, Kiwale, Pimpri-Chinchwad",
@@ -282,6 +282,26 @@
       "anchor": "Kolte Patil Little Earth Kiwale all buildings and phases",
       "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-all-phases-buyers-comparison",
       "intent": "Tower Comparison"
+    },
+    {
+      "anchor": "Little Earth Kiwale carpet area vs RERA area",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-carpet-area-vs-rera-area-guide",
+      "intent": "Buyer Education"
+    },
+    {
+      "anchor": "Little Earth Kiwale gated security 72 ft boulevard",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-parking-security-gated-living",
+      "intent": "Safety & Operations"
+    },
+    {
+      "anchor": "Kolte Patil Little Earth home loan SBI HDFC ICICI Axis",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-home-loan-sbi-hdfc-icici-axis",
+      "intent": "Finance & Loans"
+    },
+    {
+      "anchor": "Little Earth Kiwale Mumbai Pune Expressway Ring Road",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-pune-ring-road-future-connectivity",
+      "intent": "Infrastructure & Growth"
     }
   ]
 }

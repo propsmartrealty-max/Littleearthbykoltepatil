@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-21T06:19:32+00:00",
+  "generatedAt": "2026-12-21T06:25:20+00:00",
   "domain": "https://littleearthbykoltepatil.com",
-  "totalRoutes": 102,
+  "totalRoutes": 106,
   "totalImages": 47,
   "clusters": [
     {
@@ -363,6 +363,46 @@
       "sectionId": "articles",
       "schemaType": "BlogPosting + BreadcrumbList",
       "summary": "Compare C10–C16, B11, Masulkar City Phase 3 & Towers D1–D2."
+    },
+    {
+      "cluster": "RERA Carpet Area Guide",
+      "intent": "Buyer Education",
+      "primaryKeyword": "Little Earth Kiwale carpet area vs RERA area",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-carpet-area-vs-rera-area-guide",
+      "path": "/articles/kolte-patil-little-earth-kiwale-carpet-area-vs-rera-area-guide",
+      "sectionId": "plans",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "610–1,092+ sq. ft. RERA carpet area breakdown across 24 floor plans."
+    },
+    {
+      "cluster": "Gated Security & 72-Ft Boulevard",
+      "intent": "Safety & Operations",
+      "primaryKeyword": "Little Earth Kiwale gated security 72 ft boulevard",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-parking-security-gated-living",
+      "path": "/articles/kolte-patil-little-earth-kiwale-parking-security-gated-living",
+      "sectionId": "overview",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "24/7 gated perimeter, 72-ft boulevard & vehicle-free kids’ zones."
+    },
+    {
+      "cluster": "Home Loan Banking Partners",
+      "intent": "Finance & Loans",
+      "primaryKeyword": "Kolte Patil Little Earth home loan SBI HDFC ICICI Axis",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-home-loan-sbi-hdfc-icici-axis",
+      "path": "/articles/kolte-patil-little-earth-kiwale-home-loan-sbi-hdfc-icici-axis",
+      "sectionId": "plans",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "Pre-approved banking partners, EMI calculator & NRI loan desk."
+    },
+    {
+      "cluster": "Expressway & Pune Ring Road",
+      "intent": "Infrastructure & Growth",
+      "primaryKeyword": "Little Earth Kiwale Mumbai Pune Expressway Ring Road",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-pune-ring-road-future-connectivity",
+      "path": "/articles/kolte-patil-little-earth-kiwale-pune-ring-road-future-connectivity",
+      "sectionId": "location",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "Expressway, NH-48, Dehu Road Station & Ring Road connectivity."
     }
   ]
 }

@@ -285,6 +285,32 @@ export const RESEARCH_ARTIFACTS = [
       { k: 'Community Scale', v: '800+ Families Residing Across Delivered Wings' },
     ],
   },
+  {
+    id: 'little-earth-kiwale-security-parking-ops',
+    tag: 'Security & Township Ops Artifact',
+    title: 'Gated Security, Internal Roads & Pedestrian Safety Matrix',
+    summary:
+      'Operational safeguards inside Kolte Patil Little Earth, Kiwale for families, children, and senior citizens.',
+    metrics: [
+      { k: 'Gated Access', v: '24/7 Manned Entry & Integrated Township Perimeter' },
+      { k: 'Internal Spine', v: '72-Ft Private Boulevard & Dedicated Walkways' },
+      { k: 'Family Safety', v: 'Vehicle-Free Leisure Zones & Kids’ Play Pockets' },
+      { k: 'Active Community', v: '800+ Residing Families & Resident Welfare' },
+    ],
+  },
+  {
+    id: 'little-earth-kiwale-water-power-sustainability',
+    tag: 'Utilities & Eco Engineering Artifact',
+    title: 'Water Conservation, Solar & Waste Systems at Little Earth',
+    summary:
+      'Environmental engineering highlights built into the 25-acre Kiwale masterplan.',
+    metrics: [
+      { k: 'Water Systems', v: 'Rainwater Harvesting & Groundwater Recharge' },
+      { k: 'Energy Efficiency', v: 'Solar Energy Utilization & Efficient Lighting' },
+      { k: 'Waste Management', v: 'Segregated Solid Waste & Eco Landscaping' },
+      { k: 'Green Cover', v: 'Central Landscaped Park & Pocket Parks' },
+    ],
+  },
 ];
 
 export const ARTICLES = [
@@ -1061,6 +1087,86 @@ export const ARTICLES = [
       {
         heading: 'Selecting the Right Wing Inside Little Earth Kiwale',
         body: 'Whether you prioritize immediate community surroundings near occupied wings or newer releases in C-series and D1/D2 towers, every home shares the same 25-acre gated masterplan and 1-minute Expressway access.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-kiwale-carpet-area-vs-rera-area-guide',
+    category: 'Buyer Education',
+    readTime: '4 min read',
+    publishedAt: '2026-12-21',
+    title: 'Understanding RERA Carpet Area at Kolte Patil Little Earth, Kiwale (2, 2.5 & 3 BHK)',
+    excerpt:
+      'How to read RERA carpet area vs. balcony and utility spaces across Little Earth Kiwale’s 24 floor plans (610–1,092+ sq. ft.).',
+    keyTakeaways: [
+      '2 BHK Smart: 610–736 sq. ft. | 2.5 BHK Luxe: 787–860 sq. ft. | 3 BHK Grand: 874–1,092+ sq. ft.',
+      'MahaRERA disclosures standardize usable internal carpet area transparency.',
+      'Inspect individual unit plans on /floor-plans before selecting your wing.',
+    ],
+    sections: [
+      {
+        heading: 'Transparent Space Planning Across 24 Floor Plans',
+        body: 'Comparing units strictly on RERA carpet area ensures apples-to-apples evaluation between Little Earth Kiwale and nearby projects in Ravet, Mamurdi, and Punawale.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-kiwale-parking-security-gated-living',
+    category: 'Township Operations',
+    readTime: '4 min read',
+    publishedAt: '2026-12-21',
+    title: 'Gated Security, 72-Ft Boulevard & Family Safety at Little Earth, Kiwale',
+    excerpt:
+      'Inside the gated security, wide internal roads, and pedestrian-friendly zones at Kolte Patil Little Earth, Kiwale, PCMC.',
+    keyTakeaways: [
+      '25-acre gated perimeter with 800+ families already residing.',
+      '72-ft private boulevard separates main vehicular movement from pocket parks.',
+      'Dedicated kids’ play areas, skating rink & senior seating nooks.',
+    ],
+    sections: [
+      {
+        heading: 'Safe, Walkable Neighbourhood Design in Kiwale',
+        body: 'Thoughtful zoning keeps children’s play areas, the central park, and clubhouse walkways comfortable for evening family strolls.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-kiwale-home-loan-sbi-hdfc-icici-axis',
+    category: 'Home Loans & Finance',
+    readTime: '4 min read',
+    publishedAt: '2026-12-21',
+    title: 'Home Loans for Kolte Patil Little Earth, Kiwale: SBI, HDFC, ICICI & Axis Tie-Ups',
+    excerpt:
+      'How MahaRERA-registered phases and approved banking tie-ups streamline home loan sanctions for Little Earth Kiwale buyers.',
+    keyTakeaways: [
+      'Approved tie-ups with major nationalized and private banks subject to eligibility.',
+      'Use the interactive EMI calculator on /little-earth-kiwale-price-list.',
+      'Dedicated NRI Lounge assists overseas applicants with NRE/NRO & POA.',
+    ],
+    sections: [
+      {
+        heading: 'Smooth Sanction & Construction-Linked Disbursement',
+        body: 'Because Little Earth’s buildings carry clear MahaRERA registrations and Kolte-Patil’s institutional backing, legal and technical bank verifications move predictably.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-kiwale-pune-ring-road-future-connectivity',
+    category: 'Infrastructure & Growth',
+    readTime: '4 min read',
+    publishedAt: '2026-12-21',
+    title: 'Mumbai–Pune Expressway, NH-48 & Pune Ring Road: Kiwale’s Connectivity Edge',
+    excerpt:
+      'Why Kiwale–Mamurdi Road sits at one of West Pune’s strongest multi-modal transit junctions for Little Earth homeowners.',
+    keyTakeaways: [
+      '1 minute to Mumbai–Pune Expressway; 5 minutes to Dehu Road Railway Station.',
+      '9 minutes to Mukai Chowk connecting Ravet, Punawale & NH-48.',
+      'Positioned to benefit from PCMC road upgrades and proposed Pune Ring Road.',
+    ],
+    sections: [
+      {
+        heading: 'Long-Term Transit Resilience in PCMC',
+        body: 'Direct highway access reduces daily commute friction to Hinjewadi (~20 mins), Wakad, Akurdi, Nigdi, and Talegaon.',
       },
     ],
   },

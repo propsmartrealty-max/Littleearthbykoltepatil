@@ -609,6 +609,12 @@ const renderSemanticBody = (route) => {
           <p>${escHtml(a.category)} • ${escHtml(a.readTime)} • Published ${escHtml(a.publishedAt)}</p>
           <h1>${escHtml(a.title)}</h1>
           <p>${escHtml(a.excerpt)}</p>
+          <figure>
+            <picture>
+              <source type="image/webp" srcSet="/assets/hero/hero-desktop.webp" />
+              <img src="/assets/hero/hero-desktop.jpg" alt="${escHtml(a.title)} — Kolte Patil Little Earth, Kiwale, PCMC, Pune" width="1440" height="810" />
+            </picture>
+          </figure>
         </header>
         <section>
           <h2>Key Takeaways</h2>

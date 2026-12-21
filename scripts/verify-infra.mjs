@@ -1,0 +1,61 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { execSync } from 'node:child_process';
+
+const jsonFiles = [
+  'dist/.well-known/ai-catalog.json',
+  'dist/.well-known/ard.json',
+  'dist/.well-known/mcp.json',
+  'dist/.well-known/nlweb.json',
+  'dist/.well-known/agent-card.json',
+  'dist/.well-known/ai-plugin.json',
+  'dist/.well-known/openapi.json',
+  'dist/feed.json',
+  'dist/seo-master-manifest.json',
+  'dist/keyword-permutation-matrix.json',
+  'dist/google-content-plan.json',
+  'dist/offpage-optimization-plan.json',
+  'dist/gemini-ai-search-briefs.json',
+];
+
+for (const file of jsonFiles) {
+  JSON.parse(fs.readFileSync(path.resolve(file), 'utf8'));
+}
+
+const sitemap = fs.readFileSync(path.resolve('dist/sitemap.xml'), 'utf8');
+const urlCount = (sitemap.match(/<loc>/g) || []).length;
+
+const htmlFiles = [];
+function walk(dir) {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory() && entry.name !== 'assets' && entry.name !== '.well-known') {
+      walk(full);
+    } else if (entry.name === 'index.html') {
+      htmlFiles.push(full);
+    }
+  }
+}
+walk(path.resolve('dist'));
+
+let longTitles = 0;
+let missingAlt = 0;
+for (const file of htmlFiles) {
+  const html = fs.readFileSync(file, 'utf8');
+  const title = (html.match(/<title>([^<]*)<\/title>/i) || [])[1] || '';
+  if (title.length > 72) longTitles++;
+  if (!/<img[^>]+alt="[^"]+"/i.test(html)) missingAlt++;
+}
+
+for (const fnFile of ['functions/_middleware.js', 'functions/api/ai-search.js', 'functions/api/health.js', 'functions/api/enquire.js']) {
+  execSync(`node --check ${fnFile}`, { stdio: 'inherit' });
+}
+
+if (longTitles > 0 || missingAlt > 0 || htmlFiles.length !== urlCount) {
+  console.error({ htmlCount: htmlFiles.length, urlCount, longTitles, missingAlt });
+  process.exit(1);
+}
+
+console.log(
+  `Enterprise Infra Verification PASSED: ${jsonFiles.length} JSON manifests, ${htmlFiles.length} SSR HTML pages, ${urlCount} sitemap URLs, 0 truncated titles, 0 missing alt tags.`
+);

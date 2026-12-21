@@ -233,6 +233,58 @@ export const RESEARCH_ARTIFACTS = [
       { k: 'Master Layout', v: '25 Acres with 72-Ft Green-Way Boulevard' },
     ],
   },
+  {
+    id: 'little-earth-c-series-towers-dossier',
+    tag: 'Internal Buildings Dossier',
+    title: 'Little Earth C-Series Buildings (C10–C14 & C16) Matrix',
+    summary:
+      'Building-wise MahaRERA registration reference for C-series towers inside Kolte Patil Little Earth, Kiwale.',
+    metrics: [
+      { k: 'Buildings C10 & C11', v: 'MahaRERA P52100048103 (Kiwale)' },
+      { k: 'Building C12 & C13', v: 'P52100054068 (C12) | P52100054592 (C13)' },
+      { k: 'Building C14', v: 'MahaRERA P52100054389' },
+      { k: 'Building C16', v: 'MahaRERA P52100047721' },
+    ],
+  },
+  {
+    id: 'little-earth-b11-masulkar-phase3-dossier',
+    tag: 'Internal Phase Dossier',
+    title: 'Building B11 & Masulkar City Phase 3 Reference',
+    summary:
+      'Dedicated MahaRERA and township integration details for Building B11 and Masulkar City Phase 3 within Little Earth Kiwale.',
+    metrics: [
+      { k: 'Building B11', v: 'MahaRERA P52100047722' },
+      { k: 'Masulkar City Phase 3', v: 'MahaRERA P52100014875' },
+      { k: 'Township Access', v: 'Full 25-Acre Amenities & 5 Clubhouses' },
+      { k: 'Verification', v: 'maharera.maharashtra.gov.in' },
+    ],
+  },
+  {
+    id: 'little-earth-towers-d1-d2-spotlight',
+    tag: 'Towers D1 & D2 Dossier',
+    title: 'Towers D1 & D2 Residences (2, 2.5 & 3 BHK) Spotlight',
+    summary:
+      'Architectural overview of Towers D1 and D2 within Kolte Patil Little Earth, Kiwale, PCMC.',
+    metrics: [
+      { k: '2 BHK Smart (D1/D2)', v: '610 – 736 sq. ft. Carpet | ₹65L*+' },
+      { k: '2.5 BHK Luxe (D1/D2)', v: '787 – 860 sq. ft. Carpet | ₹82L*+' },
+      { k: '3 BHK Grand (D1/D2)', v: '874 – 1,092+ sq. ft. Carpet | ₹96L–₹1.10 Cr+*' },
+      { k: 'Site Visit Line', v: '+91-7744009295 (9:30 AM – 8:00 PM)' },
+    ],
+  },
+  {
+    id: 'little-earth-72ft-boulevard-eco-infra',
+    tag: 'Internal Infrastructure Artifact',
+    title: '72-Ft Boulevard, Green-Way & Eco-Systems Snapshot',
+    summary:
+      'Core internal infrastructure connecting residential clusters inside Little Earth by Kolte-Patil, Kiwale.',
+    metrics: [
+      { k: 'Internal Spine', v: '72-Ft Private Boulevard & Pedestrian Green-Way' },
+      { k: 'Eco Engineering', v: 'Rainwater Harvesting, Solar Energy & Waste Mgmt' },
+      { k: 'Open Greens', v: 'Central Landscaped Park & Pocket Parks' },
+      { k: 'Community Scale', v: '800+ Families Residing Across Delivered Wings' },
+    ],
+  },
 ];
 
 export const ARTICLES = [
@@ -889,6 +941,126 @@ export const ARTICLES = [
       {
         heading: 'Designed for Every Generation Under One Roof',
         body: 'From morning walks along the green-way boulevard to evening sports and cultural events at the amphitheatre, Little Earth fosters genuine neighbourhood warmth.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-building-c16-b11-c10-c11-rera-guide',
+    category: 'Internal Buildings',
+    readTime: '4 min read',
+    publishedAt: '2026-12-21',
+    title: 'Little Earth Kiwale Building C16, B11, C10 & C11: MahaRERA & Phase Guide',
+    excerpt:
+      'Complete building-wise reference for Building C16 (P52100047721), Building B11 (P52100047722), and Buildings C10 & C11 (P52100048103) in Little Earth Kiwale.',
+    keyTakeaways: [
+      'Building C16 is registered under MahaRERA P52100047721.',
+      'Building B11 is registered under MahaRERA P52100047722.',
+      'Kiwale Buildings C10 & C11 are registered under MahaRERA P52100048103.',
+    ],
+    sections: [
+      {
+        heading: 'Building-Specific Transparency Inside Little Earth Kiwale',
+        body: 'Every building cluster inside the 25-acre Little Earth township carries its own MahaRERA registration so homebuyers can independently verify approvals, timelines, and specifications for C16, B11, and C10–C11.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-buildings-c12-c13-c14-kiwale-details',
+    category: 'Internal Buildings',
+    readTime: '4 min read',
+    publishedAt: '2026-12-21',
+    title: 'Little Earth Kiwale Buildings C12, C13 & C14: MahaRERA & Township Access',
+    excerpt:
+      'Explore Buildings C12 (P52100054068), C13 (P52100054592), and C14 (P52100054389) within Kolte Patil Little Earth, Kiwale, Pimpri-Chinchwad.',
+    keyTakeaways: [
+      'Building C12 (P52100054068), C13 (P52100054592), and C14 (P52100054389).',
+      'Integrated within the 25-acre Little Earth masterplan with 5 clubhouses & 21+ amenities.',
+      'Confirm wing-wise inventory, floor plans & cost sheets on +91-7744009295.',
+    ],
+    sections: [
+      {
+        heading: 'Modern C-Series Wings in Little Earth by Kolte-Patil',
+        body: 'Buildings C12, C13, and C14 extend Little Earth’s residential footprint in Kiwale while giving residents full access to the 27×9 mt swimming pool, Glasshouse Café, sports courts, and 72-ft boulevard.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-masulkar-city-phase-3-kiwale-overview',
+    category: 'Internal Phases',
+    readTime: '4 min read',
+    publishedAt: '2026-12-21',
+    title: 'Little Earth Masulkar City Phase 3 (P52100014875): Kiwale Township Guide',
+    excerpt:
+      'Overview of Masulkar City Phase 3 (MahaRERA P52100014875) within the Kolte Patil Little Earth, Kiwale residential ecosystem.',
+    keyTakeaways: [
+      'Registered under MahaRERA P52100014875 as part of the Little Earth Kiwale development.',
+      'Connected to the 25-acre gated community, internal parks & clubhouse network.',
+      '1 minute from Mumbai–Pune Expressway and 4 mins from Symbiosis Skills University.',
+    ],
+    sections: [
+      {
+        heading: 'Part of Little Earth’s Multi-Phase Kiwale Masterplan',
+        body: 'Masulkar City Phase 3 forms a key registered component of Kolte Patil Little Earth’s Kiwale–Mamurdi Road masterplan, anchored by established infrastructure and 800+ residing families.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-towers-d1-d2-2-25-3-bhk-floor-plans',
+    category: 'Towers D1 & D2',
+    readTime: '5 min read',
+    publishedAt: '2026-12-21',
+    title: 'Little Earth Kiwale Towers D1 & D2: 2, 2.5 & 3 BHK Floor Plans & Pricing',
+    excerpt:
+      'Detailed look at Towers D1 and D2 inside Kolte Patil Little Earth, Kiwale—covering 2 BHK, 2.5 BHK flex-study, and 3 BHK Grand residences.',
+    keyTakeaways: [
+      '24 architectural unit floor plans spanning 2 BHK (610–736), 2.5 BHK (787–860) & 3 BHK (874–1,092+ sq. ft.).',
+      'Indicative pricing from ₹65L*+ (2 BHK), ₹82L*+ (2.5 BHK), and ₹96L–₹1.10 Cr+* (3 BHK).',
+      'Inspect all unit plans on /floor-plans or book a guided tour on +91-7744009295.',
+    ],
+    sections: [
+      {
+        heading: 'Why Towers D1 & D2 Attract PCMC & Hinjewadi Families',
+        body: 'Towers D1 and D2 offer well-ventilated corner and mid-wing layouts overlooking landscaped greens, pairing smart carpet efficiency with immediate access to Little Earth’s 5 clubhouses.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-kiwale-800-families-community-life',
+    category: 'Occupied Phases',
+    readTime: '4 min read',
+    publishedAt: '2026-12-21',
+    title: '800+ Families Residing at Little Earth, Kiwale: Completed Phases & Community',
+    excerpt:
+      'See how completed and occupied phases of Kolte Patil Little Earth, Kiwale have created a thriving 800+ family neighbourhood in PCMC.',
+    keyTakeaways: [
+      'Over 800 families already live on-site across delivered phases.',
+      'Operational 27×9 mt swimming pool, central park, amphitheatre & Glasshouse Café.',
+      'Prospective buyers can walk through a live, inhabited township before booking.',
+    ],
+    sections: [
+      {
+        heading: 'Live Proof of Delivery & Maintenance Standards',
+        body: 'Unlike greenfield launches where amenities exist only in brochures, Little Earth Kiwale lets buyers experience an active 800+ family community, mature trees, and working sports facilities firsthand.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-kiwale-all-phases-buyers-comparison',
+    category: 'Internal Phases',
+    readTime: '5 min read',
+    publishedAt: '2026-12-21',
+    title: 'Comparing All Buildings & Phases in Little Earth, Kiwale (B11, C10–C16, D1–D2)',
+    excerpt:
+      'A buyer’s guide to comparing every internal building and phase inside Kolte Patil Little Earth, Kiwale by MahaRERA ID, configuration & budget.',
+    keyTakeaways: [
+      'Compare C16, B11, C10–C11, C12, C13, C14, Masulkar City Phase 3 & Towers D1–D2.',
+      'Match your family size to 2 BHK Smart, 2.5 BHK Luxe, or 3 BHK Grand layouts.',
+      'Request live tower-wise availability & cost sheets via +91-7744009295.',
+    ],
+    sections: [
+      {
+        heading: 'Selecting the Right Wing Inside Little Earth Kiwale',
+        body: 'Whether you prioritize immediate community surroundings near occupied wings or newer releases in C-series and D1/D2 towers, every home shares the same 25-acre gated masterplan and 1-minute Expressway access.',
       },
     ],
   },

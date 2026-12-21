@@ -209,4 +209,34 @@ export const FAQS = [
     q: 'How do I calculate monthly EMI for a 2, 2.5, or 3 BHK flat at Little Earth Kiwale?',
     a: 'Use the interactive Home Loan EMI Calculator at https://littleearthbykoltepatil.com/little-earth-kiwale-price-list to adjust configuration, down payment (10%–50%), and tenure (10–30 years).',
   },
+  {
+    category: 'MahaRERA & Legal',
+    q: 'What are the MahaRERA numbers for Building C12, Building C13, and Building C14 at Little Earth Kiwale?',
+    a: 'Building C12 is registered under P52100054068, Building C13 under P52100054592, and Building C14 under P52100054389 on maharera.maharashtra.gov.in.',
+  },
+  {
+    category: 'MahaRERA & Legal',
+    q: 'What are the MahaRERA numbers for Building C16, Building B11, and Buildings C10 & C11?',
+    a: 'Building C16 holds MahaRERA P52100047721, Building B11 holds P52100047722, and Kiwale Buildings C10 & C11 hold P52100048103.',
+  },
+  {
+    category: 'MahaRERA & Legal',
+    q: 'What is Masulkar City Phase 3 inside Kolte Patil Little Earth, Kiwale?',
+    a: 'Masulkar City Phase 3 (MahaRERA P52100014875) is a registered phase within the integrated Little Earth, Kiwale township masterplan.',
+  },
+  {
+    category: 'Configurations & Price',
+    q: 'Which apartment configurations are offered in Towers D1 and D2 at Little Earth Kiwale?',
+    a: 'Towers D1 and D2 feature 2 BHK Smart (610–736 sq. ft.), 2.5 BHK Luxe (787–860 sq. ft.), and 3 BHK Grand (874–1,092+ sq. ft.) layouts across 24 unit floor plans.',
+  },
+  {
+    category: 'Amenities & Lifestyle',
+    q: 'Do all internal buildings (B11, C10–C16, D1 & D2) share the 25-acre township amenities?',
+    a: 'Yes. All residential buildings inside Kolte Patil Little Earth, Kiwale connect to the 25-acre gated community, 72-ft boulevard, 5 clubhouses, 27×9 mt swimming pool, and 21+ lifestyle amenities.',
+  },
+  {
+    category: 'MahaRERA & Legal',
+    q: 'How do I compare availability across internal towers inside Little Earth Kiwale?',
+    a: 'Visit the site office on Kiwale–Mamurdi Road (9:30 AM – 8:00 PM) or call/WhatsApp +91-7744009295 to receive the latest tower-wise inventory, floor plans, and cost sheets.',
+  },
 ];

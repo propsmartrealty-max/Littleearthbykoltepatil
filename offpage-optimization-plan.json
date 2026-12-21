@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T17:53:49.161Z",
+  "generatedAt": "2026-12-21T06:19:32.630Z",
   "canonicalDomain": "https://littleearthbykoltepatil.com",
   "napCitation": {
     "name": "Little Earth by Kolte-Patil, Kiwale, Pimpri-Chinchwad",
@@ -252,6 +252,36 @@
       "anchor": "Little Earth Kiwale family gated community PCMC",
       "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-family-senior-kids-lifestyle",
       "intent": "Lifestyle & Community"
+    },
+    {
+      "anchor": "Little Earth Kiwale Building C16 B11 C10 C11 RERA",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-building-c16-b11-c10-c11-rera-guide",
+      "intent": "Internal Building Verification"
+    },
+    {
+      "anchor": "Little Earth Kiwale Building C12 C13 C14 RERA",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-buildings-c12-c13-c14-kiwale-details",
+      "intent": "Internal Building Details"
+    },
+    {
+      "anchor": "Little Earth Masulkar City Phase 3 P52100014875",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-masulkar-city-phase-3-kiwale-overview",
+      "intent": "Internal Phase Details"
+    },
+    {
+      "anchor": "Little Earth Kiwale Towers D1 D2 floor plans",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-towers-d1-d2-2-25-3-bhk-floor-plans",
+      "intent": "Internal Tower Evaluation"
+    },
+    {
+      "anchor": "Little Earth Kiwale 800 families occupied phases",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-800-families-community-life",
+      "intent": "Social Proof & Delivery"
+    },
+    {
+      "anchor": "Kolte Patil Little Earth Kiwale all buildings and phases",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-all-phases-buyers-comparison",
+      "intent": "Tower Comparison"
     }
   ]
 }

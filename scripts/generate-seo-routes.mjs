@@ -473,6 +473,86 @@ const ROUTES = [
     description:
       'Inspect Towers D1 & D2 unit layouts (2, 2.5 & 3 BHK), carpet areas, and indicative pricing at Kolte Patil Little Earth, Kiwale, PCMC.',
   },
+  {
+    slug: 'kolte-patil-little-earth-building-c16',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Little Earth Kiwale Building C16 (RERA P52100047721) | Kolte Patil',
+    description:
+      'Explore Building C16 inside Kolte Patil Little Earth, Kiwale, PCMC — MahaRERA P52100047721, 25-acre township amenities & site visit on +91-7744009295.',
+  },
+  {
+    slug: 'kolte-patil-little-earth-building-b11',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Little Earth Kiwale Building B11 (RERA P52100047722) | Kolte Patil',
+    description:
+      'Explore Building B11 inside Kolte Patil Little Earth, Kiwale, PCMC — MahaRERA P52100047722, 5 clubhouses, 27×9m pool & 1-min Expressway access.',
+  },
+  {
+    slug: 'kolte-patil-little-earth-buildings-c10-c11',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Little Earth Kiwale Buildings C10 & C11 (RERA P52100048103)',
+    description:
+      'Explore Kiwale Buildings C10 & C11 inside Kolte Patil Little Earth, PCMC — MahaRERA P52100048103, floor plans, pricing & 21+ lifestyle amenities.',
+  },
+  {
+    slug: 'kolte-patil-little-earth-masulkar-city-phase-3',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Little Earth Masulkar City Phase 3 (RERA P52100014875) | Kiwale',
+    description:
+      'Explore Masulkar City Phase 3 (MahaRERA P52100014875) inside Kolte Patil Little Earth, Kiwale, PCMC — 25-acre integrated gated community.',
+  },
+  {
+    slug: 'kolte-patil-little-earth-building-c12',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Little Earth Kiwale Building C12 (RERA P52100054068) | Kolte Patil',
+    description:
+      'Explore Building C12 at Kolte Patil Little Earth, Kiwale, PCMC — MahaRERA P52100054068, configurations, cost sheet & sample flat visit on 7744009295.',
+  },
+  {
+    slug: 'kolte-patil-little-earth-building-c13',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Little Earth Kiwale Building C13 (RERA P52100054592) | Kolte Patil',
+    description:
+      'Explore Building C13 at Kolte Patil Little Earth, Kiwale, PCMC — MahaRERA P52100054592, floor plans, amenities & site visit booking on 7744009295.',
+  },
+  {
+    slug: 'kolte-patil-little-earth-building-c14',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Little Earth Kiwale Building C14 (RERA P52100054389) | Kolte Patil',
+    description:
+      'Explore Building C14 at Kolte Patil Little Earth, Kiwale, PCMC — MahaRERA P52100054389, 25-acre green-way boulevard & 21+ lifestyle amenities.',
+  },
+  {
+    slug: 'kolte-patil-little-earth-tower-d1',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Little Earth Kiwale Tower D1 | 2, 2.5 & 3 BHK Floor Plans & Price',
+    description:
+      'Explore Tower D1 inside Kolte Patil Little Earth, Kiwale, PCMC — 2 BHK (610–736), 2.5 BHK (787–860) & 3 BHK (874–1,092+ sq. ft. carpet).',
+  },
+  {
+    slug: 'kolte-patil-little-earth-tower-d2',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Little Earth Kiwale Tower D2 | 2, 2.5 & 3 BHK Floor Plans & Price',
+    description:
+      'Explore Tower D2 inside Kolte Patil Little Earth, Kiwale, PCMC — spacious family layouts, indicative pricing & guided walkthroughs on +91-7744009295.',
+  },
+  {
+    slug: 'kolte-patil-little-earth-occupied-phases',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Little Earth Kiwale Occupied Phases | 800+ Families Residing',
+    description:
+      'Discover completed & occupied phases at Kolte Patil Little Earth, Kiwale, PCMC with 800+ residing families and operational clubhouses & pool.',
+  },
 ];
 
 const escHtml = (s) =>
@@ -503,10 +583,21 @@ const renderSemanticBody = (route) => {
     <a href="/flats-near-ravet">Flats Near Ravet</a> |
     <a href="/flats-in-punawale-pune">Punawale</a> |
     <a href="/flats-in-hinjewadi-pune">Hinjewadi</a> |
+    <a href="/kolte-patil-little-earth-towers-d1-d2">Towers D1 &amp; D2</a> |
+    <a href="/kolte-patil-little-earth-tower-d1">Tower D1</a> |
+    <a href="/kolte-patil-little-earth-tower-d2">Tower D2</a> |
+    <a href="/kolte-patil-little-earth-building-c16">Building C16</a> |
+    <a href="/kolte-patil-little-earth-building-b11">Building B11</a> |
+    <a href="/kolte-patil-little-earth-buildings-c10-c11">C10 &amp; C11</a> |
+    <a href="/kolte-patil-little-earth-building-c12">C12</a> |
+    <a href="/kolte-patil-little-earth-building-c13">C13</a> |
+    <a href="/kolte-patil-little-earth-building-c14">C14</a> |
+    <a href="/kolte-patil-little-earth-masulkar-city-phase-3">Masulkar City Phase 3</a> |
+    <a href="/kolte-patil-little-earth-occupied-phases">800+ Families Occupied</a> |
     <a href="/kolte-patil-ecosystem">Kolte-Patil Ecosystem</a> |
-    <a href="/articles">30 Guides &amp; 18 Artifacts</a> |
+    <a href="/articles">36 Guides &amp; 22 Artifacts</a> |
     <a href="/little-earth-kiwale-rera-details">MahaRERA</a> |
-    <a href="/maharera-faqs">42 FAQs</a> |
+    <a href="/maharera-faqs">48 FAQs</a> |
     <a href="/llms.txt">LLMs Guide</a>
   </nav>`;
 

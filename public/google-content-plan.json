@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T17:53:49+00:00",
+  "generatedAt": "2026-12-21T06:19:32+00:00",
   "domain": "https://littleearthbykoltepatil.com",
-  "totalRoutes": 86,
+  "totalRoutes": 102,
   "totalImages": 47,
   "clusters": [
     {
@@ -303,6 +303,66 @@
       "sectionId": "overview",
       "schemaType": "BlogPosting + BreadcrumbList",
       "summary": "Vehicle-free walkways, kids’ play areas, senior seating & 24/7 security."
+    },
+    {
+      "cluster": "Buildings C16, B11, C10 & C11",
+      "intent": "Internal Building Verification",
+      "primaryKeyword": "Little Earth Kiwale Building C16 B11 C10 C11 RERA",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-building-c16-b11-c10-c11-rera-guide",
+      "path": "/articles/kolte-patil-little-earth-building-c16-b11-c10-c11-rera-guide",
+      "sectionId": "faqs",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "MahaRERA P52100047721 (C16), P52100047722 (B11) & P52100048103 (C10–C11)."
+    },
+    {
+      "cluster": "Buildings C12, C13 & C14",
+      "intent": "Internal Building Details",
+      "primaryKeyword": "Little Earth Kiwale Building C12 C13 C14 RERA",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-buildings-c12-c13-c14-kiwale-details",
+      "path": "/articles/kolte-patil-little-earth-buildings-c12-c13-c14-kiwale-details",
+      "sectionId": "faqs",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "C12 (P52100054068), C13 (P52100054592) & C14 (P52100054389) details."
+    },
+    {
+      "cluster": "Masulkar City Phase 3",
+      "intent": "Internal Phase Details",
+      "primaryKeyword": "Little Earth Masulkar City Phase 3 P52100014875",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-masulkar-city-phase-3-kiwale-overview",
+      "path": "/articles/kolte-patil-little-earth-masulkar-city-phase-3-kiwale-overview",
+      "sectionId": "faqs",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "MahaRERA P52100014875 inside Little Earth Kiwale masterplan."
+    },
+    {
+      "cluster": "Towers D1 & D2 Residences",
+      "intent": "Internal Tower Evaluation",
+      "primaryKeyword": "Little Earth Kiwale Towers D1 D2 floor plans",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-towers-d1-d2-2-25-3-bhk-floor-plans",
+      "path": "/articles/kolte-patil-little-earth-towers-d1-d2-2-25-3-bhk-floor-plans",
+      "sectionId": "plans",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "2, 2.5 & 3 BHK layouts across Towers D1 & D2 (24 unit floor plans)."
+    },
+    {
+      "cluster": "Occupied Phases & 800+ Families",
+      "intent": "Social Proof & Delivery",
+      "primaryKeyword": "Little Earth Kiwale 800 families occupied phases",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-800-families-community-life",
+      "path": "/articles/kolte-patil-little-earth-kiwale-800-families-community-life",
+      "sectionId": "overview",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "Delivered phases with 800+ residing families & operational amenities."
+    },
+    {
+      "cluster": "All Internal Phases Comparison",
+      "intent": "Tower Comparison",
+      "primaryKeyword": "Kolte Patil Little Earth Kiwale all buildings and phases",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-all-phases-buyers-comparison",
+      "path": "/articles/kolte-patil-little-earth-kiwale-all-phases-buyers-comparison",
+      "sectionId": "articles",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "Compare C10–C16, B11, Masulkar City Phase 3 & Towers D1–D2."
     }
   ]
 }

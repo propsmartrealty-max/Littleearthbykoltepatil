@@ -20,33 +20,45 @@ Return a valid JSON object (no markdown fences) with:
 2. "topSearchIntents": array of 8 high-intent search queries covering Kolte Patil Little Earth Kiwale, 2/2.5/3 BHK, price, MahaRERA, and West Pune (Ravet, Punawale, Mamurdi, Hinjewadi), each with "query", "targetUrl", and "aiCitationAnswer" (max 35 words, factual).
 3. "koltePatilEcosystemLinks": array of 4 ecosystem cross-links connecting Little Earth Kiwale with Kolte-Patil's Pune portfolio.`;
 
-const res = await fetch(
-  `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${encodeURIComponent(apiKey)}`,
-  {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      contents: [{ parts: [{ text: prompt }] }],
-      generationConfig: {
-        responseMimeType: 'application/json',
-        temperature: 0.2,
-      },
-    }),
-  }
-);
+const models = ['gemini-3.5-flash-lite', 'gemini-2.5-flash-lite', 'gemini-2.5-flash'];
+let usedModel = null;
+let parsed = null;
 
-if (!res.ok) {
-  console.error('Gemini API error:', res.status, await res.text());
-  process.exit(1);
+for (const model of models) {
+  const res = await fetch(
+    `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(apiKey)}`,
+    {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        contents: [{ parts: [{ text: prompt }] }],
+        generationConfig: {
+          responseMimeType: 'application/json',
+          temperature: 0.2,
+        },
+      }),
+    }
+  );
+
+  if (res.ok) {
+    const payload = await res.json();
+    const rawText = payload?.candidates?.[0]?.content?.parts?.[0]?.text || '{}';
+    parsed = JSON.parse(rawText);
+    usedModel = model;
+    break;
+  }
+
+  console.warn(`Gemini model ${model} returned ${res.status}; trying fallback...`);
 }
 
-const payload = await res.json();
-const rawText = payload?.candidates?.[0]?.content?.parts?.[0]?.text || '{}';
-const parsed = JSON.parse(rawText);
+if (!parsed) {
+  console.warn('All Gemini models temporarily unavailable; preserving existing gemini-ai-search-briefs.json.');
+  process.exit(0);
+}
 
 const output = {
   generatedAt: new Date().toISOString(),
-  model: 'gemini-3.5-flash-lite',
+  model: usedModel,
   canonicalDomain: 'https://littleearthbykoltepatil.com',
   ...parsed,
 };
@@ -60,5 +72,5 @@ for (const dir of ['public', 'dist']) {
 }
 
 console.log(
-  `Generated gemini-ai-search-briefs.json via gemini-3.5-flash-lite (${(output.topSearchIntents || []).length} AI citation briefs).`
+  `Generated gemini-ai-search-briefs.json via ${usedModel} (${(output.topSearchIntents || []).length} AI citation briefs).`
 );

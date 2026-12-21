@@ -1,7 +1,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { ARTICLES } from '../src/data/articlesData.js';
+import { ARTICLES, RESEARCH_ARTIFACTS } from '../src/data/articlesData.js';
 import { VLOGS, PUNE_DIRECTORY_ENTRIES } from '../src/data/vlogsData.js';
+import { WEST_PUNE_MICRO_MARKETS, KOLTE_PATIL_PORTFOLIO } from '../src/data/ecosystemData.js';
 import { GOOGLE_CONTENT_PLAN } from '../src/data/contentPlan.js';
 
 const base = 'https://littleearthbykoltepatil.com';
@@ -182,6 +183,47 @@ const jsonFeed = JSON.stringify(
 
 const offpageJson = JSON.stringify(offpagePlan, null, 2);
 
+// 4. Programmatically generate unified seo-master-manifest.json synced with sitemap.xml
+const sitemapPath = path.resolve('public/sitemap.xml');
+const sitemapXml = fs.existsSync(sitemapPath) ? fs.readFileSync(sitemapPath, 'utf8') : '';
+const canonicalUrls = [...sitemapXml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+
+const masterManifest = {
+  generatedAt: nowIso,
+  domain: base,
+  totals: {
+    canonicalUrls: canonicalUrls.length,
+    articles: ARTICLES.length,
+    researchArtifacts: RESEARCH_ARTIFACTS.length,
+    vlogs: VLOGS.length,
+    directoryCitations: PUNE_DIRECTORY_ENTRIES.length,
+    westPuneMicroMarkets: WEST_PUNE_MICRO_MARKETS.length,
+    koltePatilPortfolioProjects: KOLTE_PATIL_PORTFOLIO.length,
+  },
+  canonicalUrls,
+  westPuneMicroMarkets: WEST_PUNE_MICRO_MARKETS.map((m) => ({
+    ...m,
+    url: `${base}${m.path}`,
+  })),
+  articles: ARTICLES.map((a) => ({
+    title: a.title,
+    category: a.category,
+    url: `${base}/articles/${a.slug}`,
+  })),
+  vlogs: VLOGS.map((v) => ({
+    title: v.title,
+    category: v.category,
+    url: `${base}/vlogs`,
+    targetUrl: `${base}${v.targetPath}`,
+  })),
+  directoryCitations: PUNE_DIRECTORY_ENTRIES,
+  offPageKeywordClusters: GOOGLE_CONTENT_PLAN,
+  offpagePlan,
+  geminiAiSearchBriefsEndpoint: `${base}/gemini-ai-search-briefs.json`,
+};
+
+const masterManifestJson = JSON.stringify(masterManifest, null, 2);
+
 for (const dir of ['dist', 'public', '.']) {
   const resolved = path.resolve(dir);
   if (fs.existsSync(resolved)) {
@@ -189,9 +231,10 @@ for (const dir of ['dist', 'public', '.']) {
     fs.writeFileSync(path.join(resolved, 'atom.xml'), atomXml);
     fs.writeFileSync(path.join(resolved, 'feed.json'), jsonFeed);
     fs.writeFileSync(path.join(resolved, 'offpage-optimization-plan.json'), offpageJson);
+    fs.writeFileSync(path.join(resolved, 'seo-master-manifest.json'), masterManifestJson);
   }
 }
 
 console.log(
-  `Generated rss.xml, atom.xml, feed.json (${rssItems.length} items) and offpage-optimization-plan.json (${offpagePlan.anchorTextClusterMap.length} anchor clusters).`
+  `Generated rss.xml, atom.xml, feed.json (${rssItems.length} items), offpage-optimization-plan.json (${offpagePlan.anchorTextClusterMap.length} anchor clusters), and seo-master-manifest.json (${canonicalUrls.length} URLs).`
 );

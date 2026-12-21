@@ -66,3 +66,8 @@ jobs:
           else
             echo "Cloudflare cache purge secrets not set; skipping."
           fi
+
+      - name: Verify Live Cloudflare Edge, Gemini AI Search & Telemetry
+        run: |
+          curl -fsS "https://littleearthbykoltepatil.com/api/health" | grep -q '"geminiConfigured": true'
+          curl -fsS "https://littleearthbykoltepatil.com/api/ai-search?q=kolte+patil+little+earth+kiwale" | grep -q '"geminiEnabled": true'

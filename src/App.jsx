@@ -34,6 +34,7 @@ import {
 } from './data/projectData';
 import { ARTICLES, RESEARCH_ARTIFACTS } from './data/articlesData';
 import { GOOGLE_CONTENT_PLAN } from './data/contentPlan';
+import { GOOGLE_CONTENT_STRATEGY } from './data/contentStrategy';
 import { VLOGS, PUNE_DIRECTORY_ENTRIES } from './data/vlogsData';
 import {
   DEVELOPER_METRICS,
@@ -142,7 +143,8 @@ export default function App() {
 
       const clusterMatch = TOPICAL_CLUSTER_LINKS.find((l) => l.path === cleanPath);
       const secMatch = SECTIONS.find((s) => s.path === cleanPath);
-      const targetId = clusterMatch?.sectionId || secMatch?.id || 'top';
+      const isStrategyRoute = cleanPath === '/google-content-strategy' || cleanPath === '/content-plan';
+      const targetId = isStrategyRoute ? 'google-content-strategy' : clusterMatch?.sectionId || secMatch?.id || 'top';
 
       if (clusterMatch?.configId) setSelectedConfigId(clusterMatch.configId);
       if (clusterMatch?.planFilter) setPlanFilter(clusterMatch.planFilter);
@@ -512,6 +514,60 @@ export default function App() {
                 <AnimatedCounter target={1} suffix=" Min" />
               </div>
               <div className="metric-label">Mumbai–Pune Expressway</div>
+            </div>
+          </div>
+
+          <div
+            id="google-content-strategy"
+            style={{
+              marginTop: '1.75rem',
+              background: '#142820',
+              color: '#FAF7F2',
+              borderRadius: '20px',
+              padding: '1.75rem',
+            }}
+          >
+            <div style={{ marginBottom: '1.25rem' }}>
+              <span className="eyebrow" style={{ color: '#DFAF7E' }}>Topical Authority &amp; Funnel Architecture</span>
+              <h3 style={{ fontSize: '1.35rem', fontWeight: 600, color: '#FFFFFF', marginTop: '0.35rem' }}>
+                {GOOGLE_CONTENT_STRATEGY.strategyName}
+              </h3>
+            </div>
+            <div
+              style={{
+                display: 'grid',
+                gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))',
+                gap: '0.9rem',
+              }}
+            >
+              {GOOGLE_CONTENT_STRATEGY.pillars.map((pillar) => {
+                const hubPath = pillar.hubUrl.replace('https://littleearthbykoltepatil.com', '') || '/';
+                return (
+                  <a
+                    key={pillar.pillar}
+                    href={hubPath}
+                    onClick={(e) => navigateTo(e, hubPath, 'articles')}
+                    style={{
+                      background: 'rgba(255,255,255,0.06)',
+                      border: '1px solid rgba(223,175,126,0.28)',
+                      borderRadius: '14px',
+                      padding: '1rem',
+                      textDecoration: 'none',
+                      color: '#FAF7F2',
+                      display: 'grid',
+                      gap: '0.35rem',
+                    }}
+                  >
+                    <span style={{ fontSize: '0.68rem', fontWeight: 700, color: '#DFAF7E', textTransform: 'uppercase', letterSpacing: '0.08em' }}>
+                      {pillar.funnelStage} • {pillar.spokes.length} Spokes
+                    </span>
+                    <strong style={{ fontSize: '0.96rem', color: '#FFFFFF' }}>{pillar.pillar}</strong>
+                    <span style={{ fontSize: '0.78rem', color: 'rgba(250,247,242,0.78)' }}>
+                      {pillar.primaryKeywords.join(' · ')}
+                    </span>
+                  </a>
+                );
+              })}
             </div>
           </div>
         </div>
@@ -1156,6 +1212,60 @@ export default function App() {
                   <span style={{ fontSize: '0.78rem', color: '#4E5652' }}>{item.summary}</span>
                 </a>
               ))}
+            </div>
+          </div>
+
+          <div
+            id="google-content-strategy"
+            style={{
+              marginTop: '1.75rem',
+              background: '#142820',
+              color: '#FAF7F2',
+              borderRadius: '20px',
+              padding: '1.75rem',
+            }}
+          >
+            <div style={{ marginBottom: '1.25rem' }}>
+              <span className="eyebrow" style={{ color: '#DFAF7E' }}>Topical Authority &amp; Funnel Architecture</span>
+              <h3 style={{ fontSize: '1.35rem', fontWeight: 600, color: '#FFFFFF', marginTop: '0.35rem' }}>
+                {GOOGLE_CONTENT_STRATEGY.strategyName}
+              </h3>
+            </div>
+            <div
+              style={{
+                display: 'grid',
+                gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))',
+                gap: '0.9rem',
+              }}
+            >
+              {GOOGLE_CONTENT_STRATEGY.pillars.map((pillar) => {
+                const hubPath = pillar.hubUrl.replace('https://littleearthbykoltepatil.com', '') || '/';
+                return (
+                  <a
+                    key={pillar.pillar}
+                    href={hubPath}
+                    onClick={(e) => navigateTo(e, hubPath, 'articles')}
+                    style={{
+                      background: 'rgba(255,255,255,0.06)',
+                      border: '1px solid rgba(223,175,126,0.28)',
+                      borderRadius: '14px',
+                      padding: '1rem',
+                      textDecoration: 'none',
+                      color: '#FAF7F2',
+                      display: 'grid',
+                      gap: '0.35rem',
+                    }}
+                  >
+                    <span style={{ fontSize: '0.68rem', fontWeight: 700, color: '#DFAF7E', textTransform: 'uppercase', letterSpacing: '0.08em' }}>
+                      {pillar.funnelStage} • {pillar.spokes.length} Spokes
+                    </span>
+                    <strong style={{ fontSize: '0.96rem', color: '#FFFFFF' }}>{pillar.pillar}</strong>
+                    <span style={{ fontSize: '0.78rem', color: 'rgba(250,247,242,0.78)' }}>
+                      {pillar.primaryKeywords.join(' · ')}
+                    </span>
+                  </a>
+                );
+              })}
             </div>
           </div>
         </div>

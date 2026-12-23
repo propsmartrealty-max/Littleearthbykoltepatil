@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T08:21:49.987Z",
+  "generatedAt": "2026-12-23T13:13:53.418Z",
   "canonicalDomain": "https://littleearthbykoltepatil.com",
   "napCitation": {
     "name": "Little Earth by Kolte-Patil, Kiwale, Pimpri-Chinchwad",
@@ -100,6 +100,132 @@
       "name": "Programmatic Off-Page Optimization Plan (JSON)",
       "url": "https://littleearthbykoltepatil.com/offpage-optimization-plan.json",
       "note": "NAP citations, GBP post templates, anchor map & syndication plan"
+    },
+    {
+      "category": "Content Syndication",
+      "name": "Little Earth Kiwale Atom 1.0 & JSON Feed 1.1",
+      "url": "https://littleearthbykoltepatil.com/feed.json",
+      "note": "Machine-readable JSON Feed 1.1 & Atom 1.0 across 40 articles & 4 vlogs"
+    },
+    {
+      "category": "Google Topical Authority",
+      "name": "6-Pillar Google Content Strategy & Funnel Hub",
+      "url": "https://littleearthbykoltepatil.com/google-content-strategy",
+      "note": "BoFu/MoFu/ToFu pillar-cluster architecture across 107 canonical URLs"
+    },
+    {
+      "category": "AI & Agent Discovery",
+      "name": "MCP Resource Card & Cloudflare AI Search API",
+      "url": "https://littleearthbykoltepatil.com/.well-known/mcp.json",
+      "note": "Model Context Protocol (MCP), ARD 1.0, OpenAPI 3.1 & Gemini AI Search"
+    },
+    {
+      "category": "Civic & Regional Authority",
+      "name": "Pimpri-Chinchwad Municipal Corporation (PCMC) Portal",
+      "url": "https://www.pcmcindia.gov.in/",
+      "note": "Official PCMC civic infrastructure & Kiwale–Mamurdi development jurisdiction"
+    }
+  ],
+  "mediumLinkedinSyndicationPack": [
+    {
+      "title": "Kolte Patil Little Earth, Kiwale: Complete 25-Acre Township & Masterplan Guide",
+      "canonicalUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-complete-township-guide",
+      "summary": "An in-depth look at why 800+ families have chosen Little Earth by Kolte-Patil on Kiwale–Mamurdi Road, PCMC—covering masterplan layout, amenities, and sustainable design.",
+      "suggestedTags": [
+        "Kolte Patil Little Earth",
+        "Kiwale Pune",
+        "PCMC Real Estate",
+        "2 BHK 3 BHK Pune"
+      ]
+    },
+    {
+      "title": "2 BHK vs 2.5 BHK vs 3 BHK at Little Earth Kiwale: Carpet Area & Family Fit",
+      "canonicalUrl": "https://littleearthbykoltepatil.com/articles/2-bhk-vs-2-5-bhk-vs-3-bhk-little-earth-kiwale",
+      "summary": "Compare 2 BHK (610–736 sq. ft.), 2.5 BHK (787–860 sq. ft.), and 3 BHK (874–1,092+ sq. ft.) layouts across Towers D1 & D2 to choose the right home.",
+      "suggestedTags": [
+        "Kolte Patil Little Earth",
+        "Kiwale Pune",
+        "PCMC Real Estate",
+        "2 BHK 3 BHK Pune"
+      ]
+    },
+    {
+      "title": "Kiwale vs Ravet vs Punawale: West Pune & PCMC Connectivity Comparison",
+      "canonicalUrl": "https://littleearthbykoltepatil.com/articles/kiwale-vs-ravet-vs-punawale-west-pune-real-estate",
+      "summary": "Evaluating Pune’s top western residential corridors—how Kiwale–Mamurdi compares with Ravet and Punawale on expressway access, township scale, and daily convenience.",
+      "suggestedTags": [
+        "Kolte Patil Little Earth",
+        "Kiwale Pune",
+        "PCMC Real Estate",
+        "2 BHK 3 BHK Pune"
+      ]
+    },
+    {
+      "title": "MahaRERA Verification Guide for Little Earth Kiwale: Building-Wise Breakdown",
+      "canonicalUrl": "https://littleearthbykoltepatil.com/articles/little-earth-kiwale-maharera-verification-guide",
+      "summary": "How to verify Little Earth by Kolte-Patil’s 7 building-wise MahaRERA registration numbers on maharera.mahaonline.gov.in before booking your flat.",
+      "suggestedTags": [
+        "Kolte Patil Little Earth",
+        "Kiwale Pune",
+        "PCMC Real Estate",
+        "2 BHK 3 BHK Pune"
+      ]
+    },
+    {
+      "title": "Living 1 Minute from Mumbai–Pune Expressway: Commute & Lifestyle Around Little Earth",
+      "canonicalUrl": "https://littleearthbykoltepatil.com/articles/little-earth-kiwale-mumbai-pune-expressway-hinjewadi-connectivity",
+      "summary": "Detailed commute guide from Sr. No. 19, Kiwale–Mamurdi Road to Hinjewadi IT Park, Dehu Road Railway Station, Central Business Districts, and PCMC schools.",
+      "suggestedTags": [
+        "Kolte Patil Little Earth",
+        "Kiwale Pune",
+        "PCMC Real Estate",
+        "2 BHK 3 BHK Pune"
+      ]
+    },
+    {
+      "title": "Home Loan, Stamp Duty & Cost Sheet Checklist for Pune Homebuyers",
+      "canonicalUrl": "https://littleearthbykoltepatil.com/articles/home-loan-stamp-duty-cost-sheet-checklist-pune",
+      "summary": "Understand all-inclusive flat pricing components in Pune—carpet area, stamp duty, registration, GST, maintenance, and construction-linked payment plans.",
+      "suggestedTags": [
+        "Kolte Patil Little Earth",
+        "Kiwale Pune",
+        "PCMC Real Estate",
+        "2 BHK 3 BHK Pune"
+      ]
+    },
+    {
+      "title": "Flats in Pimpri-Chinchwad (PCMC): Why Kiwale & Little Earth Stand Out",
+      "canonicalUrl": "https://littleearthbykoltepatil.com/articles/flats-in-pimpri-chinchwad-kiwale-little-earth-guide",
+      "summary": "How Kiwale in Pimpri-Chinchwad combines PCMC civic infrastructure, 1-minute expressway access, and a 25-acre Kolte-Patil township.",
+      "suggestedTags": [
+        "Kolte Patil Little Earth",
+        "Kiwale Pune",
+        "PCMC Real Estate",
+        "2 BHK 3 BHK Pune"
+      ]
+    },
+    {
+      "title": "Kolte-Patil Pune Ecosystem: Little Earth Kiwale vs Life Republic Hinjewadi",
+      "canonicalUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-pune-ecosystem-little-earth-vs-life-republic",
+      "summary": "Comparing Kolte-Patil’s two flagship West Pune townships—Little Earth in Kiwale (PCMC) and Life Republic in Hinjewadi—to find your ideal Pune home.",
+      "suggestedTags": [
+        "Kolte Patil Little Earth",
+        "Kiwale Pune",
+        "PCMC Real Estate",
+        "2 BHK 3 BHK Pune"
+      ]
+    }
+  ],
+  "quoraRedditQaSeedPack": [
+    {
+      "question": "Is Kolte Patil Little Earth in Kiwale, Pune good for families and IT professionals?",
+      "answerSummary": "Little Earth by Kolte-Patil spans 25 acres on Kiwale–Mamurdi Road, PCMC with 800+ families already residing, 5 clubhouses, 21+ amenities, and 1-min access to the Mumbai–Pune Expressway (~20 mins to Hinjewadi IT Park).",
+      "citationUrl": "https://littleearthbykoltepatil.com/kolte-patil-little-earth-review"
+    },
+    {
+      "question": "What are the 2 BHK, 2.5 BHK, and 3 BHK prices and MahaRERA numbers for Little Earth Kiwale?",
+      "answerSummary": "2 BHK (610–736 sq. ft.) starts ₹65L*+, 2.5 BHK (787–860 sq. ft.) ₹82L*+, and 3 BHK in Towers D1 & D2 (874–1,092+ sq. ft.) ₹96L–₹1.10 Cr+*. Building-wise MahaRERA IDs include P52100047721 (C16), P52100047722 (B11), P52100048103 (C10–C11), P52100054068 (C12), P52100054592 (C13), P52100054389 (C14), and P52100014875 (Phase 3).",
+      "citationUrl": "https://littleearthbykoltepatil.com/little-earth-kiwale-rera-details"
     }
   ],
   "anchorTextClusterMap": [

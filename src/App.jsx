@@ -364,16 +364,22 @@ export default function App() {
             aria-label="Little Earth by Kolte-Patil"
           >
             <div className="logo-pill">
-              <img src={ASSETS.logos.koltePatil} alt="Kolte-Patil Developers Pune Logo — Little Earth, Kiwale, PCMC" width="30" height="30" decoding="async" />
+              <picture>
+                <source type="image/webp" srcSet={toWebp(ASSETS.logos.koltePatil)} />
+                <img src={ASSETS.logos.koltePatil} alt="Kolte-Patil Developers Pune Logo — Little Earth, Kiwale, PCMC" width="30" height="30" decoding="async" />
+              </picture>
             </div>
-            <img
-              src={ASSETS.logos.littleEarth}
-              alt="Little Earth by Kolte-Patil, Kiwale, PCMC Official Township Logo"
-              className="le-logo-img"
-              width="63"
-              height="36"
-              decoding="async"
-            />
+            <picture>
+              <source type="image/webp" srcSet={toWebp(ASSETS.logos.littleEarth)} />
+              <img
+                src={ASSETS.logos.littleEarth}
+                alt="Little Earth by Kolte-Patil, Kiwale, PCMC Official Township Logo"
+                className="le-logo-img"
+                width="63"
+                height="36"
+                decoding="async"
+              />
+            </picture>
           </a>
 
           <nav className="nav-links" aria-label="Primary navigation">
@@ -666,14 +672,17 @@ export default function App() {
               <Reveal key={item.label} variant="scale" delay={(idx % 7) * 55}>
                 <div className="amenity-icon-card">
                   <div className="amenity-icon-wrap">
-                    <img
-                      src={item.icon}
-                      alt={`${item.label} amenity at Kolte Patil Little Earth, Kiwale, PCMC`}
-                      width="44"
-                      height="44"
-                      loading="lazy"
-                      decoding="async"
-                    />
+                    <picture>
+                      <source type="image/webp" srcSet={toWebp(item.icon)} />
+                      <img
+                        src={item.icon}
+                        alt={`${item.label} amenity at Kolte Patil Little Earth, Kiwale, PCMC`}
+                        width="44"
+                        height="44"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </picture>
                   </div>
                   <span className="amenity-icon-label">{item.label}</span>
                 </div>
@@ -1624,17 +1633,23 @@ export default function App() {
             <div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.85rem', marginBottom: '1rem' }}>
                 <div className="logo-pill">
-                  <img src={ASSETS.logos.koltePatil} alt="Kolte-Patil Developers Pune Logo — Little Earth, Kiwale, PCMC" width="30" height="30" loading="lazy" decoding="async" />
+                  <picture>
+                    <source type="image/webp" srcSet={toWebp(ASSETS.logos.koltePatil)} />
+                    <img src={ASSETS.logos.koltePatil} alt="Kolte-Patil Developers Pune Logo — Little Earth, Kiwale, PCMC" width="30" height="30" loading="lazy" decoding="async" />
+                  </picture>
                 </div>
-                <img
-                  src={ASSETS.logos.littleEarth}
-                  alt="Little Earth by Kolte-Patil, Kiwale, PCMC Official Township Logo"
-                  className="le-logo-img"
-                  width="63"
-                  height="36"
-                  loading="lazy"
-                  decoding="async"
-                />
+                <picture>
+                  <source type="image/webp" srcSet={toWebp(ASSETS.logos.littleEarth)} />
+                  <img
+                    src={ASSETS.logos.littleEarth}
+                    alt="Little Earth by Kolte-Patil, Kiwale, PCMC Official Township Logo"
+                    className="le-logo-img"
+                    width="63"
+                    height="36"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
               </div>
               <p style={{ fontSize: '0.88rem', maxWidth: '380px' }}>
                 Little Earth by Kolte-Patil — 2, 2.5 &amp; 3 BHK residences on Kiwale–Mamurdi

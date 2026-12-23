@@ -78,4 +78,28 @@ export const PUNE_DIRECTORY_ENTRIES = [
     url: 'https://littleearthbykoltepatil.com/offpage-optimization-plan.json',
     note: 'NAP citations, GBP post templates, anchor map & syndication plan',
   },
+  {
+    category: 'Content Syndication',
+    name: 'Little Earth Kiwale Atom 1.0 & JSON Feed 1.1',
+    url: 'https://littleearthbykoltepatil.com/feed.json',
+    note: 'Machine-readable JSON Feed 1.1 & Atom 1.0 across 40 articles & 4 vlogs',
+  },
+  {
+    category: 'Google Topical Authority',
+    name: '6-Pillar Google Content Strategy & Funnel Hub',
+    url: 'https://littleearthbykoltepatil.com/google-content-strategy',
+    note: 'BoFu/MoFu/ToFu pillar-cluster architecture across 107 canonical URLs',
+  },
+  {
+    category: 'AI & Agent Discovery',
+    name: 'MCP Resource Card & Cloudflare AI Search API',
+    url: 'https://littleearthbykoltepatil.com/.well-known/mcp.json',
+    note: 'Model Context Protocol (MCP), ARD 1.0, OpenAPI 3.1 & Gemini AI Search',
+  },
+  {
+    category: 'Civic & Regional Authority',
+    name: 'Pimpri-Chinchwad Municipal Corporation (PCMC) Portal',
+    url: 'https://www.pcmcindia.gov.in/',
+    note: 'Official PCMC civic infrastructure & Kiwale–Mamurdi development jurisdiction',
+  },
 ];

@@ -110,6 +110,26 @@ const offpagePlan = {
     duration: v.duration,
   })),
   verifiedDirectoryCitations: PUNE_DIRECTORY_ENTRIES,
+  mediumLinkedinSyndicationPack: ARTICLES.slice(0, 8).map((a) => ({
+    title: a.title,
+    canonicalUrl: `${base}/articles/${a.slug}`,
+    summary: a.excerpt,
+    suggestedTags: ['Kolte Patil Little Earth', 'Kiwale Pune', 'PCMC Real Estate', '2 BHK 3 BHK Pune'],
+  })),
+  quoraRedditQaSeedPack: [
+    {
+      question: 'Is Kolte Patil Little Earth in Kiwale, Pune good for families and IT professionals?',
+      answerSummary:
+        'Little Earth by Kolte-Patil spans 25 acres on Kiwale–Mamurdi Road, PCMC with 800+ families already residing, 5 clubhouses, 21+ amenities, and 1-min access to the Mumbai–Pune Expressway (~20 mins to Hinjewadi IT Park).',
+      citationUrl: `${base}/kolte-patil-little-earth-review`,
+    },
+    {
+      question: 'What are the 2 BHK, 2.5 BHK, and 3 BHK prices and MahaRERA numbers for Little Earth Kiwale?',
+      answerSummary:
+        '2 BHK (610–736 sq. ft.) starts ₹65L*+, 2.5 BHK (787–860 sq. ft.) ₹82L*+, and 3 BHK in Towers D1 & D2 (874–1,092+ sq. ft.) ₹96L–₹1.10 Cr+*. Building-wise MahaRERA IDs include P52100047721 (C16), P52100047722 (B11), P52100048103 (C10–C11), P52100054068 (C12), P52100054592 (C13), P52100054389 (C14), and P52100014875 (Phase 3).',
+      citationUrl: `${base}/little-earth-kiwale-rera-details`,
+    },
+  ],
   anchorTextClusterMap: GOOGLE_CONTENT_PLAN.map((c) => ({
     anchor: c.primaryKeyword,
     targetUrl: c.targetUrl,

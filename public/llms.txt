@@ -42,6 +42,7 @@ For the complete machine-readable property knowledge base (all 24 floor plans, t
 - [NLWeb Search Manifest](https://littleearthbykoltepatil.com/.well-known/nlweb.json): Cloudflare AI Search & NLWeb discovery manifest.
 - [Gemini AI Search Briefs](https://littleearthbykoltepatil.com/gemini-ai-search-briefs.json): Gemini-calibrated entity summary and AI citation answers.
 - [Keyword Permutation Matrix](https://littleearthbykoltepatil.com/keyword-permutation-matrix.json): Structured keyword permutation and canonical URL routing map.
+- [Google Content Strategy](https://littleearthbykoltepatil.com/google-content-strategy.json): 6-pillar BoFu/MoFu/ToFu topical authority architecture and GSC optimization cadence.
 - [AI Catalog (ARD 1.0)](https://littleearthbykoltepatil.com/.well-known/ai-catalog.json): Agentic Resource Discovery manifest.
 
 ## Optional

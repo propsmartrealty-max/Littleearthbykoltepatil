@@ -14,6 +14,7 @@ const jsonFiles = [
   'dist/seo-master-manifest.json',
   'dist/keyword-permutation-matrix.json',
   'dist/google-content-plan.json',
+  'dist/google-content-strategy.json',
   'dist/offpage-optimization-plan.json',
   'dist/gemini-ai-search-briefs.json',
 ];

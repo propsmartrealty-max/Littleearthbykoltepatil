@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import { ARTICLES, RESEARCH_ARTIFACTS } from '../src/data/articlesData.js';
 import { GOOGLE_CONTENT_PLAN } from '../src/data/contentPlan.js';
+import { GOOGLE_CONTENT_STRATEGY } from '../src/data/contentStrategy.js';
 import { FAQS } from '../src/data/faqsData.js';
 import { buildKeywordPermutationMatrix } from '../src/data/keywordMatrix.js';
 import { VLOGS } from '../src/data/vlogsData.js';
@@ -553,6 +554,14 @@ const ROUTES = [
     description:
       'Discover completed & occupied phases at Kolte Patil Little Earth, Kiwale, PCMC with 800+ residing families and operational clubhouses & pool.',
   },
+  {
+    slug: 'google-content-strategy',
+    priority: '0.9',
+    changefreq: 'weekly',
+    title: 'Google Content Strategy & Topical Authority Hub | Little Earth Kiwale',
+    description:
+      '6-pillar Google content strategy, BoFu/MoFu/ToFu funnel architecture, E-E-A-T signals, and GSC optimization loop for Kolte Patil Little Earth, Kiwale.',
+  },
 ];
 
 const escHtml = (s) =>
@@ -642,6 +651,25 @@ const renderSemanticBody = (route) => {
       <ul>${ARTICLES.map((a) => `<li><a href="/articles/${escHtml(a.slug)}">${escHtml(a.title)}</a> — ${escHtml(a.excerpt)}</li>`).join('')}</ul>
       <h3>Research Artifacts</h3>
       <ul>${RESEARCH_ARTIFACTS.map((r) => `<li><strong>${escHtml(r.title)}</strong>: ${escHtml(r.summary)}</li>`).join('')}</ul>
+    </section>`);
+  }
+
+  if (route.slug === 'content-plan' || route.slug === 'google-content-strategy') {
+    extraSections.push(`<section>
+      <h2>${escHtml(GOOGLE_CONTENT_STRATEGY.strategyName)}</h2>
+      <ul>${GOOGLE_CONTENT_STRATEGY.principles.map((p) => `<li>${escHtml(p)}</li>`).join('')}</ul>
+      <table>
+        <caption>6-Pillar Google Content Strategy &amp; Funnel Architecture</caption>
+        <thead><tr><th>Pillar</th><th>Funnel Stage</th><th>Primary Keywords</th><th>Hub &amp; Spokes</th></tr></thead>
+        <tbody>
+          ${GOOGLE_CONTENT_STRATEGY.pillars
+            .map(
+              (p) =>
+                `<tr><td><strong>${escHtml(p.pillar)}</strong></td><td>${escHtml(p.funnelStage)}</td><td>${escHtml(p.primaryKeywords.join(', '))}</td><td><a href="${escHtml(p.hubUrl)}">${escHtml(p.hubUrl)}</a> (${p.spokes.length} spokes)</td></tr>`
+            )
+            .join('')}
+        </tbody>
+      </table>
     </section>`);
   }
 
@@ -994,11 +1022,22 @@ const keywordMatrixPayload = JSON.stringify(
   2
 );
 
+const contentStrategyPayload = JSON.stringify(
+  {
+    generatedAt: buildTimestamp,
+    totalRoutes: ROUTES.length,
+    ...GOOGLE_CONTENT_STRATEGY,
+  },
+  null,
+  2
+);
+
 for (const dir of [distDir, publicDir, rootDir]) {
   fs.writeFileSync(path.join(dir, 'sitemap.xml'), sitemapXml);
   fs.writeFileSync(path.join(dir, 'image-sitemap.xml'), imageSitemapXml);
   fs.writeFileSync(path.join(dir, 'sitemap-index.xml'), sitemapIndexXml);
   fs.writeFileSync(path.join(dir, 'google-content-plan.json'), contentPlanPayload);
+  fs.writeFileSync(path.join(dir, 'google-content-strategy.json'), contentStrategyPayload);
   fs.writeFileSync(path.join(dir, 'keyword-permutation-matrix.json'), keywordMatrixPayload);
 }
 

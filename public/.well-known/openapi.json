@@ -79,6 +79,22 @@
         }
       }
     },
+    "/google-content-strategy.json": {
+      "get": {
+        "operationId": "getLittleEarthGoogleContentStrategy",
+        "summary": "Get 6-pillar Google content strategy and BoFu/MoFu/ToFu hub-and-spoke architecture",
+        "responses": {
+          "200": {
+            "description": "Google Content Strategy JSON",
+            "content": {
+              "application/json": {
+                "schema": { "type": "object" }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/ai-search": {
       "get": {
         "operationId": "searchLittleEarthKnowledgeBase",

@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-21T09:28:50.135Z",
+  "generatedAt": "2026-12-23T08:21:49.987Z",
   "domain": "https://littleearthbykoltepatil.com",
   "totals": {
-    "canonicalUrls": 106,
+    "canonicalUrls": 107,
     "articles": 40,
     "researchArtifacts": 24,
     "vlogs": 4,
@@ -116,7 +116,8 @@
     "https://littleearthbykoltepatil.com/kolte-patil-little-earth-building-c14",
     "https://littleearthbykoltepatil.com/kolte-patil-little-earth-tower-d1",
     "https://littleearthbykoltepatil.com/kolte-patil-little-earth-tower-d2",
-    "https://littleearthbykoltepatil.com/kolte-patil-little-earth-occupied-phases"
+    "https://littleearthbykoltepatil.com/kolte-patil-little-earth-occupied-phases",
+    "https://littleearthbykoltepatil.com/google-content-strategy"
   ],
   "westPuneMicroMarkets": [
     {
@@ -861,7 +862,7 @@
     }
   ],
   "offpagePlan": {
-    "generatedAt": "2026-12-21T09:28:50.135Z",
+    "generatedAt": "2026-12-23T08:21:49.987Z",
     "canonicalDomain": "https://littleearthbykoltepatil.com",
     "napCitation": {
       "name": "Little Earth by Kolte-Patil, Kiwale, Pimpri-Chinchwad",

@@ -11,6 +11,7 @@
     "seo:offpage": "node scripts/offpage-ops.mjs",
     "seo:expand": "node scripts/seo-expand.mjs",
     "seo:gemini": "node scripts/gemini-seo.mjs",
+    "seo:audit": "node scripts/gsc-rank-audit.mjs",
     "verify:infra": "node scripts/verify-infra.mjs"
   },
   "dependencies": {

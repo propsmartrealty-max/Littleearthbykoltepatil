@@ -176,5 +176,3 @@ Sitemap: https://littleearthbykoltepatil.com/image-sitemap.xml
 Sitemap: https://littleearthbykoltepatil.com/rss.xml
 Sitemap: https://littleearthbykoltepatil.com/atom.xml
 Agentmap: https://littleearthbykoltepatil.com/.well-known/ai-catalog.json
-Llms-txt: https://littleearthbykoltepatil.com/llms.txt
-Llms-full-txt: https://littleearthbykoltepatil.com/llms-full.txt

@@ -970,7 +970,7 @@ export default function App() {
             >
               <iframe
                 title="Kolte Patil Little Earth, Kiwale, PCMC on Google Maps"
-                src="https://maps.google.com/maps?q=Kolte+Patil+Little+Earth+Kiwale+Pune+412101&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                src="https://www.google.com/maps?q=Kolte+Patil+Little+Earth+Kiwale+Pune+412101&t=&z=14&ie=UTF8&iwloc=&output=embed"
                 width="100%"
                 height="360"
                 style={{ border: 0, display: 'block' }}

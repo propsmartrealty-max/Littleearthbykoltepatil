@@ -1698,21 +1698,12 @@ export default function App() {
               <h2 style={{ color: '#FFFFFF', fontSize: '0.88rem', marginBottom: '0.85rem', letterSpacing: '0.08em', textTransform: 'uppercase' }}>
                 Site Address &amp; Contact
               </h2>
-              <p style={{ fontSize: '0.86rem', display: 'flex', gap: '0.5rem', marginBottom: '0.75rem' }}>
+              <p style={{ fontSize: '0.86rem', display: 'flex', gap: '0.5rem' }}>
                 <MapPin size={16} color="#DFAF7E" style={{ flexShrink: 0, marginTop: '3px' }} />
                 <span>
                   Sr. No. 19, Kiwale–Mamurdi Road, Kiwale, near MCA International Cricket Stadium,
                   Pune, Maharashtra 412101.
                 </span>
-              </p>
-              <p style={{ fontSize: '0.86rem' }}>
-                <a
-                  href="tel:7744009295"
-                  style={{ color: '#FFFFFF', fontWeight: 600, textDecoration: 'none' }}
-                >
-                  Call Sales Desk
-                </a>{' '}
-                • <span>sales@koltepatil.com</span>
               </p>
             </div>
 
@@ -1862,18 +1853,36 @@ export default function App() {
               borderTop: '1px solid rgba(255,255,255,0.1)',
               paddingTop: '1.5rem',
               fontSize: '0.76rem',
-              color: 'rgba(255,255,255,0.55)',
-              display: 'flex',
-              flexWrap: 'wrap',
-              justifyContent: 'space-between',
-              gap: '1rem',
+              color: 'rgba(255,255,255,0.58)',
+              display: 'grid',
+              gap: '0.85rem',
             }}
           >
-            <span>
-              MahaRERA: C16 (P52100047721), B11 (P52100047722), Masulkar City Phase 3 (P52100014875),
-              C10 &amp; C11 (P52100048103), C12 (P52100054068), C13 (P52100054592), C14 (P52100054389).
-            </span>
-            <span>Kolte-Patil Developers Ltd.</span>
+            <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: '1rem' }}>
+              <span>
+                MahaRERA: C16 (P52100047721), B11 (P52100047722), Masulkar City Phase 3 (P52100014875),
+                C10 &amp; C11 (P52100048103), C12 (P52100054068), C13 (P52100054592), C14 (P52100054389).
+              </span>
+              <span>© {new Date().getFullYear()} Little Earth Kiwale Showcase</span>
+            </div>
+            <p style={{ fontSize: '0.72rem', lineHeight: 1.6, color: 'rgba(255,255,255,0.48)', margin: 0 }}>
+              <strong>Disclaimer:</strong> This website is for informational and marketing purposes
+              only and does not constitute an offer, contract, or official website of the developer.
+              All images, floor plans, masterplans, carpet areas, indicative prices, amenities, and
+              project specifications are subject to change without prior notice and should be
+              independently verified with the developer and on the official MahaRERA portal (
+              <a
+                href="https://maharera.maharashtra.gov.in/"
+                target="_blank"
+                rel="noreferrer"
+                style={{ color: '#DFAF7E', textDecoration: 'underline' }}
+              >
+                maharera.maharashtra.gov.in
+              </a>
+              ). Trademarks, logos, and project names belong to their respective owners. By
+              submitting an enquiry form, you consent to being contacted via phone, SMS, WhatsApp,
+              or email regarding project details.
+            </p>
           </div>
         </div>
       </footer>

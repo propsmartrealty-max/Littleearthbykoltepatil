@@ -1860,17 +1860,18 @@ export default function App() {
           >
             <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: '1rem' }}>
               <span>
-                MahaRERA: C16 (P52100047721), B11 (P52100047722), Masulkar City Phase 3 (P52100014875),
+                Project MahaRERA: C16 (P52100047721), B11 (P52100047722), Masulkar City Phase 3 (P52100014875),
                 C10 &amp; C11 (P52100048103), C12 (P52100054068), C13 (P52100054592), C14 (P52100054389).
               </span>
-              <span>© {new Date().getFullYear()} Little Earth Kiwale Showcase</span>
+              <span>Authorized Marketing Partner of Kolte-Patil Developers Ltd.</span>
             </div>
             <p style={{ fontSize: '0.72rem', lineHeight: 1.6, color: 'rgba(255,255,255,0.48)', margin: 0 }}>
-              <strong>Disclaimer:</strong> This website is for informational and marketing purposes
-              only and does not constitute an offer, contract, or official website of the developer.
-              All images, floor plans, masterplans, carpet areas, indicative prices, amenities, and
-              project specifications are subject to change without prior notice and should be
-              independently verified with the developer and on the official MahaRERA portal (
+              <strong>Disclaimer:</strong> This website is operated by an Authorized Marketing
+              Partner of Kolte-Patil Developers Ltd. for informational and marketing purposes only
+              and is not the official website of the developer. Project details, images, floor
+              plans, carpet areas, indicative prices, and specifications are subject to change
+              without prior notice and should be verified independently on the official MahaRERA
+              portal (
               <a
                 href="https://maharera.maharashtra.gov.in/"
                 target="_blank"
@@ -1880,8 +1881,8 @@ export default function App() {
                 maharera.maharashtra.gov.in
               </a>
               ). Trademarks, logos, and project names belong to their respective owners. By
-              submitting an enquiry form, you consent to being contacted via phone, SMS, WhatsApp,
-              or email regarding project details.
+              submitting an enquiry, you consent to being contacted via phone, SMS, WhatsApp, or
+              email regarding project details.
             </p>
           </div>
         </div>

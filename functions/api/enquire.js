@@ -40,13 +40,14 @@ export async function onRequestPost(context) {
       });
     }
 
-    const name = clean(raw.name, 80);
-    const phone = clean(raw.phone, 24);
-    const email = clean(raw.email, 120);
-    const config = clean(raw.config, 60);
-    const date = clean(raw.date, 30);
-    const time = clean(raw.time, 20);
-    const mode = clean(raw.mode, 30);
+    const name = clean(raw.Name ?? raw.name, 80);
+    const phone = clean(raw.Phone ?? raw.phone, 24);
+    const email = clean(raw.Email ?? raw.email, 120);
+    const config = clean(raw.Configuration ?? raw.config, 60);
+    const enquiryType = clean(raw.EnquiryType ?? raw.mode, 60);
+    const date = clean(raw.PreferredDate ?? raw.date, 30);
+    const time = clean(raw.PreferredTime ?? raw.time, 20);
+    const sourceUrl = clean(raw.SourceURL, 240);
 
     if (!name || phone.replace(/\D/g, '').length < 8) {
       return new Response(
@@ -65,14 +66,15 @@ export async function onRequestPost(context) {
 
     // Explicit allowlist prevents injection of FormSubmit control headers (_cc, _redirect, etc.)
     const safePayload = {
-      name,
-      phone,
-      ...(email ? { email } : {}),
-      ...(config ? { config } : {}),
-      ...(date ? { date } : {}),
-      ...(time ? { time } : {}),
-      ...(mode ? { mode } : {}),
-      _subject: `New Little Earth Kiwale Enquiry: ${name}${config ? ` (${config})` : ''}`,
+      Name: name,
+      Phone: phone,
+      Email: email || 'Not provided',
+      ...(config ? { Configuration: config } : {}),
+      ...(enquiryType ? { EnquiryType: enquiryType } : {}),
+      ...(date ? { PreferredDate: date } : {}),
+      ...(time ? { PreferredTime: time } : {}),
+      ...(sourceUrl ? { SourceURL: sourceUrl } : {}),
+      _subject: `New Little Earth Kiwale ${enquiryType || 'Enquiry'} - ${name}${config ? ` (${config})` : ''}`,
       _template: 'table',
       _captcha: 'false',
     };

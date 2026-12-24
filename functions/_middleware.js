@@ -4,7 +4,23 @@ export async function onRequest(context) {
     url.hostname === 'www.littleearthbykoltepatil.com' ||
     url.hostname.endsWith('.pages.dev')
   ) {
-    const target = `https://littleearthbykoltepatil.com${url.pathname}${url.search}`;
+    const cleanPath =
+      url.pathname.length > 1 && url.pathname.endsWith('/')
+        ? url.pathname.slice(0, -1)
+        : url.pathname;
+    const target = `https://littleearthbykoltepatil.com${cleanPath}${url.search}`;
+    return Response.redirect(target, 301);
+  }
+
+  // Canonicalize trailing slashes on non-root, non-API HTML routes (prevents GSC duplicate/308 loop)
+  if (
+    url.pathname.length > 1 &&
+    url.pathname.endsWith('/') &&
+    !url.pathname.startsWith('/api/') &&
+    !url.pathname.startsWith('/assets/') &&
+    !url.pathname.startsWith('/.well-known/')
+  ) {
+    const target = `https://littleearthbykoltepatil.com${url.pathname.slice(0, -1)}${url.search}`;
     return Response.redirect(target, 301);
   }
 

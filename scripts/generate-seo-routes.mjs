@@ -906,9 +906,9 @@ for (const route of ROUTES.filter((r) => r.slug)) {
     `<div id="root">${renderSemanticBody(route)}</div>`
   );
 
-  const outDir = path.join(distDir, route.slug);
-  fs.mkdirSync(outDir, { recursive: true });
-  fs.writeFileSync(path.join(outDir, 'index.html'), html);
+  const outFile = path.join(distDir, `${route.slug}.html`);
+  fs.mkdirSync(path.dirname(outFile), { recursive: true });
+  fs.writeFileSync(outFile, html);
 }
 
 // 2. Programmatically generate sitemap.xml with xhtml:link hreflang

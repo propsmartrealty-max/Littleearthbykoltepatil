@@ -32,7 +32,11 @@ function walk(dir) {
     const full = path.join(dir, entry.name);
     if (entry.isDirectory() && entry.name !== 'assets' && entry.name !== '.well-known') {
       walk(full);
-    } else if (entry.name === 'index.html') {
+    } else if (
+      entry.name.endsWith('.html') &&
+      entry.name !== '404.html' &&
+      !/^google[a-f0-9]{16}\.html$/i.test(entry.name)
+    ) {
       htmlFiles.push(full);
     }
   }

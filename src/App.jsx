@@ -1745,6 +1745,84 @@ export default function App() {
           <div
             style={{
               borderTop: '1px solid rgba(255,255,255,0.1)',
+              paddingTop: '1.25rem',
+              marginBottom: '1.5rem',
+              display: 'grid',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
+              gap: '1.25rem',
+              fontSize: '0.78rem',
+            }}
+          >
+            <div>
+              <div style={{ fontSize: '0.7rem', letterSpacing: '0.12em', textTransform: 'uppercase', color: '#DFAF7E', fontWeight: 600, marginBottom: '0.55rem' }}>
+                Internal Buildings &amp; Phases
+              </div>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem 0.9rem' }}>
+                {[
+                  ['Tower D1', '/kolte-patil-little-earth-tower-d1'],
+                  ['Tower D2', '/kolte-patil-little-earth-tower-d2'],
+                  ['Building C16', '/kolte-patil-little-earth-building-c16'],
+                  ['Building B11', '/kolte-patil-little-earth-building-b11'],
+                  ['C10 & C11', '/kolte-patil-little-earth-buildings-c10-c11'],
+                  ['Building C12', '/kolte-patil-little-earth-building-c12'],
+                  ['Building C13', '/kolte-patil-little-earth-building-c13'],
+                  ['Building C14', '/kolte-patil-little-earth-building-c14'],
+                  ['Masulkar City Phase 3', '/kolte-patil-little-earth-masulkar-city-phase-3'],
+                  ['Occupied Phases', '/kolte-patil-little-earth-occupied-phases'],
+                ].map(([label, href]) => (
+                  <a key={href} href={href} style={{ color: 'rgba(255,255,255,0.72)', textDecoration: 'none' }}>
+                    {label}
+                  </a>
+                ))}
+              </div>
+            </div>
+
+            <div>
+              <div style={{ fontSize: '0.7rem', letterSpacing: '0.12em', textTransform: 'uppercase', color: '#DFAF7E', fontWeight: 600, marginBottom: '0.55rem' }}>
+                Blogs, Articles &amp; Artifacts
+              </div>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem 0.9rem' }}>
+                {[
+                  ['All 44 Guides & 26 Artifacts', '/articles'],
+                  ['Google Content Strategy', '/google-content-strategy'],
+                  ['Topic Cluster Plan', '/content-plan'],
+                  ['Reviews (2026)', '/articles/kolte-patil-little-earth-kiwale-reviews-pros-cons-buyer-feedback'],
+                  ['NRI UAE/US/UK Guide', '/articles/kolte-patil-little-earth-kiwale-nri-uae-us-uk-investment-guide'],
+                  ['Pune Directory', '/pune-real-estate-directory'],
+                  ['Video Vlogs', '/vlogs'],
+                ].map(([label, href]) => (
+                  <a key={href} href={href} style={{ color: 'rgba(255,255,255,0.72)', textDecoration: 'none' }}>
+                    {label}
+                  </a>
+                ))}
+              </div>
+            </div>
+
+            <div>
+              <div style={{ fontSize: '0.7rem', letterSpacing: '0.12em', textTransform: 'uppercase', color: '#DFAF7E', fontWeight: 600, marginBottom: '0.55rem' }}>
+                Feeds &amp; AI Discovery
+              </div>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem 0.9rem' }}>
+                {[
+                  ['LLMs Guide', '/llms.txt'],
+                  ['Full AI Knowledge Base', '/llms-full.txt'],
+                  ['Cloudflare AI Search', '/api/ai-search?q=little+earth+kiwale'],
+                  ['RSS 2.0', '/rss.xml'],
+                  ['Atom 1.0', '/atom.xml'],
+                  ['JSON Feed 1.1', '/feed.json'],
+                  ['Sitemap Index', '/sitemap-index.xml'],
+                ].map(([label, href]) => (
+                  <a key={href} href={href} style={{ color: 'rgba(255,255,255,0.72)', textDecoration: 'none' }}>
+                    {label}
+                  </a>
+                ))}
+              </div>
+            </div>
+          </div>
+
+          <div
+            style={{
+              borderTop: '1px solid rgba(255,255,255,0.1)',
               paddingTop: '1.5rem',
               fontSize: '0.76rem',
               color: 'rgba(255,255,255,0.55)',

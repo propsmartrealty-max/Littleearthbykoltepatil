@@ -111,6 +111,24 @@ const KOLTE_PATIL_ECOSYSTEM_KEYWORDS = [
   { keyword: 'Kolte Patil Little Earth Tower D1', path: '/kolte-patil-little-earth-tower-d1' },
   { keyword: 'Kolte Patil Little Earth Tower D2', path: '/kolte-patil-little-earth-tower-d2' },
   { keyword: 'Kolte Patil Little Earth occupied phases 800 families', path: '/kolte-patil-little-earth-occupied-phases' },
+  // Broader PCMC, West Pune & East Pune Corridors
+  { keyword: 'Flats in Akurdi Pune near Little Earth Kiwale', path: '/flats-in-pimpri-chinchwad-pune' },
+  { keyword: 'Flats in Nigdi Pradhikaran PCMC Pune', path: '/flats-in-pimpri-chinchwad-pune' },
+  { keyword: 'Flats in Dehu Road Pune near Expressway', path: '/flats-in-kiwale' },
+  { keyword: 'Flats in Gahunje near MCA Stadium Pune', path: '/flats-in-mamurdi' },
+  { keyword: 'Flats in Chinchwad PCMC Pune', path: '/flats-in-pimpri-chinchwad-pune' },
+  { keyword: 'Flats in Talegaon near Mumbai Pune Expressway', path: '/flats-near-mumbai-pune-expressway' },
+  { keyword: 'Flats in Pimple Saudagar Pune Kolte Patil', path: '/flats-in-pimple-saudagar-pune' },
+  { keyword: 'Flats in Baner Pune Kolte Patil', path: '/flats-in-baner-pune' },
+  { keyword: 'Kolte Patil projects Kharadi Wagholi Viman Nagar Pune', path: '/articles/kolte-patil-pune-projects-west-pune-vs-east-pune-guide' },
+  // Global NRI Real Estate Investor Queries (Gulf, Dubai, UAE, USA, UK, Europe, Singapore, Australia)
+  { keyword: 'NRI investment Pune Kolte Patil Little Earth Kiwale', path: '/articles/kolte-patil-little-earth-kiwale-nri-uae-us-uk-investment-guide' },
+  { keyword: 'Dubai UAE NRI buy flat in Pune Kolte Patil Little Earth', path: '/articles/kolte-patil-little-earth-kiwale-nri-uae-us-uk-investment-guide' },
+  { keyword: 'Gulf NRI buy apartment in Pimpri Chinchwad PCMC Pune', path: '/articles/kolte-patil-little-earth-kiwale-nri-uae-us-uk-investment-guide' },
+  { keyword: 'USA UK NRI buy flat in Pune Kolte Patil township', path: '/articles/kolte-patil-little-earth-kiwale-nri-uae-us-uk-investment-guide' },
+  { keyword: 'Singapore Europe NRI investment Pune real estate Kolte Patil', path: '/articles/kolte-patil-little-earth-kiwale-nri-uae-us-uk-investment-guide' },
+  { keyword: 'Australia NRI buy 2 3 BHK flat in Kiwale Pune', path: '/articles/kolte-patil-little-earth-kiwale-nri-uae-us-uk-investment-guide' },
+  { keyword: 'Mumbai to Pune weekend home Little Earth Kiwale Expressway', path: '/articles/kolte-patil-little-earth-kiwale-pune-airport-mumbai-expressway-travel' },
 ];
 
 export function buildKeywordPermutationMatrix() {

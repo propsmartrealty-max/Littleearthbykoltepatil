@@ -278,40 +278,73 @@ export default function App() {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    const cleanName = formData.name.trim();
+    const phoneDigits = formData.phone.replace(/\D/g, '');
+    if (!cleanName || phoneDigits.length < 8) {
+      setSubmitError('Please enter your name and a valid mobile number (at least 8 digits).');
+      return;
+    }
+
     setSubmitting(true);
     setSubmitError('');
-    try {
-      const formSubmitTarget = import.meta.env.VITE_FORMSUBMIT_ENDPOINT;
-      const endpoint = formSubmitTarget
-        ? `https://formsubmit.co/ajax/${encodeURIComponent(formSubmitTarget)}`
-        : '/api/enquire';
-      const res = await fetch(endpoint, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          Accept: 'application/json',
-        },
-        body: JSON.stringify({
-          _subject: `New Little Earth Kiwale ${modalMode === 'brochure' ? 'Brochure Request' : 'Site Visit Enquiry'} - ${formData.name}`,
-          _template: 'table',
-          _captcha: 'false',
-          Name: formData.name,
-          Phone: formData.phone,
-          Email: formData.email || 'Not provided',
-          Configuration: formData.config,
-          EnquiryType: modalMode === 'brochure' ? 'Brochure Download' : 'Site Visit / Virtual Presentation',
-          PreferredDate: formData.date || 'Flexible',
-          PreferredTime: formData.time || '11:00',
-          SourceURL: window.location.href,
-        }),
-      });
-      const data = await res.json().catch(() => ({}));
-      if (!res.ok || data.success === false || data.success === 'false') {
-        throw new Error(data.message || 'Submission failed');
+
+    const payload = {
+      _subject: `New Little Earth Kiwale ${modalMode === 'brochure' ? 'Brochure Request' : 'Site Visit Enquiry'} - ${cleanName}`,
+      _template: 'table',
+      _captcha: 'false',
+      Name: cleanName,
+      Phone: formData.phone.trim(),
+      Email: formData.email.trim() || 'Not provided',
+      Configuration: formData.config,
+      EnquiryType: modalMode === 'brochure' ? 'Brochure Download' : 'Site Visit / Virtual Presentation',
+      PreferredDate: formData.date || 'Flexible',
+      PreferredTime: formData.time || '11:00',
+      SourceURL: window.location.href,
+    };
+
+    const formSubmitTarget = import.meta.env.VITE_FORMSUBMIT_ENDPOINT;
+    const primaryUrl = formSubmitTarget
+      ? `https://formsubmit.co/ajax/${encodeURIComponent(formSubmitTarget)}`
+      : '/api/enquire';
+
+    const postJson = async (url) => {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 15000);
+      try {
+        const res = await fetch(url, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify(payload),
+          signal: ctrl.signal,
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok || data.success === false || data.success === 'false') {
+          throw new Error(data.message || 'Submission failed');
+        }
+        return true;
+      } finally {
+        clearTimeout(timer);
       }
+    };
+
+    try {
+      await postJson(primaryUrl);
       setSubmitted(true);
-    } catch (err) {
-      setSubmitError(err?.message || 'Could not send right now. Please tap WhatsApp or Call Now.');
+    } catch (primaryErr) {
+      if (primaryUrl !== '/api/enquire') {
+        try {
+          await postJson('/api/enquire');
+          setSubmitted(true);
+          return;
+        } catch {
+          // Fall through to friendly user message
+        }
+      }
+      setSubmitError(
+        primaryErr?.name === 'AbortError'
+          ? 'Request timed out. Please tap WhatsApp or Call Now to connect immediately.'
+          : 'Could not submit right now. Please tap WhatsApp or Call Now to connect immediately.'
+      );
     } finally {
       setSubmitting(false);
     }

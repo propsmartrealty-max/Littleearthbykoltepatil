@@ -587,7 +587,7 @@ export const ARTICLES = [
     category: 'Reviews & Analysis',
     readTime: '5 min read',
     publishedAt: '2026-12-11',
-    title: 'Kolte Patil Little Earth, Kiwale Review: Pros, Cons & Resident Lifestyle Feedback',
+    title: 'Kolte-Patil Little Earth Kiwale Reviews: Pros, Cons & Feedback (2026)',
     excerpt:
       'An objective buyer evaluation of Kolte Patil Little Earth in Kiwale, PCMC—covering township scale, Expressway connectivity, carpet areas, and key considerations.',
     keyTakeaways: [

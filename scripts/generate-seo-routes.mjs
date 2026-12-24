@@ -92,11 +92,11 @@ const ROUTES = [
   },
   {
     slug: 'flats-in-kiwale-pcmc',
-    priority: '0.9',
+    priority: '0.95',
     changefreq: 'weekly',
-    title: 'Flats in Kiwale, Pimpri-Chinchwad (PCMC), Pune | Kolte Patil Little Earth',
+    title: 'Little Earth Kiwale: Flats in Kiwale, PCMC | 2, 2.5 & 3 BHK',
     description:
-      'Looking for flats in Kiwale, Pimpri-Chinchwad, Pune? Explore 2, 2.5 & 3 BHK gated township apartments at Kolte Patil Little Earth with 800+ families & 21+ amenities.',
+      'Kolte Patil Little Earth, Kiwale (PCMC), Pune: 25-acre township with 800+ families, 2, 2.5 & 3 BHK flats (₹65L*+), 5 clubhouses & 1-min Expressway access.',
   },
   {
     slug: 'flats-in-pimpri-chinchwad-pune',
@@ -244,11 +244,11 @@ const ROUTES = [
   },
   {
     slug: 'location',
-    priority: '0.9',
+    priority: '0.95',
     changefreq: 'weekly',
-    title: 'Location & Connectivity | Kolte Patil Little Earth, Kiwale, PCMC',
+    title: 'Little Earth Kiwale Address, Directions & Map | Kolte Patil PCMC',
     description:
-      'Located at Sr. No. 19, Kiwale-Mamurdi Road, PCMC, Pune — 1 min from Mumbai-Pune Expressway, 4 mins from Symbiosis Skills University & 7 mins from MCA Stadium.',
+      'Exact address & directions: Sr. No. 19, Kiwale–Mamurdi Rd, near MCA Stadium, PCMC, Pune 412101. 1 min Expressway, 4 mins Symbiosis. Call 7744009295.',
   },
   {
     slug: 'articles',

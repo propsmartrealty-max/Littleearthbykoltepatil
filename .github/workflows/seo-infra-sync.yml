@@ -71,3 +71,13 @@ jobs:
         run: |
           curl -fsS "https://littleearthbykoltepatil.com/api/health" | grep -q '"geminiConfigured": true'
           curl -fsS "https://littleearthbykoltepatil.com/api/ai-search?q=kolte+patil+little+earth+kiwale" | grep -q '"geminiEnabled": true'
+
+      - name: Run Live GSC Rank, Impression & CTR Audit
+        env:
+          GSC_SA_JSON: ${{ secrets.GSC_SA_JSON }}
+        run: |
+          if [ -n "$GSC_SA_JSON" ]; then
+            echo "$GSC_SA_JSON" > /tmp/gsc-sa.json
+            GSC_SA_JSON_PATH=/tmp/gsc-sa.json npm run seo:audit
+            rm -f /tmp/gsc-sa.json
+          fi

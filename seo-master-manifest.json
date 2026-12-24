@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-24T13:30:14.598Z",
+  "generatedAt": "2026-12-24T13:40:32.893Z",
   "domain": "https://littleearthbykoltepatil.com",
   "totals": {
-    "canonicalUrls": 107,
-    "articles": 40,
-    "researchArtifacts": 24,
+    "canonicalUrls": 111,
+    "articles": 44,
+    "researchArtifacts": 26,
     "vlogs": 4,
     "directoryCitations": 10,
     "westPuneMicroMarkets": 9,
@@ -82,6 +82,10 @@
     "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-parking-security-gated-living",
     "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-home-loan-sbi-hdfc-icici-axis",
     "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-pune-ring-road-future-connectivity",
+    "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-nri-uae-us-uk-investment-guide",
+    "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-pune-airport-mumbai-expressway-travel",
+    "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-first-time-homebuyer-checklist",
+    "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-2026-property-market-overview",
     "https://littleearthbykoltepatil.com/maharera-faqs",
     "https://littleearthbykoltepatil.com/little-earth-kiwale-floor-plan",
     "https://littleearthbykoltepatil.com/little-earth-kiwale-cost-sheet",
@@ -393,6 +397,26 @@
       "title": "Mumbai–Pune Expressway, NH-48 & Pune Ring Road: Kiwale’s Connectivity Edge",
       "category": "Infrastructure & Growth",
       "url": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-pune-ring-road-future-connectivity"
+    },
+    {
+      "title": "NRIs in UAE, US, UK & Singapore: Buying at Kolte Patil Little Earth, Kiwale",
+      "category": "Global NRI Guide",
+      "url": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-nri-uae-us-uk-investment-guide"
+    },
+    {
+      "title": "Mumbai–Pune Expressway & Intercity Travel From Little Earth, Kiwale",
+      "category": "Connectivity & Travel",
+      "url": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-pune-airport-mumbai-expressway-travel"
+    },
+    {
+      "title": "First-Time Buyer Checklist for Kolte Patil Little Earth, Kiwale (2026)",
+      "category": "Buyer Checklist",
+      "url": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-first-time-homebuyer-checklist"
+    },
+    {
+      "title": "Kiwale & West Pune Real Estate Overview (2026): Why Little Earth Stands Out",
+      "category": "Market Overview",
+      "url": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-2026-property-market-overview"
     }
   ],
   "vlogs": [
@@ -883,10 +907,50 @@
       "sectionId": "location",
       "schemaType": "BlogPosting + BreadcrumbList",
       "summary": "Expressway, NH-48, Dehu Road Station & Ring Road connectivity."
+    },
+    {
+      "cluster": "Global NRI Investment (UAE/US/UK/SG)",
+      "intent": "International / NRI",
+      "primaryKeyword": "NRI buy flat Kolte Patil Little Earth Kiwale Pune UAE US UK",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-nri-uae-us-uk-investment-guide",
+      "path": "/articles/kolte-patil-little-earth-kiwale-nri-uae-us-uk-investment-guide",
+      "sectionId": "kolte-patil-ecosystem",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "Remote buying roadmap for overseas Indians across UAE, US, UK, SG & AU."
+    },
+    {
+      "cluster": "Mumbai–Pune Intercity Travel",
+      "intent": "Connectivity & Travel",
+      "primaryKeyword": "Little Earth Kiwale Mumbai Pune Expressway travel time",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-pune-airport-mumbai-expressway-travel",
+      "path": "/articles/kolte-patil-little-earth-kiwale-pune-airport-mumbai-expressway-travel",
+      "sectionId": "location",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "1-min Expressway entry for intercity commuters between Pune & Mumbai."
+    },
+    {
+      "cluster": "First-Time Buyer Checklist",
+      "intent": "Buyer Education",
+      "primaryKeyword": "Kolte Patil Little Earth Kiwale buying checklist 2026",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-first-time-homebuyer-checklist",
+      "path": "/articles/kolte-patil-little-earth-kiwale-first-time-homebuyer-checklist",
+      "sectionId": "faqs",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "MahaRERA check, RERA carpet area, cost sheet & sample flat checklist."
+    },
+    {
+      "cluster": "Kiwale & West Pune 2026 Overview",
+      "intent": "Market Research",
+      "primaryKeyword": "Kiwale West Pune real estate 2026 Kolte Patil Little Earth",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-2026-property-market-overview",
+      "path": "/articles/kolte-patil-little-earth-kiwale-2026-property-market-overview",
+      "sectionId": "pune-market",
+      "schemaType": "BlogPosting + BreadcrumbList",
+      "summary": "Objective 2026 look at PCMC civic growth & township demand drivers."
     }
   ],
   "offpagePlan": {
-    "generatedAt": "2026-12-24T13:30:14.598Z",
+    "generatedAt": "2026-12-24T13:40:32.893Z",
     "canonicalDomain": "https://littleearthbykoltepatil.com",
     "napCitation": {
       "name": "Little Earth by Kolte-Patil, Kiwale, Pimpri-Chinchwad",
@@ -1315,6 +1379,26 @@
         "anchor": "Little Earth Kiwale Mumbai Pune Expressway Ring Road",
         "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-pune-ring-road-future-connectivity",
         "intent": "Infrastructure & Growth"
+      },
+      {
+        "anchor": "NRI buy flat Kolte Patil Little Earth Kiwale Pune UAE US UK",
+        "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-nri-uae-us-uk-investment-guide",
+        "intent": "International / NRI"
+      },
+      {
+        "anchor": "Little Earth Kiwale Mumbai Pune Expressway travel time",
+        "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-pune-airport-mumbai-expressway-travel",
+        "intent": "Connectivity & Travel"
+      },
+      {
+        "anchor": "Kolte Patil Little Earth Kiwale buying checklist 2026",
+        "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-first-time-homebuyer-checklist",
+        "intent": "Buyer Education"
+      },
+      {
+        "anchor": "Kiwale West Pune real estate 2026 Kolte Patil Little Earth",
+        "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-2026-property-market-overview",
+        "intent": "Market Research"
       }
     ]
   },

@@ -311,6 +311,32 @@ export const RESEARCH_ARTIFACTS = [
       { k: 'Green Cover', v: 'Central Landscaped Park & Pocket Parks' },
     ],
   },
+  {
+    id: 'little-earth-kiwale-global-nri-hubs-matrix',
+    tag: 'Global NRI Investment Artifact',
+    title: 'Global NRI Buyer Guide: UAE, US, UK, Singapore & Australia',
+    summary:
+      'Country-agnostic remote buying framework for overseas Indians investing in Kolte Patil Little Earth, Kiwale, PCMC.',
+    metrics: [
+      { k: 'Primary NRI Hubs', v: 'UAE, USA, UK, Singapore, Europe & Australia' },
+      { k: 'Virtual Evaluation', v: 'Live Video Tours, Floor Plans & Brochure Pack' },
+      { k: 'FEMA & Remittance', v: 'NRE / NRO Account Payments & KYC Verification' },
+      { k: 'Remote Execution', v: 'Consulate-Attested POA & Dedicated NRI Lounge' },
+    ],
+  },
+  {
+    id: 'little-earth-kiwale-2026-buyer-checklist',
+    tag: 'Due Diligence Checklist Artifact',
+    title: 'First-Time Buyer 6-Point Verification Checklist',
+    summary:
+      'Essential steps every Pune homebuyer should complete before booking at Little Earth by Kolte-Patil, Kiwale.',
+    metrics: [
+      { k: '1. MahaRERA Match', v: 'Verify Exact Building ID (C10–C16, B11, Phase 3)' },
+      { k: '2. Carpet & Floor Plan', v: 'Review RERA Carpet Area Across 24 Unit Plans' },
+      { k: '3. Official Cost Sheet', v: 'Confirm Agreement Value, Stamp Duty, GST & CLP' },
+      { k: '4. Site & Community', v: 'Walk Delivered Phases (800+ Residing Families)' },
+    ],
+  },
 ];
 
 export const ARTICLES = [
@@ -1167,6 +1193,86 @@ export const ARTICLES = [
       {
         heading: 'Long-Term Transit Resilience in PCMC',
         body: 'Direct highway access reduces daily commute friction to Hinjewadi (~20 mins), Wakad, Akurdi, Nigdi, and Talegaon.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-kiwale-nri-uae-us-uk-investment-guide',
+    category: 'Global NRI Guide',
+    readTime: '5 min read',
+    publishedAt: '2026-12-24',
+    title: 'NRIs in UAE, US, UK & Singapore: Buying at Kolte Patil Little Earth, Kiwale',
+    excerpt:
+      'Complete remote buying roadmap for global NRIs interested in 2, 2.5 & 3 BHK flats at Kolte Patil Little Earth, Kiwale, PCMC, Pune.',
+    keyTakeaways: [
+      'Dedicated Kolte-Patil NRI Lounge supports buyers across UAE, USA, UK, Singapore & Australia.',
+      'Transparent building-wise MahaRERA verification (C10–C16, B11, Masulkar City Phase 3).',
+      'Schedule a virtual walkthrough or request digital floor plans on +91-7744009295.',
+    ],
+    sections: [
+      {
+        heading: 'Remote-Ready Township Investing in Pune',
+        body: 'Overseas buyers increasingly prefer established 25-acre townships by BSE/NSE-listed developers. With 800+ families already residing in Little Earth Kiwale and clear MahaRERA compliance, NRIs can evaluate layouts, banking tie-ups, and site conditions remotely with full transparency.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-kiwale-pune-airport-mumbai-expressway-travel',
+    category: 'Connectivity & Travel',
+    readTime: '4 min read',
+    publishedAt: '2026-12-24',
+    title: 'Mumbai–Pune Expressway & Intercity Travel From Little Earth, Kiwale',
+    excerpt:
+      'Why frequent Mumbai–Pune commuters and travellers choose Kolte Patil Little Earth, Kiwale—just 1 minute from the Expressway entry.',
+    keyTakeaways: [
+      '1-minute direct access to the Mumbai–Pune Expressway eliminates inner-city bottlenecks.',
+      '5 minutes to Dehu Road Railway Station and ~20 minutes to Hinjewadi IT Park.',
+      'Convenient access for Navi Mumbai, Panvel, Lonavala, and Talegaon travel.',
+    ],
+    sections: [
+      {
+        heading: 'Gateway Between Pune’s Tech Belt and Mumbai',
+        body: 'For hybrid professionals and business owners travelling between Pune and Mumbai, Kiwale–Mamurdi Road offers rare doorstep Expressway convenience paired with a calm 25-acre gated neighbourhood.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-kiwale-first-time-homebuyer-checklist',
+    category: 'Buyer Checklist',
+    readTime: '5 min read',
+    publishedAt: '2026-12-24',
+    title: 'First-Time Buyer Checklist for Kolte Patil Little Earth, Kiwale (2026)',
+    excerpt:
+      'A step-by-step guide to MahaRERA verification, RERA carpet area checks, cost sheet review, home loans, and sample flat inspection in Kiwale.',
+    keyTakeaways: [
+      'Always verify the specific building’s MahaRERA ID before booking.',
+      'Compare 2 BHK Smart (610–736), 2.5 BHK Luxe (787–860) & 3 BHK Grand (874–1,092+ sq. ft.).',
+      'Walk the occupied phases and 72-ft green-way boulevard during your site visit.',
+    ],
+    sections: [
+      {
+        heading: 'Making an Informed Pune Home Purchase',
+        body: 'Start by checking your preferred wing’s MahaRERA registration, reviewing the all-inclusive cost sheet (stamp duty, registration, GST, parking, and CLP milestones), and confirming bank loan eligibility.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-kiwale-2026-property-market-overview',
+    category: 'Market Overview',
+    readTime: '5 min read',
+    publishedAt: '2026-12-24',
+    title: 'Kiwale & West Pune Real Estate Overview (2026): Why Little Earth Stands Out',
+    excerpt:
+      'An objective 2026 look at infrastructure growth, end-user demand, and integrated township advantages across Kiwale, Mamurdi, Ravet & PCMC.',
+    keyTakeaways: [
+      'Strong PCMC civic infrastructure combined with direct Expressway & NH-48 connectivity.',
+      'Consistent demand from Hinjewadi IT Park, Talawade IT Park & PCMC industrial belts.',
+      '25-acre Kolte-Patil township scale differentiates Little Earth from standalone plots.',
+    ],
+    sections: [
+      {
+        heading: 'End-User Driven Demand in West Pune',
+        body: 'Unlike speculative outer belts, Kiwale–Mamurdi sits right next to established residential markets (Ravet, Nigdi, Pradhikaran, Punawale) and major employment hubs, supporting sustained family homeownership.',
       },
     ],
   },

@@ -67,6 +67,52 @@ const TRANSACTIONAL_AND_TRUST = [
   { keyword: 'Kolte Patil Pune projects ecosystem', path: '/kolte-patil-ecosystem' },
 ];
 
+const KOLTE_PATIL_ECOSYSTEM_KEYWORDS = [
+  // Townships & West Pune Residential
+  { keyword: 'Kolte Patil Life Republic Hinjewadi', path: '/kolte-patil-pune-projects' },
+  { keyword: 'Kolte Patil Little Earth vs Life Republic', path: '/articles/kolte-patil-pune-ecosystem-little-earth-vs-life-republic' },
+  { keyword: 'Kolte Patil Green Olive Hinjewadi', path: '/kolte-patil-pune-projects' },
+  { keyword: 'Kolte Patil Western Avenue Wakad', path: '/kolte-patil-pune-projects' },
+  { keyword: 'Kolte Patil IVA Wakad', path: '/kolte-patil-pune-projects' },
+  { keyword: 'Kolte Patil Stargaze Bavdhan', path: '/kolte-patil-pune-projects' },
+  // 24K Luxury
+  { keyword: 'Kolte Patil 24K Stargaze Bavdhan', path: '/articles/kolte-patil-24k-luxury-vs-little-earth-township-living' },
+  { keyword: 'Kolte Patil 24K Manor Pimple Nilakh', path: '/articles/kolte-patil-24k-luxury-vs-little-earth-township-living' },
+  { keyword: 'Kolte Patil 24K Opula Pimple Nilakh', path: '/articles/kolte-patil-24k-luxury-vs-little-earth-township-living' },
+  { keyword: 'Kolte Patil 24K Atria Kharadi', path: '/articles/kolte-patil-24k-luxury-vs-little-earth-township-living' },
+  { keyword: 'Kolte Patil 24K Grazio Kharadi', path: '/articles/kolte-patil-24k-luxury-vs-little-earth-township-living' },
+  { keyword: 'Kolte Patil 24K Sereno Baner', path: '/articles/kolte-patil-24k-luxury-vs-little-earth-township-living' },
+  { keyword: 'Kolte Patil 24K Altura Baner', path: '/articles/kolte-patil-24k-luxury-vs-little-earth-township-living' },
+  // East & South Pune
+  { keyword: 'Kolte Patil Tuscan Estate Kharadi', path: '/articles/kolte-patil-pune-projects-west-pune-vs-east-pune-guide' },
+  { keyword: 'Kolte Patil Springshire Wagholi', path: '/articles/kolte-patil-pune-projects-west-pune-vs-east-pune-guide' },
+  { keyword: 'Kolte Patil Equa Wagholi', path: '/articles/kolte-patil-pune-projects-west-pune-vs-east-pune-guide' },
+  { keyword: 'Kolte Patil Three Jewels Katraj', path: '/articles/kolte-patil-pune-projects-west-pune-vs-east-pune-guide' },
+  // Commercial
+  { keyword: 'Kolte Patil City Vista Kharadi', path: '/kolte-patil-ecosystem' },
+  { keyword: 'Kolte Patil City Avenue Wakad', path: '/kolte-patil-ecosystem' },
+  { keyword: 'Kolte Patil Florence commercial Pune', path: '/kolte-patil-ecosystem' },
+  { keyword: 'Kolte Patil Giga Viman Nagar', path: '/kolte-patil-ecosystem' },
+  { keyword: 'Kolte Patil K52 Koregaon Park Annexe', path: '/kolte-patil-ecosystem' },
+  // Mumbai, Navi Mumbai & Bengaluru
+  { keyword: 'Kolte Patil Vivere Serenova Alora Verge Mumbai', path: '/kolte-patil-ecosystem' },
+  { keyword: 'Kolte Patil La Vita Navi Mumbai', path: '/kolte-patil-ecosystem' },
+  { keyword: 'Kolte Patil Lakeside24 Exente Raaga Mirabilis Bengaluru', path: '/kolte-patil-ecosystem' },
+  // Brand, Legacy, NRI & Internal Little Earth Wings
+  { keyword: 'Kolte Patil Developers Pune legacy 30 years', path: '/articles/kolte-patil-developers-pune-30-year-legacy-track-record' },
+  { keyword: 'Kolte Patil NRI Lounge Pune', path: '/articles/kolte-patil-customer-care-nri-lounge-digital-booking-ecosystem' },
+  { keyword: 'Kolte Patil Little Earth Building C16', path: '/kolte-patil-little-earth-building-c16' },
+  { keyword: 'Kolte Patil Little Earth Building B11', path: '/kolte-patil-little-earth-building-b11' },
+  { keyword: 'Kolte Patil Little Earth Buildings C10 C11', path: '/kolte-patil-little-earth-buildings-c10-c11' },
+  { keyword: 'Kolte Patil Little Earth Building C12', path: '/kolte-patil-little-earth-building-c12' },
+  { keyword: 'Kolte Patil Little Earth Building C13', path: '/kolte-patil-little-earth-building-c13' },
+  { keyword: 'Kolte Patil Little Earth Building C14', path: '/kolte-patil-little-earth-building-c14' },
+  { keyword: 'Kolte Patil Little Earth Masulkar City Phase 3', path: '/kolte-patil-little-earth-masulkar-city-phase-3' },
+  { keyword: 'Kolte Patil Little Earth Tower D1', path: '/kolte-patil-little-earth-tower-d1' },
+  { keyword: 'Kolte Patil Little Earth Tower D2', path: '/kolte-patil-little-earth-tower-d2' },
+  { keyword: 'Kolte Patil Little Earth occupied phases 800 families', path: '/kolte-patil-little-earth-occupied-phases' },
+];
+
 export function buildKeywordPermutationMatrix() {
   const entries = [];
   const seen = new Set();
@@ -117,6 +163,11 @@ export function buildKeywordPermutationMatrix() {
   // 4. Transactional, RERA, Possession, Comparison & Budget Permutations
   for (const item of TRANSACTIONAL_AND_TRUST) {
     add(item.keyword, item.path, 'Transactional & Trust');
+  }
+
+  // 5. Complete Kolte-Patil Ecosystem & Internal Wings
+  for (const item of KOLTE_PATIL_ECOSYSTEM_KEYWORDS) {
+    add(item.keyword, item.path, 'Kolte-Patil Ecosystem & Wings');
   }
 
   return entries;

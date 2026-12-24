@@ -259,4 +259,24 @@ export const FAQS = [
     q: 'How does Little Earth Kiwale connect to Talawade IT Park, Talegaon MIDC, and Chinchwad?',
     a: 'Via Kiwale–Mamurdi Road, NH-48, and Dehu Road–PCMC arterial roads, residents reach Talawade IT Park, Chinchwad, Akurdi, Nigdi, and Talegaon MIDC within 10–25 minutes.',
   },
+  {
+    category: 'Kolte-Patil Ecosystem',
+    q: 'How can NRIs in UAE, US, UK, Singapore, or Australia book a flat at Little Earth Kiwale?',
+    a: 'Overseas buyers can schedule a live virtual walkthrough, verify building-wise MahaRERA IDs online, and complete FEMA-compliant documentation through Kolte-Patil’s dedicated NRI Lounge by calling or messaging +91-7744009295.',
+  },
+  {
+    category: 'Location & Connectivity',
+    q: 'Is Kolte Patil Little Earth, Kiwale convenient for frequent Mumbai–Pune travellers?',
+    a: 'Yes. Located just 1 minute from the Mumbai–Pune Expressway entry on Kiwale–Mamurdi Road, residents enjoy direct intercity connectivity without crossing congested inner-Pune traffic.',
+  },
+  {
+    category: 'Configurations & Price',
+    q: 'What should first-time buyers verify before booking at Little Earth Kiwale?',
+    a: 'First-time buyers should match their preferred wing to its exact MahaRERA ID, inspect the RERA carpet area on the unit floor plan, review the all-inclusive cost sheet (stamp duty, registration, GST, parking), and visit the occupied phases.',
+  },
+  {
+    category: 'MahaRERA & Legal',
+    q: 'Where can buyers find the official site address, directions, and map for Little Earth Kiwale?',
+    a: 'The official site address is Sr. No. 19, Kiwale–Mamurdi Road, Kiwale, near MCA International Cricket Stadium, Pimpri-Chinchwad (PCMC), Pune 412101. View directions at https://littleearthbykoltepatil.com/location.',
+  },
 ];

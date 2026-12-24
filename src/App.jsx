@@ -281,7 +281,11 @@ export default function App() {
     setSubmitting(true);
     setSubmitError('');
     try {
-      const res = await fetch('/api/enquire', {
+      const formSubmitTarget = import.meta.env.VITE_FORMSUBMIT_ENDPOINT;
+      const endpoint = formSubmitTarget
+        ? `https://formsubmit.co/ajax/${encodeURIComponent(formSubmitTarget)}`
+        : '/api/enquire';
+      const res = await fetch(endpoint, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

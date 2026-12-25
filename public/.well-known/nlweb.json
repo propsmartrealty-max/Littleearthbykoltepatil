@@ -3,13 +3,19 @@
   "name": "Kolte Patil Little Earth, Kiwale — Cloudflare AI Search & NLWeb",
   "description": "Natural-language search endpoint and structured feeds for Kolte Patil Little Earth, Kiwale, Pimpri-Chinchwad (PCMC), Pune.",
   "ask_endpoint": "https://littleearthbykoltepatil.com/api/ai-search",
+  "seo_boost_endpoint": "https://littleearthbykoltepatil.com/api/seo-boost",
   "methods": ["GET", "POST"],
   "query_parameter": "q",
+  "format_parameter": "format",
+  "supports_markdown_accept": true,
   "feeds": {
     "rss": "https://littleearthbykoltepatil.com/rss.xml",
     "atom": "https://littleearthbykoltepatil.com/atom.xml",
     "json": "https://littleearthbykoltepatil.com/feed.json",
     "sitemap": "https://littleearthbykoltepatil.com/sitemap.xml",
-    "llms": "https://littleearthbykoltepatil.com/llms-full.txt"
+    "llms": "https://littleearthbykoltepatil.com/llms-full.txt",
+    "gemini_briefs": "https://littleearthbykoltepatil.com/gemini-ai-search-briefs.json",
+    "google_content_plan": "https://littleearthbykoltepatil.com/google-content-plan.json",
+    "google_content_strategy": "https://littleearthbykoltepatil.com/google-content-strategy.json"
   }
 }

@@ -2,7 +2,7 @@
   "mcpVersion": "2025-03-26",
   "name": "little-earth-kolte-patil-kiwale",
   "displayName": "Kolte Patil Little Earth, Kiwale — AI & MCP Resource Hub",
-  "description": "Official Model Context Protocol (MCP) discovery card for Kolte Patil Little Earth, Kiwale, PCMC, Pune — 2, 2.5 & 3 BHK residences, floor plans, pricing, MahaRERA, and live /api/ai-search.",
+  "description": "Official Model Context Protocol (MCP) discovery card for Kolte Patil Little Earth, Kiwale, PCMC, Pune — 2, 2.5 & 3 BHK residences, floor plans, pricing, MahaRERA, and live /api/ai-search + /api/seo-boost.",
   "homepage": "https://littleearthbykoltepatil.com/",
   "capabilities": {
     "resources": true,
@@ -12,7 +12,13 @@
     "url": "https://littleearthbykoltepatil.com/api/ai-search",
     "methods": ["GET", "POST"],
     "queryParam": "q",
+    "formatParam": "format",
     "supportsMarkdownAccept": true
+  },
+  "seoBoostEndpoint": {
+    "url": "https://littleearthbykoltepatil.com/api/seo-boost",
+    "methods": ["GET"],
+    "queryParams": ["q", "live"]
   },
   "resources": [
     {
@@ -22,22 +28,32 @@
     },
     {
       "uri": "https://littleearthbykoltepatil.com/gemini-ai-search-briefs.json",
-      "name": "Gemini AI Search Citation Briefs",
+      "name": "Gemini AI Search Citation Briefs & CTR Recommendations",
       "mimeType": "application/json"
     },
     {
       "uri": "https://littleearthbykoltepatil.com/seo-master-manifest.json",
-      "name": "Master SEO & Content Manifest (69 URLs)",
+      "name": "Master SEO & Content Manifest (111 URLs)",
+      "mimeType": "application/json"
+    },
+    {
+      "uri": "https://littleearthbykoltepatil.com/google-content-plan.json",
+      "name": "Google Content Plan & 44 Keyword Clusters",
+      "mimeType": "application/json"
+    },
+    {
+      "uri": "https://littleearthbykoltepatil.com/google-content-strategy.json",
+      "name": "Google 6-Pillar Content Strategy",
       "mimeType": "application/json"
     },
     {
       "uri": "https://littleearthbykoltepatil.com/keyword-permutation-matrix.json",
-      "name": "Keyword Permutation & Routing Matrix (222 entries)",
+      "name": "Keyword Permutation & Routing Matrix (275 entries)",
       "mimeType": "application/json"
     },
     {
       "uri": "https://littleearthbykoltepatil.com/feed.json",
-      "name": "JSON Feed 1.1 (24 Articles + 4 Vlogs)",
+      "name": "JSON Feed 1.1 (44 Articles + 4 Vlogs)",
       "mimeType": "application/feed+json"
     }
   ]

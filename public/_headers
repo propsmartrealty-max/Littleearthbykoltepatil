@@ -13,12 +13,12 @@
 
 /
   X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
-  Link: <https://littleearthbykoltepatil.com/sitemap-index.xml>; rel="sitemap"; type="application/xml", <https://littleearthbykoltepatil.com/rss.xml>; rel="alternate"; type="application/rss+xml", <https://littleearthbykoltepatil.com/atom.xml>; rel="alternate"; type="application/atom+xml", <https://littleearthbykoltepatil.com/feed.json>; rel="alternate"; type="application/feed+json", <https://littleearthbykoltepatil.com/.well-known/ai-catalog.json>; rel="ai-catalog"; type="application/json", <https://littleearthbykoltepatil.com/.well-known/ard.json>; rel="ard"; type="application/json", <https://littleearthbykoltepatil.com/llms.txt>; rel="alternate"; type="text/markdown"
+  Link: <https://littleearthbykoltepatil.com/sitemap-index.xml>; rel="sitemap"; type="application/xml", <https://littleearthbykoltepatil.com/rss.xml>; rel="alternate"; type="application/rss+xml", <https://littleearthbykoltepatil.com/atom.xml>; rel="alternate"; type="application/atom+xml", <https://littleearthbykoltepatil.com/feed.json>; rel="alternate"; type="application/feed+json", <https://littleearthbykoltepatil.com/.well-known/ai-catalog.json>; rel="ai-catalog"; type="application/json", <https://littleearthbykoltepatil.com/.well-known/ard.json>; rel="ard"; type="application/json", <https://littleearthbykoltepatil.com/.well-known/mcp.json>; rel="mcp"; type="application/json", <https://littleearthbykoltepatil.com/.well-known/agent-card.json>; rel="agent-card"; type="application/json", <https://littleearthbykoltepatil.com/.well-known/openapi.json>; rel="service-desc"; type="application/openapi+json", <https://littleearthbykoltepatil.com/llms.txt>; rel="alternate"; type="text/markdown", <https://littleearthbykoltepatil.com/llms-full.txt>; rel="alternate"; type="text/markdown"
   Cache-Control: public, max-age=0, must-revalidate
 
 /index.html
   X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
-  Link: <https://littleearthbykoltepatil.com/sitemap-index.xml>; rel="sitemap"; type="application/xml", <https://littleearthbykoltepatil.com/rss.xml>; rel="alternate"; type="application/rss+xml", <https://littleearthbykoltepatil.com/atom.xml>; rel="alternate"; type="application/atom+xml", <https://littleearthbykoltepatil.com/feed.json>; rel="alternate"; type="application/feed+json", <https://littleearthbykoltepatil.com/.well-known/ai-catalog.json>; rel="ai-catalog"; type="application/json", <https://littleearthbykoltepatil.com/.well-known/ard.json>; rel="ard"; type="application/json", <https://littleearthbykoltepatil.com/llms.txt>; rel="alternate"; type="text/markdown"
+  Link: <https://littleearthbykoltepatil.com/sitemap-index.xml>; rel="sitemap"; type="application/xml", <https://littleearthbykoltepatil.com/rss.xml>; rel="alternate"; type="application/rss+xml", <https://littleearthbykoltepatil.com/atom.xml>; rel="alternate"; type="application/atom+xml", <https://littleearthbykoltepatil.com/feed.json>; rel="alternate"; type="application/feed+json", <https://littleearthbykoltepatil.com/.well-known/ai-catalog.json>; rel="ai-catalog"; type="application/json", <https://littleearthbykoltepatil.com/.well-known/ard.json>; rel="ard"; type="application/json", <https://littleearthbykoltepatil.com/.well-known/mcp.json>; rel="mcp"; type="application/json", <https://littleearthbykoltepatil.com/.well-known/agent-card.json>; rel="agent-card"; type="application/json", <https://littleearthbykoltepatil.com/.well-known/openapi.json>; rel="service-desc"; type="application/openapi+json", <https://littleearthbykoltepatil.com/llms.txt>; rel="alternate"; type="text/markdown", <https://littleearthbykoltepatil.com/llms-full.txt>; rel="alternate"; type="text/markdown"
   Cache-Control: public, max-age=0, must-revalidate
 
 /articles/*
@@ -127,6 +127,11 @@
   Access-Control-Allow-Origin: *
 
 /keyword-permutation-matrix.json
+  Cache-Control: public, max-age=1800, must-revalidate
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/google-content-plan.json
   Cache-Control: public, max-age=1800, must-revalidate
   Content-Type: application/json; charset=utf-8
   Access-Control-Allow-Origin: *

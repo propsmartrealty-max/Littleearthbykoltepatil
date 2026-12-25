@@ -72,6 +72,27 @@
         "Search Kolte Patil Little Earth Kiwale via AI agent",
         "Fetch MCP resources for Little Earth Kiwale"
       ]
+    },
+    {
+      "identifier": "urn:air:littleearthbykoltepatil.com:api:ai-search",
+      "displayName": "Little Earth Kiwale Grounded AI Search API",
+      "type": "application/json",
+      "url": "https://littleearthbykoltepatil.com/api/ai-search",
+      "description": "Live Cloudflare Pages + Gemini grounded search endpoint with synonym expansion, canonical citations, and Markdown negotiation.",
+      "representativeQueries": [
+        "2 BHK and 3 BHK price at Little Earth Kiwale",
+        "MahaRERA numbers for Little Earth by Kolte-Patil Kiwale"
+      ]
+    },
+    {
+      "identifier": "urn:air:littleearthbykoltepatil.com:api:seo-boost",
+      "displayName": "Little Earth Kiwale Gemini SEO Boost API",
+      "type": "application/json",
+      "url": "https://littleearthbykoltepatil.com/api/seo-boost",
+      "description": "Live Gemini SEO optimization endpoint returning cached briefs, GSC CTR recommendations, and on-demand metadata/FAQ drafts.",
+      "representativeQueries": [
+        "Get SEO metadata and FAQ brief for Kolte Patil Little Earth Kiwale"
+      ]
     }
   ]
 }

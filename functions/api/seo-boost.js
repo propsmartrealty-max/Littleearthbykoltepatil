@@ -4,7 +4,21 @@ const CORS_HEADERS = {
   'Access-Control-Allow-Headers': 'Content-Type, Accept',
   'X-AI-Agent-Ready': 'true',
   'X-Cloudflare-AI-Search': 'enabled',
+  'X-Content-Type-Options': 'nosniff',
 };
+
+function canonicalizeUrl(raw) {
+  if (!raw || typeof raw !== 'string') return raw;
+  try {
+    const u = new URL(raw);
+    if (u.pathname.length > 1 && u.pathname.endsWith('/')) {
+      u.pathname = u.pathname.replace(/\/+$/, '');
+    }
+    return u.toString();
+  } catch (_) {
+    return raw;
+  }
+}
 
 export async function onRequest(context) {
   if (context.request.method === 'OPTIONS') {
@@ -21,7 +35,21 @@ export async function onRequest(context) {
       context.env.ASSETS.fetch(new Request(`${url.origin}/gemini-ai-search-briefs.json`)),
       context.env.ASSETS.fetch(new Request(`${url.origin}/seo-master-manifest.json`)),
     ]);
-    if (bRes.ok) briefs = await bRes.json();
+    if (bRes.ok) {
+      briefs = await bRes.json();
+      if (Array.isArray(briefs.topSearchIntents)) {
+        briefs.topSearchIntents = briefs.topSearchIntents.map((item) => ({
+          ...item,
+          targetUrl: canonicalizeUrl(item.targetUrl),
+        }));
+      }
+      if (Array.isArray(briefs.ctrRecommendations)) {
+        briefs.ctrRecommendations = briefs.ctrRecommendations.map((item) => ({
+          ...item,
+          targetUrl: canonicalizeUrl(item.targetUrl),
+        }));
+      }
+    }
     if (mRes.ok) manifestTotals = (await mRes.json())?.totals || null;
   } catch (_) {}
 
@@ -36,12 +64,15 @@ For the target query "${targetQuery}", return a valid JSON object (no markdown f
 - "faqAnswer" (max 35 words, strictly factual)`;
 
     for (const model of ['gemini-3.5-flash-lite', 'gemini-2.5-flash-lite']) {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 6500);
       try {
         const res = await fetch(
           `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(apiKey)}`,
           {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
+            signal: controller.signal,
             body: JSON.stringify({
               contents: [{ parts: [{ text: prompt }] }],
               generationConfig: { responseMimeType: 'application/json', temperature: 0.2 },
@@ -56,7 +87,9 @@ For the target query "${targetQuery}", return a valid JSON object (no markdown f
             break;
           }
         }
-      } catch (_) {}
+      } catch (_) {} finally {
+        clearTimeout(timer);
+      }
     }
   }
 

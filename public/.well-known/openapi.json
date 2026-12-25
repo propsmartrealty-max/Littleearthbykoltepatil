@@ -95,10 +95,56 @@
         }
       }
     },
+    "/google-content-plan.json": {
+      "get": {
+        "operationId": "getLittleEarthGoogleContentPlan",
+        "summary": "Get 44 keyword clusters and hub targets for Kolte Patil Little Earth, Kiwale",
+        "responses": {
+          "200": {
+            "description": "Google Content Plan JSON",
+            "content": {
+              "application/json": {
+                "schema": { "type": "object" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/seo-boost": {
+      "get": {
+        "operationId": "getLittleEarthSeoBoost",
+        "summary": "Get cached Gemini SEO briefs and optional live SEO tag/FAQ optimization for a target query",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "schema": { "type": "string" },
+            "description": "Target search query (e.g. 'little earth kiwale 2 bhk')"
+          },
+          {
+            "name": "live",
+            "in": "query",
+            "required": false,
+            "schema": { "type": "string", "enum": ["0", "1"] },
+            "description": "Set to 1 to generate live Gemini SEO metadata and FAQ optimization"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "JSON payload with manifest totals, cached briefs, and optional live optimization",
+            "content": {
+              "application/json": { "schema": { "type": "object" } }
+            }
+          }
+        }
+      }
+    },
     "/api/ai-search": {
       "get": {
         "operationId": "searchLittleEarthKnowledgeBase",
-        "summary": "Query Cloudflare AI Search for Kolte Patil Little Earth, Kiwale configurations, pricing, MahaRERA, connectivity & articles",
+        "summary": "Query Cloudflare AI Search + Gemini for Kolte Patil Little Earth, Kiwale configurations, pricing, MahaRERA, connectivity, micro-markets & articles",
         "parameters": [
           {
             "name": "q",
@@ -106,11 +152,44 @@
             "required": false,
             "schema": { "type": "string" },
             "description": "Natural-language search query (e.g. '2 BHK price', 'MahaRERA C16', 'Hinjewadi commute')"
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "required": false,
+            "schema": { "type": "string", "enum": ["json", "markdown"] },
+            "description": "Preferred response format"
           }
         ],
         "responses": {
           "200": {
-            "description": "Ranked JSON or Markdown search results",
+            "description": "Ranked JSON or Markdown grounded search results with citations",
+            "content": {
+              "application/json": { "schema": { "type": "object" } },
+              "text/markdown": { "schema": { "type": "string" } }
+            }
+          }
+        }
+      },
+      "post": {
+        "operationId": "searchLittleEarthKnowledgeBasePost",
+        "summary": "Query Cloudflare AI Search + Gemini via JSON POST body",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "query": { "type": "string" }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Ranked JSON or Markdown grounded search results with citations",
             "content": {
               "application/json": { "schema": { "type": "object" } },
               "text/markdown": { "schema": { "type": "string" } }

@@ -56,6 +56,19 @@ for (const fnFile of ['functions/_middleware.js', 'functions/api/ai-search.js', 
   execSync(`node --check ${fnFile}`, { stdio: 'inherit' });
 }
 
+const securityTxt = path.resolve('dist/.well-known/security.txt');
+if (!fs.existsSync(securityTxt)) {
+  console.error('Missing dist/.well-known/security.txt');
+  process.exit(1);
+}
+
+const mcp = JSON.parse(fs.readFileSync(path.resolve('dist/.well-known/mcp.json'), 'utf8'));
+const mcpManifestEntry = (mcp.resources || []).find((r) => r.uri?.endsWith('/seo-master-manifest.json'));
+if (mcpManifestEntry && !mcpManifestEntry.name.includes(`(${urlCount} URLs)`)) {
+  console.error(`Stale URL count in mcp.json: "${mcpManifestEntry.name}" (expected ${urlCount} URLs)`);
+  process.exit(1);
+}
+
 if (longTitles > 0 || missingAlt > 0 || htmlFiles.length !== urlCount) {
   console.error({ htmlCount: htmlFiles.length, urlCount, longTitles, missingAlt });
   process.exit(1);

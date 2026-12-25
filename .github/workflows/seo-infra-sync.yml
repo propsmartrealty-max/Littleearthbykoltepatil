@@ -3,9 +3,14 @@ name: Enterprise SEO, Gemini & Indexing Sync
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'public/gemini-ai-search-briefs.json'
   schedule:
     - cron: '0 3 * * 1'
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   seo-infra-sync:
@@ -23,7 +28,7 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Build production & 106-URL SSR SEO artifacts
+      - name: Build production & 111-URL SSR SEO artifacts
         run: npm run build
 
       - name: Run Enterprise Infra & Schema Verification
@@ -37,6 +42,19 @@ jobs:
             npm run seo:gemini
           else
             echo "GEMINI_API_KEY secret not set; skipping Gemini refresh."
+          fi
+
+      - name: Commit updated Gemini briefs on schedule or manual run
+        if: github.event_name != 'push'
+        run: |
+          if ! git diff --quiet public/gemini-ai-search-briefs.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add public/gemini-ai-search-briefs.json
+            git commit -m "chore(seo): refresh Gemini AI search briefs [skip ci]"
+            git push
+          else
+            echo "No changes in public/gemini-ai-search-briefs.json"
           fi
 
       - name: Propagate Sitemaps & URLs to GSC, Google Indexing API & IndexNow
@@ -67,10 +85,11 @@ jobs:
             echo "Cloudflare cache purge secrets not set; skipping."
           fi
 
-      - name: Verify Live Cloudflare Edge, Gemini AI Search & Telemetry
+      - name: Verify Live Cloudflare Edge, Gemini AI Search & SEO Boost
         run: |
           curl -fsS "https://littleearthbykoltepatil.com/api/health" | grep -q '"geminiConfigured": true'
           curl -fsS "https://littleearthbykoltepatil.com/api/ai-search?q=kolte+patil+little+earth+kiwale" | grep -q '"geminiEnabled": true'
+          curl -fsS "https://littleearthbykoltepatil.com/api/seo-boost?q=little+earth+kiwale+2+bhk" | grep -q '"geminiConfigured": true'
 
       - name: Run Live GSC Rank, Impression & CTR Audit
         env:
@@ -81,3 +100,12 @@ jobs:
             GSC_SA_JSON_PATH=/tmp/gsc-sa.json npm run seo:audit
             rm -f /tmp/gsc-sa.json
           fi
+
+      - name: Upload GSC Performance Report Artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gsc-performance-report
+          path: gsc-performance-report.json
+          if-no-files-found: ignore
+          retention-days: 30

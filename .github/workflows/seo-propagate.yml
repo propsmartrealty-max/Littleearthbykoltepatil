@@ -1,10 +1,7 @@
-name: Programmatic SEO & Google Indexing Propagation
+name: Programmatic SEO & Google Indexing Propagation (Manual)
 
+# Push & weekly schedule consolidated into seo-infra-sync.yml to avoid duplicate IndexNow/GSC pings.
 on:
-  push:
-    branches: [main]
-  schedule:
-    - cron: '0 6 * * 1' # Weekly Monday 06:00 UTC sitemap & IndexNow refresh
   workflow_dispatch:
 
 jobs:

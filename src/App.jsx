@@ -1868,10 +1868,9 @@ export default function App() {
             <p style={{ fontSize: '0.72rem', lineHeight: 1.6, color: 'rgba(255,255,255,0.48)', margin: 0 }}>
               <strong>Disclaimer:</strong> This website is operated by an Authorized Marketing
               Partner of Kolte-Patil Developers Ltd. (MahaRERA Reg. No. <strong>A031262401295</strong>)
-              for informational and marketing purposes only and is not the official website of the
-              developer. Project details, images, floor plans, carpet areas, indicative prices, and
-              specifications are subject to change without prior notice and should be verified
-              independently on the official MahaRERA portal (
+              for informational and marketing purposes only. Project details, images, floor plans,
+              carpet areas, indicative prices, and specifications are subject to change without
+              prior notice and should be verified independently on the official MahaRERA portal (
               <a
                 href="https://maharera.maharashtra.gov.in/"
                 target="_blank"

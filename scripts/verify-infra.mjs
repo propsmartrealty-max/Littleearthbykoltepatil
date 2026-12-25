@@ -52,7 +52,7 @@ for (const file of htmlFiles) {
   if (!/<img[^>]+alt="[^"]+"/i.test(html)) missingAlt++;
 }
 
-for (const fnFile of ['functions/_middleware.js', 'functions/api/ai-search.js', 'functions/api/health.js', 'functions/api/enquire.js']) {
+for (const fnFile of ['functions/_middleware.js', 'functions/api/ai-search.js', 'functions/api/seo-boost.js', 'functions/api/health.js', 'functions/api/enquire.js']) {
   execSync(`node --check ${fnFile}`, { stdio: 'inherit' });
 }
 

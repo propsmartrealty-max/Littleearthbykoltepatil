@@ -157,7 +157,7 @@ ${contextText}
           signal: controller.signal,
           body: JSON.stringify({
             contents: [{ parts: [{ text: prompt }] }],
-            generationConfig: { temperature: 0.15, maxOutputTokens: 220 },
+            generationConfig: { temperature: 0.15, maxOutputTokens: 400 },
           }),
         }
       );

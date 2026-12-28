@@ -75,6 +75,35 @@ if (aiPlugin?.api?.type !== 'openapi' || !aiPlugin?.api?.url?.endsWith('/.well-k
   process.exit(1);
 }
 
+// Strict RFC 9309 robots.txt directive validation (prevents Lighthouse/Googlebot errors)
+const robotsLines = fs.readFileSync(path.resolve('dist/robots.txt'), 'utf8').split(/\r?\n/);
+const validRobotsDirectives = new Set(['user-agent', 'allow', 'disallow', 'sitemap']);
+for (const [idx, raw] of robotsLines.entries()) {
+  const line = raw.trim();
+  if (!line || line.startsWith('#')) continue;
+  const colon = line.indexOf(':');
+  const directive = colon > 0 ? line.slice(0, colon).trim().toLowerCase() : '';
+  if (!validRobotsDirectives.has(directive)) {
+    console.error(`Invalid robots.txt directive at line ${idx + 1}: "${line}"`);
+    process.exit(1);
+  }
+}
+
+// Verify sitemap-index references both sitemap.xml and image-sitemap.xml
+const sitemapIndex = fs.readFileSync(path.resolve('dist/sitemap-index.xml'), 'utf8');
+if (!sitemapIndex.includes('/sitemap.xml') || !sitemapIndex.includes('/image-sitemap.xml')) {
+  console.error('dist/sitemap-index.xml missing sitemap.xml or image-sitemap.xml');
+  process.exit(1);
+}
+
+// Verify zero trailing slashes on non-root sitemap <loc> entries
+const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+const badLocs = locs.filter((u) => u !== 'https://littleearthbykoltepatil.com/' && u.endsWith('/'));
+if (badLocs.length > 0) {
+  console.error('Trailing-slash canonical URLs found in sitemap.xml:', badLocs.slice(0, 5));
+  process.exit(1);
+}
+
 if (longTitles > 0 || missingAlt > 0 || htmlFiles.length !== urlCount) {
   console.error({ htmlCount: htmlFiles.length, urlCount, longTitles, missingAlt });
   process.exit(1);

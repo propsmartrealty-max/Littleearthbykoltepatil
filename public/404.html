@@ -19,29 +19,44 @@
         padding: 2rem;
       }
       .card {
-        max-width: 480px;
+        max-width: 520px;
         background: rgba(255, 255, 255, 0.06);
         border: 1px solid rgba(223, 175, 126, 0.35);
         border-radius: 20px;
         padding: 2.5rem 2rem;
       }
       h1 {
-        font-size: 2.4rem;
+        font-size: 2.2rem;
         margin: 0 0 0.75rem;
         color: #dfaf7e;
       }
       p {
-        color: rgba(255, 255, 255, 0.8);
+        color: rgba(255, 255, 255, 0.82);
         line-height: 1.6;
-        margin-bottom: 1.75rem;
+        margin-bottom: 1.5rem;
       }
-      a {
+      .cta {
         display: inline-block;
         background: #c28e5c;
         color: #ffffff;
         text-decoration: none;
         font-weight: 600;
         padding: 0.85rem 1.75rem;
+        border-radius: 999px;
+      }
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.6rem;
+        justify-content: center;
+        margin-top: 1.5rem;
+      }
+      .links a {
+        color: #dfaf7e;
+        text-decoration: none;
+        font-size: 0.88rem;
+        padding: 0.45rem 0.9rem;
+        border: 1px solid rgba(223, 175, 126, 0.35);
         border-radius: 999px;
       }
     </style>
@@ -51,9 +66,17 @@
       <h1>404 — Page Not Found</h1>
       <p>
         The page you requested could not be found. Explore 2, 2.5 &amp; 3 BHK residences,
-        floor plans, and amenities at Little Earth by Kolte-Patil, Kiwale, PCMC.
+        floor plans, pricing, and MahaRERA details at Little Earth by Kolte-Patil, Kiwale, PCMC.
       </p>
-      <a href="/">Return to Little Earth Kiwale</a>
+      <a class="cta" href="/">Return to Little Earth Kiwale</a>
+      <nav class="links" aria-label="Popular pages">
+        <a href="/kolte-patil-little-earth-2-bhk">2 BHK Flats</a>
+        <a href="/kolte-patil-little-earth-2-5-bhk">2.5 BHK Flats</a>
+        <a href="/kolte-patil-little-earth-3-bhk">3 BHK Flats</a>
+        <a href="/little-earth-kiwale-price-list">Price List</a>
+        <a href="/maharera-faqs">MahaRERA FAQs</a>
+        <a href="/location">Location &amp; Map</a>
+      </nav>
     </main>
   </body>
 </html>

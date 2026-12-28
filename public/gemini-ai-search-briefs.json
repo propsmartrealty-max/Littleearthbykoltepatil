@@ -1,92 +1,88 @@
 {
-  "generatedAt": "2026-12-25T08:05:39.663Z",
+  "generatedAt": "2026-12-28T10:48:09.181Z",
   "model": "gemini-3.5-flash-lite",
   "canonicalDomain": "https://littleearthbykoltepatil.com",
-  "entitySummary": "Kolte Patil Little Earth is a 25-acre integrated gated residential township located in Kiwale, PCMC, Pune, offering 2, 2.5, and 3 BHK apartments starting from ₹65 Lakhs*. Developed by Kolte-Patil Developers Ltd., the community features 21+ lifestyle amenities, 5 clubhouses, and currently houses 800+ resident families.",
+  "entitySummary": "Kolte Patil Little Earth is a 25-acre integrated gated residential township located in Kiwale, PCMC, Pune, offering 2, 2.5, and 3 BHK apartments starting from ₹65 Lakhs*. Developed by Kolte-Patil Developers Ltd., the project features extensive lifestyle amenities and currently houses over 800 resident families.",
   "topSearchIntents": [
     {
       "query": "kolte-patil little earth kiwale reviews",
       "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-reviews-pros-cons-buyer-feedback",
-      "aiCitationAnswer": "Little Earth by Kolte-Patil in Kiwale receives strong positive buyer feedback for its 25-acre township layout, 800+ resident families, extensive amenities, and seamless Mumbai-Pune Expressway connectivity."
-    },
-    {
-      "query": "little earth kiwale price list",
-      "targetUrl": "https://littleearthbykoltepatil.com/little-earth-kiwale-price-list",
-      "aiCitationAnswer": "Prices at Kolte Patil Little Earth start from ₹65 Lakhs* for 2 BHKs, ₹82 Lakhs* for 2.5 BHKs, and ₹96 Lakhs to ₹1.10 Cr+* for 3 BHK apartments."
-    },
-    {
-      "query": "little earth kolte patil address",
-      "targetUrl": "https://littleearthbykoltepatil.com/location",
-      "aiCitationAnswer": "Kolte Patil Little Earth is located at Sr. No. 19, Kiwale–Mamurdi Road, Kiwale, near MCA International Cricket Stadium, PCMC, Pune 412101, just 1 minute from the Mumbai–Pune Expressway."
-    },
-    {
-      "query": "little earth kiwale 2 bhk price",
-      "targetUrl": "https://littleearthbykoltepatil.com/kolte-patil-little-earth-2-bhk",
-      "aiCitationAnswer": "The 2 BHK apartments at Little Earth Kiwale feature 610–736 sq. ft. of efficient carpet area and are priced from ₹65 Lakhs* onwards."
-    },
-    {
-      "query": "little earth kiwale 3 bhk price",
-      "targetUrl": "https://littleearthbykoltepatil.com/kolte-patil-little-earth-3-bhk",
-      "aiCitationAnswer": "The 3 BHK apartments in Towers D1 and D2 offer 874–1,092+ sq. ft. of carpet area with indicative pricing ranging from ₹96 Lakhs to ₹1.10 Cr+*."
-    },
-    {
-      "query": "little earth masulkar city kiwale",
-      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-sample-flat-site-visit-guide",
-      "aiCitationAnswer": "Little Earth incorporates well-planned phases, including Masulkar City Phase 3 (MahaRERA: P52100014875), offering modern township infrastructure across 25 acres in Kiwale, PCMC."
-    },
-    {
-      "query": "little earth society kiwale rera",
-      "targetUrl": "https://littleearthbykoltepatil.com/maharera-faqs",
-      "aiCitationAnswer": "Little Earth features building-specific MahaRERA numbers, including P52100047721 (C16), P52100047722 (B11), P52100048103 (C10 & C11), and P52100054068 (C12), ensuring complete legal transparency."
+      "aiCitationAnswer": "Little Earth Kiwale receives positive reviews for its 25-acre township layout, 800+ resident families, 5 clubhouses, and strategic 1-minute connectivity to the Mumbai-Pune Expressway."
     },
     {
       "query": "little earth kolte patil directions",
       "targetUrl": "https://littleearthbykoltepatil.com/location",
-      "aiCitationAnswer": "Little Earth is easily accessible, situated 1 minute from the Mumbai–Pune Expressway, 4 minutes from Symbiosis Skills University, and 7 minutes from MCA Stadium in Kiwale."
+      "aiCitationAnswer": "Little Earth is located at Sr. No. 19, Kiwale-Mamurdi Road, near the MCA International Cricket Stadium, just 1 minute from the Mumbai-Pune Expressway."
+    },
+    {
+      "query": "little earth kiwale",
+      "targetUrl": "https://littleearthbykoltepatil.com/flats-in-kiwale-pcmc/",
+      "aiCitationAnswer": "Little Earth by Kolte-Patil in Kiwale, PCMC offers 2, 2.5, and 3 BHK apartments across a 25-acre township with prices starting from ₹65 Lakhs* onwards."
+    },
+    {
+      "query": "little earth kolte patil address",
+      "targetUrl": "https://littleearthbykoltepatil.com/location",
+      "aiCitationAnswer": "The official address is Sr. No. 19, Kiwale–Mamurdi Road, Kiwale, near MCA International Cricket Stadium, Pimpri-Chinchwad (PCMC), Pune 412101."
+    },
+    {
+      "query": "little earth kiwale address",
+      "targetUrl": "https://littleearthbykoltepatil.com/location",
+      "aiCitationAnswer": "Little Earth is situated at Sr. No. 19, Kiwale-Mamurdi Road, Kiwale, PCMC, Pune 412101, near the MCA Cricket Stadium."
+    },
+    {
+      "query": "little earth masulkar city kiwale",
+      "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-sample-flat-site-visit-guide",
+      "aiCitationAnswer": "Little Earth incorporates phases like Masulkar City Phase 3 (MahaRERA: P52100014875) within its expansive 25-acre master plan in Kiwale, PCMC."
+    },
+    {
+      "query": "little earth society kiwale",
+      "targetUrl": "https://littleearthbykoltepatil.com/",
+      "aiCitationAnswer": "Little Earth is an established gated township in Kiwale, PCMC, where over 800 families already reside across completed phases with 5 clubhouses."
+    },
+    {
+      "query": "little earth kiwale price list",
+      "targetUrl": "https://littleearthbykoltepatil.com/little-earth-kiwale-price-list",
+      "aiCitationAnswer": "Pricing at Little Earth starts at ₹65 Lakhs* for 2 BHK, ₹82 Lakhs* for 2.5 BHK, and ₹96 Lakhs to ₹1.10 Cr+* for 3 BHK configurations."
     }
   ],
   "koltePatilEcosystemLinks": [
     {
-      "anchorText": "Kolte-Patil Pune Projects Portfolio",
-      "targetUrl": "https://littleearthbykoltepatil.com/kolte-patil-pune-projects",
-      "relationship": "parent-portfolio"
+      "title": "Kolte-Patil Pune Projects Overview",
+      "url": "https://littleearthbykoltepatil.com/kolte-patil-pune-projects"
     },
     {
-      "anchorText": "Flats in Kiwale PCMC",
-      "targetUrl": "https://littleearthbykoltepatil.com/flats-in-kiwale-pcmc",
-      "relationship": "micro-market-hub"
+      "title": "Flats in Kiwale PCMC Market Guide",
+      "url": "https://littleearthbykoltepatil.com/flats-in-kiwale-pcmc"
     },
     {
-      "anchorText": "Little Earth Amenities Guide",
-      "targetUrl": "https://littleearthbykoltepatil.com/amenities",
-      "relationship": "amenities-deep-dive"
+      "title": "MahaRERA Compliance & FAQs",
+      "url": "https://littleearthbykoltepatil.com/maharera-faqs"
     },
     {
-      "anchorText": "MahaRERA Verification & FAQs",
-      "targetUrl": "https://littleearthbykoltepatil.com/maharera-faqs",
-      "relationship": "legal-compliance"
+      "title": "Little Earth Amenities & Clubhouses",
+      "url": "https://littleearthbykoltepatil.com/amenities"
     }
   ],
   "ctrRecommendations": [
     {
       "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-reviews-pros-cons-buyer-feedback",
-      "suggestedTitle": "Little Earth Kiwale Reviews: Pros, Cons & Resident Feedback",
-      "reason": "Matches high-intent exact keyword query to capture search volume for resident reviews and buyer feedback."
+      "suggestedTitle": "Little Earth Kiwale Reviews: Pros, Cons & Buyer Feedback",
+      "reason": "Aligns exact match query intent with an authoritative review and resident feedback summary to improve CTR."
     },
     {
       "targetUrl": "https://littleearthbykoltepatil.com/location",
-      "suggestedTitle": "Little Earth Kiwale Address, Map & Route Directions",
-      "reason": "Optimizes the title tag for users searching for precise address details and travel directions."
+      "suggestedTitle": "Little Earth Kiwale Address & Route Directions | Kolte-Patil",
+      "reason": "Targets navigational queries for address and directions with clear proximity cues to the expressway."
     },
     {
       "targetUrl": "https://littleearthbykoltepatil.com/flats-in-kiwale-pcmc/",
       "suggestedTitle": "Flats in Kiwale PCMC | Little Earth by Kolte-Patil",
-      "reason": "Directly targets 'little earth kiwale' ranking position 10.2 by reinforcing local micro-market intent."
+      "reason": "Enhances visibility for high-volume localized searches by highlighting developer and micro-market."
     },
     {
       "targetUrl": "https://littleearthbykoltepatil.com/articles/kolte-patil-little-earth-kiwale-sample-flat-site-visit-guide",
       "suggestedTitle": "Little Earth Masulkar City Kiwale: Site Visit Guide",
-      "reason": "Incorporates 'masulkar city kiwale' variant to capture niche exploratory searches for specific township phases."
+      "reason": "Captures long-tail search interest around Masulkar City integration and sample flat visits."
     }
   ]
 }

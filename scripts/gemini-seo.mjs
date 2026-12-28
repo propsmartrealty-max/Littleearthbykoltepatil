@@ -7,6 +7,39 @@ if (!apiKey) {
   process.exit(1);
 }
 
+function canonicalizeUrl(raw) {
+  if (!raw || typeof raw !== 'string') return raw;
+  try {
+    const u = new URL(raw);
+    if (u.pathname.length > 1 && u.pathname.endsWith('/')) {
+      u.pathname = u.pathname.replace(/\/+$/, '');
+    }
+    return u.toString();
+  } catch (_) {
+    return raw;
+  }
+}
+
+function parseJsonLoose(raw) {
+  if (!raw || typeof raw !== 'string') return null;
+  const cleaned = raw
+    .replace(/^```(?:json)?\s*/i, '')
+    .replace(/\s*```$/i, '')
+    .trim();
+  try {
+    return JSON.parse(cleaned);
+  } catch (_) {
+    const start = cleaned.indexOf('{');
+    const end = cleaned.lastIndexOf('}');
+    if (start >= 0 && end > start) {
+      try {
+        return JSON.parse(cleaned.slice(start, end + 1));
+      } catch (_) {}
+    }
+    return null;
+  }
+}
+
 const llmsFull = fs.readFileSync(path.resolve('public/llms-full.txt'), 'utf8');
 const manifest = JSON.parse(fs.readFileSync(path.resolve('public/seo-master-manifest.json'), 'utf8'));
 const gscPath = path.resolve('gsc-performance-report.json');
@@ -22,44 +55,85 @@ ${gscStriking.length ? `\nLive Google Search Console striking-distance queries (
 
 Return a valid JSON object (no markdown fences) with:
 1. "entitySummary": concise 2-sentence canonical entity definition for AI Overviews & LLM citations.
-2. "topSearchIntents": array of 8 high-intent search queries covering Kolte Patil Little Earth Kiwale, 2/2.5/3 BHK, price, MahaRERA, and West Pune (Ravet, Punawale, Mamurdi, Hinjewadi), each with "query", "targetUrl", and "aiCitationAnswer" (max 35 words, factual).
+2. "topSearchIntents": array of 8 high-intent search queries covering Kolte Patil Little Earth Kiwale, 2/2.5/3 BHK, price, MahaRERA, and West Pune (Ravet, Punawale, Mamurdi, Hinjewadi), each with "query", "targetUrl" (no trailing slash except root), and "aiCitationAnswer" (max 35 words, factual).
 3. "koltePatilEcosystemLinks": array of 4 ecosystem cross-links connecting Little Earth Kiwale with Kolte-Patil's Pune portfolio.
-4. "ctrRecommendations": array of up to 4 factual title/snippet improvements targeting the live GSC striking-distance queries above (each with "targetUrl", "suggestedTitle" <= 60 chars, "reason").`;
+4. "ctrRecommendations": array of up to 4 factual title/snippet improvements targeting the live GSC striking-distance queries above (each with "targetUrl" (no trailing slash except root), "suggestedTitle" <= 60 chars, "reason").`;
 
 const models = ['gemini-3.5-flash-lite', 'gemini-2.5-flash-lite', 'gemini-2.5-flash'];
 let usedModel = null;
 let parsed = null;
 
 for (const model of models) {
-  const res = await fetch(
-    `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(apiKey)}`,
-    {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        contents: [{ parts: [{ text: prompt }] }],
-        generationConfig: {
-          responseMimeType: 'application/json',
-          temperature: 0.2,
-        },
-      }),
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 20000);
+  try {
+    const res = await fetch(
+      `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(apiKey)}`,
+      {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        signal: controller.signal,
+        body: JSON.stringify({
+          contents: [{ parts: [{ text: prompt }] }],
+          generationConfig: {
+            responseMimeType: 'application/json',
+            temperature: 0.2,
+          },
+        }),
+      }
+    );
+
+    if (res.ok) {
+      const payload = await res.json();
+      const rawText = payload?.candidates?.[0]?.content?.parts
+        ?.map((p) => (typeof p?.text === 'string' ? p.text : ''))
+        .join('') || '';
+      const candidateParsed = parseJsonLoose(rawText);
+      if (
+        candidateParsed &&
+        typeof candidateParsed.entitySummary === 'string' &&
+        candidateParsed.entitySummary.trim().length > 20 &&
+        Array.isArray(candidateParsed.topSearchIntents) &&
+        candidateParsed.topSearchIntents.length > 0
+      ) {
+        parsed = candidateParsed;
+        usedModel = model;
+        break;
+      }
+      console.warn(`Gemini model ${model} returned invalid/partial JSON; trying fallback...`);
+    } else {
+      console.warn(`Gemini model ${model} returned ${res.status}; trying fallback...`);
     }
-  );
-
-  if (res.ok) {
-    const payload = await res.json();
-    const rawText = payload?.candidates?.[0]?.content?.parts?.[0]?.text || '{}';
-    parsed = JSON.parse(rawText);
-    usedModel = model;
-    break;
+  } catch (err) {
+    console.warn(`Gemini model ${model} error (${err.message}); trying fallback...`);
+  } finally {
+    clearTimeout(timer);
   }
-
-  console.warn(`Gemini model ${model} returned ${res.status}; trying fallback...`);
 }
 
 if (!parsed) {
   console.warn('All Gemini models temporarily unavailable; preserving existing gemini-ai-search-briefs.json.');
   process.exit(0);
+}
+
+// Canonicalize all URLs to prevent trailing-slash drift
+if (Array.isArray(parsed.topSearchIntents)) {
+  parsed.topSearchIntents = parsed.topSearchIntents.map((item) => ({
+    ...item,
+    targetUrl: canonicalizeUrl(item.targetUrl),
+  }));
+}
+if (Array.isArray(parsed.koltePatilEcosystemLinks)) {
+  parsed.koltePatilEcosystemLinks = parsed.koltePatilEcosystemLinks.map((item) => ({
+    ...item,
+    url: canonicalizeUrl(item.url),
+  }));
+}
+if (Array.isArray(parsed.ctrRecommendations)) {
+  parsed.ctrRecommendations = parsed.ctrRecommendations.map((item) => ({
+    ...item,
+    targetUrl: canonicalizeUrl(item.targetUrl),
+  }));
 }
 
 const output = {
@@ -78,5 +152,5 @@ for (const dir of ['public', 'dist']) {
 }
 
 console.log(
-  `Generated gemini-ai-search-briefs.json via ${usedModel} (${(output.topSearchIntents || []).length} AI citation briefs).`
+  `Generated gemini-ai-search-briefs.json via ${usedModel} (${(output.topSearchIntents || []).length} AI citation briefs, canonical URLs normalized).`
 );

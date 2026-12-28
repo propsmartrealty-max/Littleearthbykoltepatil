@@ -129,6 +129,13 @@
             "required": false,
             "schema": { "type": "string", "enum": ["0", "1"] },
             "description": "Set to 1 to generate live Gemini SEO metadata and FAQ optimization"
+          },
+          {
+            "name": "web",
+            "in": "query",
+            "required": false,
+            "schema": { "type": "string", "enum": ["0", "1"] },
+            "description": "Set to 1 to enable Gemini Google Search grounding with automatic fallback"
           }
         ],
         "responses": {
@@ -159,6 +166,13 @@
             "required": false,
             "schema": { "type": "string", "enum": ["json", "markdown"] },
             "description": "Preferred response format"
+          },
+          {
+            "name": "web",
+            "in": "query",
+            "required": false,
+            "schema": { "type": "string", "enum": ["0", "1"] },
+            "description": "Set to 1 to enable Gemini Google Search grounding with automatic fallback"
           }
         ],
         "responses": {
@@ -181,7 +195,8 @@
               "schema": {
                 "type": "object",
                 "properties": {
-                  "query": { "type": "string" }
+                  "query": { "type": "string" },
+                  "web": { "type": "boolean" }
                 }
               }
             }

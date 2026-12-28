@@ -135,7 +135,14 @@
             "in": "query",
             "required": false,
             "schema": { "type": "string", "enum": ["0", "1"] },
-            "description": "Set to 1 to enable Gemini Google Search grounding with automatic fallback"
+            "description": "Set to 1 to enable live web search grounding with automatic fallback"
+          },
+          {
+            "name": "provider",
+            "in": "query",
+            "required": false,
+            "schema": { "type": "string", "enum": ["auto", "gemini", "openai"] },
+            "description": "AI provider selection (auto tries Gemini then OpenAI when configured)"
           }
         ],
         "responses": {
@@ -172,7 +179,14 @@
             "in": "query",
             "required": false,
             "schema": { "type": "string", "enum": ["0", "1"] },
-            "description": "Set to 1 to enable Gemini Google Search grounding with automatic fallback"
+            "description": "Set to 1 to enable live web search grounding with automatic fallback"
+          },
+          {
+            "name": "provider",
+            "in": "query",
+            "required": false,
+            "schema": { "type": "string", "enum": ["auto", "gemini", "openai"] },
+            "description": "AI provider selection (auto tries Gemini then OpenAI when configured)"
           }
         ],
         "responses": {
@@ -196,7 +210,8 @@
                 "type": "object",
                 "properties": {
                   "query": { "type": "string" },
-                  "web": { "type": "boolean" }
+                  "web": { "type": "boolean" },
+                  "provider": { "type": "string", "enum": ["auto", "gemini", "openai"] }
                 }
               }
             }

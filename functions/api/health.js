@@ -17,6 +17,7 @@ export async function onRequest(context) {
         canonicalUrl: 'https://littleearthbykoltepatil.com/',
         totalCanonicalUrls: totalUrls,
         geminiConfigured: Boolean(context.env.GEMINI_API_KEY),
+        openaiConfigured: Boolean(context.env.OPENAI_API_KEY),
         aiAgentReady: true,
         edgeFeatures: [
           'http3',

@@ -69,6 +69,12 @@ if (mcpManifestEntry && !mcpManifestEntry.name.includes(`(${urlCount} URLs)`)) {
   process.exit(1);
 }
 
+const aiPlugin = JSON.parse(fs.readFileSync(path.resolve('dist/.well-known/ai-plugin.json'), 'utf8'));
+if (aiPlugin?.api?.type !== 'openapi' || !aiPlugin?.api?.url?.endsWith('/.well-known/openapi.json')) {
+  console.error('Invalid dist/.well-known/ai-plugin.json: missing api.type="openapi" or api.url');
+  process.exit(1);
+}
+
 if (longTitles > 0 || missingAlt > 0 || htmlFiles.length !== urlCount) {
   console.error({ htmlCount: htmlFiles.length, urlCount, longTitles, missingAlt });
   process.exit(1);

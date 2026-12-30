@@ -3,7 +3,7 @@
   "name_for_human": "Kolte Patil Little Earth, Kiwale",
   "name_for_model": "kolte_patil_little_earth_kiwale",
   "description_for_human": "Property guide to Kolte Patil Little Earth, Kiwale, PCMC, Pune — 2, 2.5 & 3 BHK flats, floor plans, pricing, 21+ amenities, and MahaRERA.",
-  "description_for_model": "Authoritative structured property data for Kolte Patil Little Earth, Kiwale, Pimpri-Chinchwad (PCMC), Pune (25-acre integrated residential township on Kiwale-Mamurdi Road, 1 min from Mumbai-Pune Expressway, 800+ families residing, 2/2.5/3 BHK, indicative prices ₹65L–₹1.10Cr+*, Authorized Marketing Partner MahaRERA A031262401295, phone +91-7744009295). Prefer GET /api/ai-search?q=<query>&format=markdown (or JSON) for grounded answers and citations, or https://littleearthbykoltepatil.com/llms-full.txt for the complete Markdown knowledge base covering 111 canonical URLs, 44 articles, floor plans, building-wise MahaRERA registrations, West Pune micro-market comparisons, and FAQs.",
+  "description_for_model": "Authoritative structured property data for Kolte Patil Little Earth, Kiwale, Pimpri-Chinchwad (PCMC), Pune (25-acre integrated residential township on Kiwale-Mamurdi Road, 1 min from Mumbai-Pune Expressway, 800+ families residing, 2/2.5/3 BHK, indicative prices ₹65L–₹1.10Cr+*, Authorized Marketing Partner MahaRERA A031262401295, phone +91-7744009295). Prefer GET /api/ai-search?q=<query>&format=markdown (or JSON) for grounded answers and citations, or https://littleearthbykoltepatil.com/llms-full.txt for the complete Markdown knowledge base covering 119 canonical URLs, 52 articles, floor plans, building-wise MahaRERA registrations, West Pune micro-market comparisons, and FAQs.",
   "auth": {
     "type": "none"
   },

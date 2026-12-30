@@ -1276,4 +1276,196 @@ export const ARTICLES = [
       },
     ],
   },
+  {
+    slug: 'kolte-patil-little-earth-kiwale-all-inclusive-cost-sheet-2026',
+    category: 'Price & Cost Sheet',
+    readTime: '6 min read',
+    publishedAt: '2026-12-31',
+    title: 'Kolte Patil Little Earth Kiwale Price & Cost Sheet (2026): Full Breakdown',
+    excerpt:
+      'Complete 2026 cost sheet breakdown for 2 BHK (₹65L*), 2.5 BHK (₹82L*), and 3 BHK (₹96L–₹1.10 Cr+*) flats in Little Earth, Kiwale including taxes and registration.',
+    keyTakeaways: [
+      'Indicative starting prices: 2 BHK from ₹65 Lakhs*, 2.5 BHK from ₹82 Lakhs*, 3 BHK from ₹96 Lakhs–₹1.10 Cr+*.',
+      'Always request the all-inclusive cost sheet covering floor rise, parking, GST, stamp duty, and registration.',
+      'Compare construction-linked payment (CLP) milestones against your sanctioned home loan.',
+    ],
+    sections: [
+      {
+        heading: 'Understanding Base Price vs All-Inclusive Price',
+        body: 'When evaluating flats at Kolte Patil Little Earth on Kiwale–Mamurdi Road, buyers should compare the all-inclusive landed cost rather than just the base agreement value. Typical additions include stamp duty, registration fees, applicable GST on under-construction units, legal charges, society formation charges, and maintenance deposits.',
+      },
+      {
+        heading: 'Configuration-Wise Indicative Budgets',
+        body: '2 BHK Smart residences (610–736 sq. ft. carpet) start from ₹65 Lakhs* onwards, 2.5 BHK Luxe flex-study homes (787–860 sq. ft. carpet) start from ₹82 Lakhs* onwards, and 3 BHK Grand residences in Towers D1 & D2 (874–1,092+ sq. ft. carpet) range indicatively from ₹96 Lakhs to ₹1.10 Cr+*. Call +91-7744009295 for the latest tower-wise cost sheet.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-kiwale-2-bhk-vs-2-5-bhk-vs-3-bhk-budget',
+    category: 'Buyer Comparison',
+    readTime: '5 min read',
+    publishedAt: '2026-12-31',
+    title: 'Little Earth Kiwale 2 BHK vs 2.5 BHK vs 3 BHK: Which Flat Fits You?',
+    excerpt:
+      'Side-by-side comparison of carpet areas, study-room utility, indicative pricing, and EMI planning across 2, 2.5 & 3 BHK homes at Little Earth, Kiwale.',
+    keyTakeaways: [
+      '2 BHK (610–736 sq. ft.): Ideal for first-time buyers and young couples prioritizing value.',
+      '2.5 BHK (787–860 sq. ft.): Extra flex/study room suits hybrid IT professionals from Hinjewadi & Talawade.',
+      '3 BHK (874–1,092+ sq. ft.): Designed for larger families seeking spacious living-dining and multiple balconies.',
+    ],
+    sections: [
+      {
+        heading: 'Matching Carpet Area to Family & Work Needs',
+        body: 'Inside the 25-acre township, buyers can select from 24 floor plan variations across 2, 2.5, and 3 BHK layouts. Hybrid IT professionals frequently choose the 2.5 BHK for its dedicated work-from-home room without stepping up to a full 3 BHK budget.',
+      },
+      {
+        heading: 'Planning Your Down Payment & Monthly EMI',
+        body: 'Factor in 15–20% down payment plus statutory registration costs when comparing configurations. Use the interactive EMI calculator on the Price List page and check loan pre-approval across major banks before blocking a preferred floor.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-kiwale-possession-timeline-ready-vs-new',
+    category: 'Possession & RERA',
+    readTime: '5 min read',
+    publishedAt: '2026-12-31',
+    title: 'Little Earth Kiwale Possession Status: Occupied Phases vs New Towers',
+    excerpt:
+      'How to evaluate completed phases (800+ residing families) alongside active MahaRERA-registered towers (C10–C16, B11 & Phase 3) at Little Earth, Kiwale.',
+    keyTakeaways: [
+      '800+ families already live within the gated 25-acre Little Earth community.',
+      'Each building carries a separate MahaRERA registration ID verifiable on maharera.maharashtra.gov.in.',
+      'Check exact possession dates, OC status, and construction updates for your selected wing.',
+    ],
+    sections: [
+      {
+        heading: 'Verifying Tower-Wise MahaRERA Possession Dates',
+        body: 'Before booking, look up the exact MahaRERA registration number for your shortlisted tower — C16 (P52100047721), B11 (P52100047722), C10 & C11 (P52100048103), Masulkar City Phase 3 (P52100014875), C12 (P52100054068), C13 (P52100054592), and C14 (P52100054389).',
+      },
+      {
+        heading: 'Advantage of Buying Into an Occupied Township',
+        body: 'Unlike standalone new launches with uncertain surroundings, Little Earth already has 800+ residing families, operational internal roads, security, landscaped gardens, and clubhouse infrastructure you can walk through during your site visit.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-kiwale-address-route-map-412101',
+    category: 'Location & Directions',
+    readTime: '4 min read',
+    publishedAt: '2026-12-31',
+    title: 'Little Earth Kiwale Address, Route Map & Directions (PCMC 412101)',
+    excerpt:
+      'Exact address (Sr. No. 19, Kiwale–Mamurdi Road, St Tukaram Nagar, PCMC 412101), GPS coordinates, and fastest driving directions to Kolte Patil Little Earth.',
+    keyTakeaways: [
+      'Address: Sr. No. 19, Kiwale–Mamurdi Road, near MCA International Cricket Stadium, Kiwale, PCMC, Pune 412101.',
+      'GPS Coordinates: 18.6746° N, 73.7327° E (1 minute from Mumbai–Pune Expressway).',
+      '4 mins to Symbiosis Skills & Open University; 5 mins to Dehu Road Railway Station; 9 mins to Mukai Chowk.',
+    ],
+    sections: [
+      {
+        heading: 'Reaching Little Earth from Expressway, Ravet & Hinjewadi',
+        body: 'From the Mumbai–Pune Expressway Kiwale exit, follow Kiwale–Mamurdi Road toward St Tukaram Nagar and MCA International Cricket Stadium — the township gate is approximately 1 minute off the Expressway. Buyers coming from Ravet or Nigdi can connect via Mukai Chowk (approx. 9 minutes).',
+      },
+      {
+        heading: 'Scheduling an Assisted Site Visit',
+        body: 'Site visits operate daily from 9:30 AM to 8:00 PM IST. Call or WhatsApp +91-7744009295 to receive the live Google Maps pin and book a walkthrough of sample flats and the 25-acre campus.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-kiwale-resale-vs-new-booking-guide',
+    category: 'Buyer Guide',
+    readTime: '5 min read',
+    publishedAt: '2026-12-31',
+    title: 'Little Earth Kiwale Resale vs New Tower Booking: Complete Buyer Guide',
+    excerpt:
+      'Compare direct new-tower booking against resale flats in Kolte Patil Little Earth, Kiwale across payment flexibility, MahaRERA protection, and upfront cash needed.',
+    keyTakeaways: [
+      'New bookings offer construction-linked staggered payments and direct MahaRERA developer accountability.',
+      'Resale units require higher upfront equity and immediate stamp duty/registration payout.',
+      'Verify NOC, society dues, original agreement chain, and actual RERA carpet area before deciding.',
+    ],
+    sections: [
+      {
+        heading: 'Cash Flow & Payment Flexibility',
+        body: 'Direct bookings in registered towers let buyers spread out payments across construction milestones backed by major bank loans. Resale transactions generally require a larger lump-sum down payment plus immediate transfer, brokerage, and society NOC formalities.',
+      },
+      {
+        heading: 'Choosing the Right Option for Your Timeline',
+        body: 'If you need immediate move-in, inspect ready options carefully for carpet wear, parking allotment, and society maintenance history. If your horizon is 12–36 months, new tower inventory often provides cleaner warranty protection, modern layouts, and lower upfront strain.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-kiwale-rental-yield-it-professionals-guide',
+    category: 'Investment Guide',
+    readTime: '5 min read',
+    publishedAt: '2026-12-31',
+    title: 'Little Earth Kiwale for IT Professionals & Rental Demand (2026)',
+    excerpt:
+      'Why Hinjewadi, Talawade, and PCMC professionals consider Little Earth Kiwale — analyzing commute links, student/faculty proximity, and township appeal.',
+    keyTakeaways: [
+      'Direct Mumbai–Pune Expressway & NH-48 connectivity reduces bottlenecks to West Pune job hubs.',
+      '4 minutes from Symbiosis Skills & Open University drives steady housing interest.',
+      'Gated 25-acre campus with 21+ amenities attracts long-term corporate and family tenants.',
+    ],
+    sections: [
+      {
+        heading: 'Employment & Education Demand Drivers',
+        body: 'Kiwale–Mamurdi sits at the intersection of Hinjewadi IT Park commuters, Talawade IT Park professionals, PCMC industrial executives, and faculty/families linked to Symbiosis Skills & Open University — creating diversified, end-user-backed rental demand.',
+      },
+      {
+        heading: 'Why Gated Townships Retain Tenants Better',
+        body: 'Tenants prioritizing security, jogging tracks, sports courts, kids play areas, and swimming pool access generally prefer established 25-acre townships like Little Earth over standalone buildings with limited open space.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-kiwale-brochure-floor-plan-pdf-guide',
+    category: 'Floor Plans',
+    readTime: '4 min read',
+    publishedAt: '2026-12-31',
+    title: 'Little Earth Kiwale Brochure & 24 Floor Plans Guide: How to Evaluate',
+    excerpt:
+      'What to check inside the Kolte Patil Little Earth Kiwale brochure and 24 floor plans — RERA carpet area, balcony placement, ventilation, and tower orientation.',
+    keyTakeaways: [
+      '24 distinct layouts cover 2 BHK (610–736), 2.5 BHK (787–860) & 3 BHK (874–1,092+ sq. ft. carpet).',
+      'Always evaluate net RERA carpet area instead of gross or super built-up figures.',
+      'Review unit orientation, natural cross-ventilation, and proximity to clubhouse or green boulevard.',
+    ],
+    sections: [
+      {
+        heading: 'Reading Floor Plans Like an Experienced Buyer',
+        body: 'Start by verifying bedroom dimensions, kitchen utility space, bathroom count, and dry balcony placement. In Towers D1 & D2 and active C/B series wings, compare corner units for dual-side ventilation and unobstructed open-space views.',
+      },
+      {
+        heading: 'Requesting the Official Brochure & Tower Plans',
+        body: 'Download or browse all 24 layouts on the Floor Plans page, or call/WhatsApp +91-7744009295 to request the latest project brochure, wing-specific floor plans, and indicative availability chart.',
+      },
+    ],
+  },
+  {
+    slug: 'kolte-patil-little-earth-kiwale-schools-hospitals-malls-nearby',
+    category: 'Neighborhood Guide',
+    readTime: '5 min read',
+    publishedAt: '2026-12-31',
+    title: 'Schools, Hospitals & Daily Essentials Near Little Earth, Kiwale, PCMC',
+    excerpt:
+      'Essential family infrastructure around Kolte Patil Little Earth on Kiwale–Mamurdi Road — education, healthcare, cricket stadium, rail & retail access.',
+    keyTakeaways: [
+      'Symbiosis Skills & Open University is approx. 4 minutes away; MCA International Cricket Stadium is approx. 7 minutes.',
+      'Dehu Road Railway Station is approx. 5 minutes; Mukai Chowk & Ravet retail belt approx. 9 minutes.',
+      'Well-connected to PCMC schools, clinics, and supermarkets across Ravet, Nigdi, and Pradhikaran.',
+    ],
+    sections: [
+      {
+        heading: 'Education & Family Convenience in Kiwale–Ravet',
+        body: 'Families moving into Little Earth benefit from quick access to Symbiosis Skills & Open University as well as schools and junior colleges spread across the Ravet, Nigdi, and Pradhikaran PCMC belts.',
+      },
+      {
+        heading: 'Transit, Sports & Weekend Connectivity',
+        body: 'With the Mumbai–Pune Expressway just 1 minute from the township, weekend travel to Lonavala, Khandala, and Mumbai is straightforward, while daily shopping and healthcare needs are served by the growing Kiwale–Ravet–Punawale corridor.',
+      },
+    ],
+  },
 ];

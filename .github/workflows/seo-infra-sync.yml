@@ -28,7 +28,7 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Build production & 111-URL SSR SEO artifacts
+      - name: Build production & 119-URL SSR SEO artifacts
         run: npm run build
 
       - name: Run Enterprise Infra & Schema Verification

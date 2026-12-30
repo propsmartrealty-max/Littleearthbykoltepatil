@@ -82,7 +82,7 @@
     "/google-content-strategy.json": {
       "get": {
         "operationId": "getLittleEarthGoogleContentStrategy",
-        "summary": "Get 6-pillar Google content strategy and BoFu/MoFu/ToFu hub-and-spoke architecture",
+        "summary": "Get 8-pillar Google content strategy and BoFu/MoFu/ToFu hub-and-spoke architecture",
         "responses": {
           "200": {
             "description": "Google Content Strategy JSON",

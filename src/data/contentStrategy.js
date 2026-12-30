@@ -4,10 +4,10 @@ export const GOOGLE_CONTENT_STRATEGY = {
   strategyName: 'Kolte Patil Little Earth, Kiwale — Topical Authority & Funnel Architecture',
   canonicalDomain: BASE,
   principles: [
-    'One primary search intent per canonical URL (zero keyword cannibalization across 107 routes).',
-    'E-E-A-T & Helpful Content compliance: building-wise MahaRERA IDs, measured drive times, and factual disclaimers.',
-    'Hub-and-spoke internal linking connecting BoFu configuration/price pages, MoFu comparison/RERA guides, and ToFu West Pune corridor pages.',
-    'Synchronized Google Search Console, Google Indexing API, IndexNow, RSS/Atom/JSON Feeds, and Gemini AI Search briefs.',
+    'One primary search intent per canonical URL (zero keyword cannibalization across 119 routes and 52 editorial articles).',
+    'E-E-A-T & Helpful Content compliance: building-wise MahaRERA IDs (including D1 P52100078759 & Partner A031262401295), measured drive times, and factual disclaimers.',
+    'Hub-and-spoke internal linking connecting BoFu configuration/price/cost-sheet pages, MoFu comparison/RERA guides, and ToFu West Pune corridor pages.',
+    'Synchronized Google Search Console, Google Indexing API, IndexNow (Bing/ChatGPT Search), RSS/Atom/JSON Feeds, and Gemini AI Search briefs.',
   ],
   pillars: [
     {
@@ -44,7 +44,7 @@ export const GOOGLE_CONTENT_STRATEGY = {
       pillar: '3. Internal Buildings, Towers & MahaRERA Trust (MoFu)',
       funnelStage: 'Due Diligence / Legal Verification',
       hubUrl: `${BASE}/little-earth-kiwale-rera-details`,
-      primaryKeywords: ['Kolte Patil Little Earth RERA', 'Little Earth Towers D1 D2', 'Little Earth C16 B11 C12 C13 C14'],
+      primaryKeywords: ['Kolte Patil Little Earth RERA', 'Little Earth Towers D1 D2', 'Little Earth D1 P52100078759', 'Little Earth C16 B11 C12 C13 C14'],
       spokes: [
         `${BASE}/kolte-patil-little-earth-towers-d1-d2`,
         `${BASE}/kolte-patil-little-earth-tower-d1`,
@@ -107,27 +107,75 @@ export const GOOGLE_CONTENT_STRATEGY = {
         `${BASE}/little-earth-construction-status`,
       ],
     },
+    {
+      pillar: '7. Money-Keyword Buyer Guides & Cost Sheet Funnel (BoFu Editorial)',
+      funnelStage: 'Transactional / Decision Stage',
+      hubUrl: `${BASE}/articles/kolte-patil-little-earth-kiwale-all-inclusive-cost-sheet-2026`,
+      primaryKeywords: [
+        'Little Earth Kiwale cost sheet 2026',
+        'Little Earth 2 BHK vs 2.5 BHK vs 3 BHK',
+        'Little Earth resale vs new booking',
+        'Little Earth brochure floor plan guide',
+      ],
+      spokes: [
+        `${BASE}/articles/kolte-patil-little-earth-kiwale-2-bhk-vs-2-5-bhk-vs-3-bhk-budget`,
+        `${BASE}/articles/kolte-patil-little-earth-kiwale-possession-timeline-ready-vs-new`,
+        `${BASE}/articles/kolte-patil-little-earth-kiwale-resale-vs-new-booking-guide`,
+        `${BASE}/articles/kolte-patil-little-earth-kiwale-rental-yield-it-professionals-guide`,
+        `${BASE}/articles/kolte-patil-little-earth-kiwale-brochure-floor-plan-pdf-guide`,
+        `${BASE}/articles/kolte-patil-little-earth-kiwale-schools-hospitals-malls-nearby`,
+      ],
+    },
+    {
+      pillar: '8. Striking-Distance GSC CTR, Address & Reviews Hub',
+      funnelStage: 'High-CTR SERP Conversion',
+      hubUrl: `${BASE}/location`,
+      primaryKeywords: [
+        'kolte-patil little earth kiwale reviews',
+        'little earth kolte patil directions',
+        'little earth kiwale address 412101',
+        'little earth st tukaram nagar mamurdi',
+        'kolte-patil little earth kiwale photos',
+      ],
+      spokes: [
+        `${BASE}/articles/kolte-patil-little-earth-kiwale-address-route-map-412101`,
+        `${BASE}/articles/kolte-patil-little-earth-kiwale-reviews-pros-cons-buyer-feedback`,
+        `${BASE}/flats-in-mamurdi`,
+        `${BASE}/gallery`,
+        `${BASE}/kolte-patil-projects-pune-little-earth-review`,
+      ],
+    },
   ],
   cadenceAndOptimizationLoop: [
     {
       channel: 'On-Site Editorial & Schema',
       frequency: 'Continuous / CI on push',
-      action: 'Publish structured guides, research artifacts, FAQs, and validate zero title truncation via verify:infra.',
+      action: 'Publish structured guides, research artifacts, FAQs, and validate zero duplicate titles, zero truncated titles, and RFC 9309 robots.txt via verify:infra.',
     },
     {
       channel: 'Google Search Console Performance Loop',
       frequency: 'Weekly',
-      action: 'Identify queries ranking in positions 2–10 with high impressions; tighten H1/title alignment and internal anchor links.',
+      action: 'Identify striking-distance queries (pos 2–15) with high impressions; tighten H1/title alignment, canonical links, and internal anchor text.',
+    },
+    {
+      channel: 'Gemini AI Search & SEO Boost Loop',
+      frequency: 'Automated (Weekly + On-Demand)',
+      action: 'Refresh gemini-ai-search-briefs.json with GSC striking-distance CTR recommendations and expose live optimization via /api/seo-boost and /api/ai-search.',
+    },
+    {
+      channel: 'Bing IndexNow & Free ChatGPT Search Loop',
+      frequency: 'Automated (Every Push + Weekly)',
+      action: 'Submit all 119 canonical URLs to IndexNow and maintain llms.txt, llms-full.txt, ai-plugin.json, openapi.json, and mcp.json for OAI-SearchBot & Bingbot.',
     },
     {
       channel: 'Google Business Profile & YouTube',
       frequency: 'Weekly',
-      action: 'Publish GBP updates and walkthrough videos using offpage-optimization-plan.json linking back to canonical configuration hubs.',
+      action: 'Publish GBP updates and walkthrough videos using offpage-optimization-plan.json linking back to canonical configuration and price hubs.',
     },
     {
       channel: 'AI Search & Feed Syndication',
       frequency: 'Automated (Every Push + Monday 03:00 UTC)',
-      action: 'Sync rss.xml, atom.xml, feed.json, llms-full.txt, gemini-ai-search-briefs.json, and purge Cloudflare Edge cache.',
+      action: 'Sync rss.xml, atom.xml, feed.json, sitemap-index.xml, sitemap.xml, image-sitemap.xml, and purge Cloudflare Edge cache.',
     },
   ],
 };

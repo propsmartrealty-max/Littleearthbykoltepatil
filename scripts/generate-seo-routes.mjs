@@ -631,7 +631,11 @@ const renderSemanticBody = (route) => {
         </section>
         ${a.sections.map((s) => `<section><h2>${escHtml(s.heading)}</h2><p>${escHtml(s.body)}</p></section>`).join('')}
       </article>
-      <footer>${navHtml}</footer>
+      <footer>${navHtml}
+      <p style="font-size:12px;line-height:1.5;margin-top:16px;opacity:0.85;">
+        <strong>Disclaimer:</strong> This website is operated by an Authorized Marketing Partner of Kolte-Patil Developers Ltd. (MahaRERA Reg. No. <strong>A031262401295</strong>) for informational and marketing purposes only. Project details, images, floor plans, carpet areas, indicative prices, and specifications are subject to change without prior notice and should be verified independently on the official MahaRERA portal (<a href="https://maharera.maharashtra.gov.in/" target="_blank" rel="noreferrer">maharera.maharashtra.gov.in</a>). Trademarks, logos, and project names belong to their respective owners. By submitting an enquiry, you consent to being contacted via phone, SMS, WhatsApp, or email regarding project details.
+      </p>
+    </footer>
     </main>`;
   }
 
@@ -737,7 +741,11 @@ const renderSemanticBody = (route) => {
       <p>MahaRERA Registrations: C16 (P52100047721), B11 (P52100047722), Masulkar City Phase 3 (P52100014875), C10 &amp; C11 (P52100048103), C12 (P52100054068), C13 (P52100054592), C14 (P52100054389).</p>
     </section>
     ${extraSections.join('\n')}
-    <footer>${navHtml}</footer>
+    <footer>${navHtml}
+      <p style="font-size:12px;line-height:1.5;margin-top:16px;opacity:0.85;">
+        <strong>Disclaimer:</strong> This website is operated by an Authorized Marketing Partner of Kolte-Patil Developers Ltd. (MahaRERA Reg. No. <strong>A031262401295</strong>) for informational and marketing purposes only. Project details, images, floor plans, carpet areas, indicative prices, and specifications are subject to change without prior notice and should be verified independently on the official MahaRERA portal (<a href="https://maharera.maharashtra.gov.in/" target="_blank" rel="noreferrer">maharera.maharashtra.gov.in</a>). Trademarks, logos, and project names belong to their respective owners. By submitting an enquiry, you consent to being contacted via phone, SMS, WhatsApp, or email regarding project details.
+      </p>
+    </footer>
   </main>`;
 };
 

@@ -45,12 +45,15 @@ walk(path.resolve('dist'));
 
 let longTitles = 0;
 let missingAlt = 0;
+const seenTitles = new Map();
 for (const file of htmlFiles) {
   const html = fs.readFileSync(file, 'utf8');
-  const title = (html.match(/<title>([^<]*)<\/title>/i) || [])[1] || '';
+  const title = (html.match(/<title>([^<]*)<\/title>/i) || [])[1]?.trim() || '';
   if (title.length > 72) longTitles++;
+  if (title) seenTitles.set(title, (seenTitles.get(title) || 0) + 1);
   if (!/<img[^>]+alt="[^"]+"/i.test(html)) missingAlt++;
 }
+const dupTitles = [...seenTitles.entries()].filter(([, c]) => c > 1);
 
 for (const fnFile of ['functions/_middleware.js', 'functions/api/ai-search.js', 'functions/api/seo-boost.js', 'functions/api/health.js', 'functions/api/enquire.js']) {
   execSync(`node --check ${fnFile}`, { stdio: 'inherit' });
@@ -104,8 +107,8 @@ if (badLocs.length > 0) {
   process.exit(1);
 }
 
-if (longTitles > 0 || missingAlt > 0 || htmlFiles.length !== urlCount) {
-  console.error({ htmlCount: htmlFiles.length, urlCount, longTitles, missingAlt });
+if (longTitles > 0 || dupTitles.length > 0 || missingAlt > 0 || htmlFiles.length !== urlCount) {
+  console.error({ htmlCount: htmlFiles.length, urlCount, longTitles, dupTitles, missingAlt });
   process.exit(1);
 }
 

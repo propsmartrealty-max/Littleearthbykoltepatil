@@ -310,9 +310,9 @@ const ROUTES = [
     slug: 'flats-in-mamurdi',
     priority: '0.9',
     changefreq: 'weekly',
-    title: 'Flats in Mamurdi, Pune | Kolte Patil Little Earth Kiwale-Mamurdi Road',
+    title: 'Little Earth Mamurdi, St Tukaram Nagar 412101 | Flats & Map',
     description:
-      'Discover 2, 2.5 & 3 BHK flats in Mamurdi, West Pune at Little Earth by Kolte-Patil — 25-acre township near MCA Stadium and Symbiosis Skills University.',
+      'Little Earth by Kolte-Patil at St Tukaram Nagar, Mamurdi–Kiwale, PCMC 412101. Explore 2, 2.5 & 3 BHK flats, location map, pricing & MahaRERA details.',
   },
   {
     slug: 'flats-near-ravet',

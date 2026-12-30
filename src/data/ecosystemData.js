@@ -18,7 +18,7 @@ export const KOLTE_PATIL_PORTFOLIO = [
     name: 'Life Republic',
     location: 'Hinjewadi–Marunji, West Pune',
     segment: 'Pune Residential',
-    typology: 'Integrated Township (Aros, Atmos, Duet, Qrious, Canvas)',
+    typology: 'Integrated Township (Aros, Atmos, Duet, Qrious, Canvas, Echoes)',
     url: 'https://www.koltepatil.com/pune/residential-properties/ongoing/life-republic',
   },
   {
@@ -36,8 +36,15 @@ export const KOLTE_PATIL_PORTFOLIO = [
     url: 'https://www.koltepatil.com/pune/residential-properties',
   },
   {
-    name: '24K Opula, Atria & Grazio',
-    location: 'Pimple Nilakh & Kharadi, Pune',
+    name: 'The Reserve & The Winds',
+    location: 'Sinhgad Road & Bhugaon, Pune',
+    segment: 'Pune Residential',
+    typology: '2, 2.5, 3 & 4 BHK Nature & Wellness Homes',
+    url: 'https://www.koltepatil.com/pune/residential-properties',
+  },
+  {
+    name: '24K Opula, Atria, Grazio & Espada',
+    location: 'Pimple Nilakh, Kharadi & Pune West',
     segment: '24K Luxury',
     typology: 'Signature 24K Luxury Living',
     url: 'https://www.koltepatil.com/pune/residential-properties',

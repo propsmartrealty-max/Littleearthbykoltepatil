@@ -22,7 +22,7 @@ export const RESEARCH_ARTIFACTS = [
       { k: 'Building C16 / B11', v: 'P52100047721 / P52100047722' },
       { k: 'Buildings C10 & C11', v: 'P52100048103' },
       { k: 'Masulkar City Phase 3', v: 'P52100014875' },
-      { k: 'Buildings C12 / C13 / C14', v: 'P52100054068 / P52100054592 / P52100054389' },
+      { k: 'Buildings C12 / C13 / C14 / D1', v: 'P52100054068 / P52100054592 / P52100054389 / P52100078759' },
     ],
   },
   {
@@ -444,7 +444,7 @@ export const ARTICLES = [
       },
       {
         heading: 'Complete List of Little Earth MahaRERA Numbers',
-        body: 'Registered phases include Building C16 (P52100047721), Building B11 (P52100047722), Masulkar City Phase 3 (P52100014875), Kiwale Buildings C10 & C11 (P52100048103), Building C12 (P52100054068), Building C13 (P52100054592), and Building C14 (P52100054389).',
+        body: 'Registered phases include Building C16 (P52100047721), Building B11 (P52100047722), Masulkar City Phase 3 (P52100014875), Kiwale Buildings C10 & C11 (P52100048103), Building C12 (P52100054068), Building C13 (P52100054592), Building C14 (P52100054389), and Building D1 (P52100078759).',
       },
     ],
   },
@@ -1340,7 +1340,7 @@ export const ARTICLES = [
     sections: [
       {
         heading: 'Verifying Tower-Wise MahaRERA Possession Dates',
-        body: 'Before booking, look up the exact MahaRERA registration number for your shortlisted tower — C16 (P52100047721), B11 (P52100047722), C10 & C11 (P52100048103), Masulkar City Phase 3 (P52100014875), C12 (P52100054068), C13 (P52100054592), and C14 (P52100054389).',
+        body: 'Before booking, look up the exact MahaRERA registration number for your shortlisted tower — C16 (P52100047721), B11 (P52100047722), C10 & C11 (P52100048103), Masulkar City Phase 3 (P52100014875), C12 (P52100054068), C13 (P52100054592), C14 (P52100054389), and D1 (P52100078759).',
       },
       {
         heading: 'Advantage of Buying Into an Occupied Township',

@@ -43,7 +43,7 @@ const CORE_FACTS = [
     title: 'Building-Wise MahaRERA Registrations',
     url: 'https://littleearthbykoltepatil.com/little-earth-kiwale-rera-details',
     category: 'MahaRERA',
-    text: 'C16: P52100047721 | B11: P52100047722 | C10 & C11: P52100048103 | Masulkar City Phase 3: P52100014875 | C12: P52100054068 | C13: P52100054592 | C14: P52100054389. Authorized Marketing Partner MahaRERA: A031262401295.',
+    text: 'C16: P52100047721 | B11: P52100047722 | C10 & C11: P52100048103 | Masulkar City Phase 3: P52100014875 | C12: P52100054068 | C13: P52100054592 | C14: P52100054389 | D1: P52100078759. Authorized Marketing Partner MahaRERA: A031262401295.',
   },
   {
     title: 'Little Earth Kiwale Price List & Cost Sheet',

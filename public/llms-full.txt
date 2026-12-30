@@ -37,6 +37,7 @@ Every phase/building has its own MahaRERA registration number verifiable at http
 - **Building C12**: `P52100054068`
 - **Building C13**: `P52100054592`
 - **Building C14**: `P52100054389`
+- **Building D1**: `P52100078759`
 
 Reference page: https://littleearthbykoltepatil.com/maharera-faqs
 
@@ -81,7 +82,7 @@ A: Kolte Patil Little Earth is located at Sr. No. 19, Kiwale–Mamurdi Road, Kiw
 A: Little Earth offers 2 BHK (610–736 sq. ft. carpet, ₹65 Lakhs* onwards), 2.5 BHK (787–860 sq. ft. carpet, ₹82 Lakhs* onwards), and 3 BHK (874–1,092+ sq. ft. carpet, ₹96 Lakhs–₹1.10 Cr+*) residences.
 
 **Q: Is Kolte Patil Little Earth RERA registered?**
-A: Yes. Building-specific MahaRERA numbers include P52100047721 (C16), P52100047722 (B11), P52100048103 (C10 & C11), P52100014875 (Masulkar City Phase 3), P52100054068 (C12), P52100054592 (C13), and P52100054389 (C14).
+A: Yes. Building-specific MahaRERA numbers include P52100047721 (C16), P52100047722 (B11), P52100048103 (C10 & C11), P52100014875 (Masulkar City Phase 3), P52100054068 (C12), P52100054592 (C13), P52100054389 (C14), and P52100078759 (D1).
 
 **Q: Are families already living in Little Earth Kiwale?**
 A: Yes, 800+ families already reside in the completed phases of this 25-acre township.

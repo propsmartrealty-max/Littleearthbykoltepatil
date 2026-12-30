@@ -29,7 +29,7 @@
     {
       "id": "little-earth-maharera-verification",
       "name": "Tower-wise MahaRERA Verification",
-      "description": "Provides building-specific MahaRERA registration numbers (C16: P52100047721, B11: P52100047722, C10-C11: P52100048103, Masulkar City Phase 3: P52100014875, C12: P52100054068, C13: P52100054592, C14: P52100054389).",
+      "description": "Provides building-specific MahaRERA registration numbers (C16: P52100047721, B11: P52100047722, C10-C11: P52100048103, Masulkar City Phase 3: P52100014875, C12: P52100054068, C13: P52100054592, C14: P52100054389, D1: P52100078759).",
       "tags": ["maharera", "rera", "legal", "kiwale", "kolte-patil"],
       "examples": [
         "What are the MahaRERA registration numbers for Kolte Patil Little Earth Kiwale?"

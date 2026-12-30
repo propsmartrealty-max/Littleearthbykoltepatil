@@ -1861,7 +1861,7 @@ export default function App() {
             <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: '1rem' }}>
               <span>
                 Project MahaRERA: C16 (P52100047721), B11 (P52100047722), Masulkar City Phase 3 (P52100014875),
-                C10 &amp; C11 (P52100048103), C12 (P52100054068), C13 (P52100054592), C14 (P52100054389).
+                C10 &amp; C11 (P52100048103), C12 (P52100054068), C13 (P52100054592), C14 (P52100054389), D1 (P52100078759).
               </span>
               <span>Authorized Marketing Partner of Kolte-Patil Developers Ltd. • MahaRERA: A031262401295</span>
             </div>

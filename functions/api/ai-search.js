@@ -76,6 +76,19 @@ const SYNONYMS = {
   review: ['reviews', 'feedback', 'pros', 'cons'],
   reviews: ['review', 'feedback', 'pros', 'cons'],
   commute: ['drive', 'hinjewadi', 'expressway', 'location'],
+  possession: ['timeline', 'ready', 'occupied', 'rera'],
+  ready: ['possession', 'occupied', 'completed'],
+  resale: ['booking', 'new', 'secondary'],
+  brochure: ['pdf', 'floor-plans', 'floor', 'plan'],
+  pdf: ['brochure', 'floor-plans', 'plan'],
+  floorplan: ['floor', 'plan', 'carpet', 'bhk'],
+  school: ['schools', 'symbiosis', 'education'],
+  hospital: ['hospitals', 'healthcare', 'nearby'],
+  loan: ['emi', 'bank', 'hdfc', 'sbi', 'icici'],
+  emi: ['loan', 'price', 'budget', 'cost'],
+  rental: ['rent', 'yield', 'investment', 'professionals'],
+  d1: ['p52100078759', 'towers', '3bhk', 'maharera'],
+  d2: ['towers', '3bhk', 'floor'],
 };
 
 const GEMINI_MODELS = ['gemini-3.5-flash-lite', 'gemini-2.5-flash-lite'];

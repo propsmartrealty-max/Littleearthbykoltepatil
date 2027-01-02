@@ -433,10 +433,11 @@
           });
           navigator.modelContext.registerTool({
             name: 'get_little_earth_maharera',
-            description: 'Get building-wise MahaRERA registration numbers for Kolte Patil Little Earth, Kiwale, PCMC.',
+            description: 'Get building-wise MahaRERA registration numbers and Authorized Marketing Partner MahaRERA for Kolte Patil Little Earth, Kiwale, PCMC.',
             inputSchema: { type: 'object', properties: {} },
             execute: async () => ({
               project: 'Little Earth by Kolte-Patil, Kiwale',
+              partnerMahaRERA: 'A031262401295',
               registrations: [
                 { building: 'C16', rera: 'P52100047721' },
                 { building: 'B11', rera: 'P52100047722' },
@@ -444,7 +445,8 @@
                 { building: 'Masulkar City Phase 3', rera: 'P52100014875' },
                 { building: 'C12', rera: 'P52100054068' },
                 { building: 'C13', rera: 'P52100054592' },
-                { building: 'C14', rera: 'P52100054389' }
+                { building: 'C14', rera: 'P52100054389' },
+                { building: 'D1', rera: 'P52100078759' }
               ],
               verificationPortal: 'https://maharera.maharashtra.gov.in/'
             })
@@ -475,17 +477,51 @@
               residingFamilies: '800+',
               clubhouses: 5,
               amenitiesCount: '21+',
+              canonicalUrls: 119,
+              articles: 52,
+              contentStrategyPillars: 8,
+              partnerMahaRERA: 'A031262401295',
               developer: 'Kolte-Patil Developers Ltd. (30+ Years, 26M+ sq. ft. delivered)',
               knowledgeBaseUrl: 'https://littleearthbykoltepatil.com/llms-full.txt',
+              contentStrategyUrl: 'https://littleearthbykoltepatil.com/google-content-strategy.json',
               siteVisitPhone: '+91-7744009295'
             })
           });
           navigator.modelContext.registerTool({
             name: 'search_little_earth_ai',
             description: 'Query Cloudflare AI Search (/api/ai-search) for any question about Kolte Patil Little Earth, Kiwale, PCMC, pricing, floor plans, MahaRERA, or Pune micro-markets.',
-            inputSchema: { type: 'object', required: ['query'], properties: { query: { type: 'string', description: 'Natural-language search query' } } },
-            execute: async ({ query }) => {
-              const res = await fetch('/api/ai-search?q=' + encodeURIComponent(query || ''));
+            inputSchema: {
+              type: 'object',
+              required: ['query'],
+              properties: {
+                query: { type: 'string', description: 'Natural-language search query' },
+                web: { type: 'boolean', description: 'Enable optional live web search grounding' },
+                provider: { type: 'string', enum: ['auto', 'gemini', 'openai'], description: 'AI provider selection' }
+              }
+            },
+            execute: async ({ query, web, provider }) => {
+              const params = new URLSearchParams({ q: query || '' });
+              if (web) params.set('web', '1');
+              if (provider) params.set('provider', provider);
+              const res = await fetch('/api/ai-search?' + params.toString());
+              return res.json();
+            }
+          });
+          navigator.modelContext.registerTool({
+            name: 'get_little_earth_seo_boost',
+            description: 'Get cached Gemini AI citation briefs, GSC CTR recommendations, and optional live SEO metadata/FAQ optimization via /api/seo-boost.',
+            inputSchema: {
+              type: 'object',
+              properties: {
+                query: { type: 'string', description: 'Target search query' },
+                live: { type: 'boolean', description: 'Generate live Gemini metadata/FAQ draft' }
+              }
+            },
+            execute: async ({ query, live } = {}) => {
+              const params = new URLSearchParams();
+              if (query) params.set('q', query);
+              if (live) params.set('live', '1');
+              const res = await fetch('/api/seo-boost?' + params.toString());
               return res.json();
             }
           });

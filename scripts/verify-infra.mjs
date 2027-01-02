@@ -78,6 +78,22 @@ if (aiPlugin?.api?.type !== 'openapi' || !aiPlugin?.api?.url?.endsWith('/.well-k
   process.exit(1);
 }
 
+const homeHtml = fs.readFileSync(path.resolve('dist/index.html'), 'utf8');
+for (const token of ['P52100078759', 'A031262401295', 'get_little_earth_seo_boost']) {
+  if (!homeHtml.includes(token)) {
+    console.error(`dist/index.html missing expected WebMCP/disclosure token: ${token}`);
+    process.exit(1);
+  }
+}
+
+const agentCardRaw = fs.readFileSync(path.resolve('dist/.well-known/agent-card.json'), 'utf8');
+for (const token of ['P52100078759', 'A031262401295', 'little-earth-grounded-ai-search']) {
+  if (!agentCardRaw.includes(token)) {
+    console.error(`dist/.well-known/agent-card.json missing expected token: ${token}`);
+    process.exit(1);
+  }
+}
+
 // Strict RFC 9309 robots.txt directive validation (prevents Lighthouse/Googlebot errors)
 const robotsLines = fs.readFileSync(path.resolve('dist/robots.txt'), 'utf8').split(/\r?\n/);
 const validRobotsDirectives = new Set(['user-agent', 'allow', 'disallow', 'sitemap']);
